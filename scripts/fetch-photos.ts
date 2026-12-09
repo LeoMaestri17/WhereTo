@@ -107,7 +107,7 @@ async function main(): Promise<void> {
   const todo = destinations.filter((d) => force || d.photo === null);
 
   console.log('');
-  console.log(`WhereTo — fetch-photos${live ? '' : ' (dry run)'}`);
+  console.log(`Wandertab — fetch-photos${live ? '' : ' (dry run)'}`);
   console.log('─'.repeat(78));
   console.log(`${todo.length} of ${destinations.length} destinations need a photograph`);
   console.log('─'.repeat(78));

@@ -41,7 +41,7 @@ loadEnvLocal();
 
 const FILE = path.join(process.cwd(), 'data', 'destinations.json');
 
-const SYSTEM = `You write for WhereTo, a trip planner used by exchange students in Los Angeles who are 19 to 25, usually on a foreign licence, usually without a US credit card.
+const SYSTEM = `You write for Wandertab, a trip planner used by exchange students in Los Angeles who are 19 to 25, usually on a foreign licence, usually without a US credit card.
 
 Voice: a well-informed friend who has actually done the trip. Specific, unhurried, never chirpy.
 - Lead with the reason to go, not a description of the place.
@@ -107,7 +107,7 @@ async function main(): Promise<void> {
   const before = guard.usageReport();
 
   console.log('');
-  console.log(`WhereTo — generate-content${live ? '' : ' (dry run)'}`);
+  console.log(`Wandertab — generate-content${live ? '' : ' (dry run)'}`);
   console.log('─'.repeat(78));
   console.log(`${todo.length} of ${destinations.length} destinations need copy · model ${MODEL} · max_tokens ${MAX_TOKENS}`);
   console.log(

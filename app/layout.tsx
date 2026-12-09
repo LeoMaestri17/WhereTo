@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import { Figtree } from 'next/font/google';
 import type { ReactNode } from 'react';
 import { ControlStrip } from '@/components/trip/ControlStrip';
+import { SITE } from '@/lib/site';
 import './globals.css';
 
 /**
@@ -22,9 +23,10 @@ const figtree = Figtree({
 });
 
 export const metadata: Metadata = {
-  title: 'WhereTo',
-  description:
-    'What a weekend out of Los Angeles actually costs: travel, beds, the car and the fuel, split between the people going.',
+  title: SITE.name,
+  description: SITE.description,
+  applicationName: SITE.name,
+  openGraph: { siteName: SITE.name, title: SITE.name, description: SITE.description },
 };
 
 export const viewport: Viewport = {

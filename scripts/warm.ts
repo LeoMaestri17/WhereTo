@@ -144,7 +144,7 @@ async function main(): Promise<void> {
   const before = guard.usageReport();
 
   console.log('');
-  console.log(`WhereTo — warm${live ? ` (LIVE, capped at ${limit})` : ' (dry run, fixture mode)'}`);
+  console.log(`Wandertab — warm${live ? ` (LIVE, capped at ${limit})` : ' (dry run, fixture mode)'}`);
   console.log('─'.repeat(78));
   console.log(
     `${matrix.destinations.length} destinations x ${matrix.windows.length} windows ` +

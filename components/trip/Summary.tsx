@@ -12,6 +12,7 @@ import { useBrief } from '@/components/trip/ControlStrip';
 import { DESTINATIONS_BY_SLUG, WINDOWS } from '@/lib/trip/catalogue';
 import { money, perPerson, quoteTrip, type TripRow } from '@/lib/trip/quote';
 import { decodeTrip, encodeTrip } from '@/lib/trip/share';
+import { SITE } from '@/lib/site';
 import type { CostCategory } from '@/lib/trip/categories';
 import type { CostLine } from '@/lib/trip/types';
 
@@ -86,8 +87,9 @@ export function Summary({ slug }: { slug: string }) {
 
   const share = () => {
     const url = `${globalThis.location.origin}/trip/${slug}/summary?${encodeTrip(brief, shared.prefer)}`;
+    const text = `${dest.name} for ${brief.partySize}, costed on ${SITE.name}: ${url}`;
     navigator.clipboard
-      ?.writeText(url)
+      ?.writeText(text)
       .then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 2200);

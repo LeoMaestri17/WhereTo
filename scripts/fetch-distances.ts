@@ -99,7 +99,7 @@ async function main(): Promise<void> {
   const todo = destinations.filter((d) => force || d.drive.distanceSource !== 'routed');
 
   console.log('');
-  console.log(`WhereTo — fetch-distances${live ? '' : ' (dry run)'}`);
+  console.log(`Wandertab — fetch-distances${live ? '' : ' (dry run)'}`);
   console.log('─'.repeat(78));
   console.log(`${todo.length} of ${destinations.length} destinations have authored mileage`);
   console.log(`${todo.length * 2} OpenRouteService calls, against a free tier of 2,000 a day`);

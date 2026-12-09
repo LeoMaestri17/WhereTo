@@ -1,5 +1,5 @@
 /**
- * The WhereTo mark: a folded paper map seen head on.
+ * The Wandertab mark: a folded paper map seen head on.
  *
  * Redrawn from the artwork as four flat triangles so it can scale, sit on any ground and be
  * animated. The original JPG has a cream background baked in, which means it cannot do any of
@@ -26,6 +26,7 @@
  */
 
 import { COST_COLOUR } from '@/lib/trip/categories';
+import { SITE } from '@/lib/site';
 
 const PANELS = [
   { key: 'travel', points: '4,76 31,8 31,62' },
@@ -101,12 +102,12 @@ export function Logo({
 export function Wordmark({ size = 30, className = '' }: { size?: number; className?: string }) {
   return (
     <span className={`inline-flex items-center gap-2 ${className}`}>
-      <Logo size={size} title="WhereTo" />
+      <Logo size={size} title={SITE.name} />
       <span
         className="font-extrabold tracking-[-0.03em]"
         style={{ fontSize: size * 0.58, lineHeight: 1 }}
       >
-        WhereTo
+        {SITE.name}
       </span>
     </span>
   );

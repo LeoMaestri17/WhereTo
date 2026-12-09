@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { BuildCanvas } from '@/components/trip/BuildCanvas';
 import { DESTINATIONS, DESTINATIONS_BY_SLUG } from '@/lib/trip/catalogue';
+import { SITE } from '@/lib/site';
 
 /**
  * One destination, fully costed.
@@ -23,8 +24,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const dest = DESTINATIONS_BY_SLUG[slug];
-  if (!dest) return { title: 'WhereTo' };
-  return { title: `${dest.name}, WhereTo`, description: dest.hook };
+  if (!dest) return { title: SITE.name };
+  const title = `${dest.name}, ${SITE.name}`;
+  return { title, description: dest.hook, openGraph: { title, description: dest.hook } };
 }
 
 export default async function TripPage({ params }: { params: Promise<{ slug: string }> }) {

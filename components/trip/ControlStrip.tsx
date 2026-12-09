@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useState, useSyncExternalStore, type ReactNode } from 'react';
 import { Search } from 'lucide-react';
 import { Wordmark } from '@/components/ui/Logo';
+import { SITE } from '@/lib/site';
 import { Label, MEASURE } from '@/components/ui/primitives';
 import { CommandPalette, useCommandPalette } from '@/components/trip/CommandPalette';
 import {
@@ -72,7 +73,7 @@ export function ControlStrip() {
           <Link
             href="/"
             className="wt-ease shrink-0 hover:opacity-80"
-            aria-label="WhereTo, all trips"
+            aria-label={`${SITE.name}, all trips`}
           >
             <Wordmark size={30} />
           </Link>

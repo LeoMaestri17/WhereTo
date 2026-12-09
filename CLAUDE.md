@@ -1,6 +1,6 @@
 @AGENTS.md
 
-# WhereTo
+# Wandertab
 
 A trip planner for USC exchange students. Read this before writing anything.
 
