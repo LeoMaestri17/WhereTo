@@ -1,4 +1,4 @@
-import { WINDOWS } from './catalogue';
+import { isOfferedWindow } from './weekends';
 import type { TripBrief } from './brief';
 import type { AgeBand, PartySize } from './types';
 
@@ -53,14 +53,14 @@ export function decodeTrip(params: URLSearchParams): SharedTrip {
   const brief: Partial<TripBrief> = {};
 
   const n = Number(params.get('n'));
-  if (Number.isInteger(n) && n >= 1 && n <= 5) brief.partySize = n as PartySize;
+  if (Number.isInteger(n) && n >= 1 && n <= 6) brief.partySize = n as PartySize;
 
   const d = params.get('d');
   if (d === 'no') brief.driver = { hasLicence: false, ageBand: null };
   else if (d && AGE_FROM[d]) brief.driver = { hasLicence: true, ageBand: AGE_FROM[d] };
 
   const w = params.get('w');
-  if (w && WINDOWS.some((x) => x.id === w)) brief.windowId = w;
+  if (w && isOfferedWindow(w)) brief.windowId = w;
 
   const b = Number(params.get('b'));
   if (Number.isFinite(b) && b > 0) brief.budgetPerPerson = b;

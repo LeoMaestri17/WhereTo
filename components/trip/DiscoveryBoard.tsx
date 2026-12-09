@@ -12,7 +12,8 @@ import { MoneyBar, partsFromQuote } from '@/components/trip/MoneyBar';
 import { MAP_AVAILABLE, MapView } from '@/components/trip/MapView';
 import { LayoutGrid, Map as MapIcon } from 'lucide-react';
 import { describeWindow } from '@/lib/trip/brief';
-import { DESTINATIONS, ORIGIN, WINDOWS, windowById } from '@/lib/trip/catalogue';
+import { DESTINATIONS, ORIGIN, WINDOWS } from '@/lib/trip/catalogue';
+import { isPrePriced, nearestPrePriced, windowFor } from '@/lib/trip/weekends';
 import { money, quoteTrip, type TripQuote } from '@/lib/trip/quote';
 import type { Destination } from '@/lib/trip/types';
 
@@ -50,7 +51,12 @@ export function DiscoveryBoard() {
   const [brief] = useBrief();
 
   const priced = useMemo<Priced[]>(() => {
-    const windows = brief.windowId ? [windowById(brief.windowId)!] : WINDOWS;
+    /* Pricing twenty destinations live for one weekend would be twenty searches for a board
+       nobody has clicked into yet. So a weekend that was not pre-priced shows the nearest one
+       that was, says so on every card, and is priced for real when a trip is opened. */
+    const chosen = brief.windowId;
+    const substituted = chosen !== null && !isPrePriced(chosen);
+    const windows = chosen === null ? WINDOWS : [substituted ? nearestPrePriced(chosen) : windowFor(chosen)];
 
     return DESTINATIONS.map((dest) => {
       /* With no weekend chosen the board shows the cheapest of the warmed windows, which is the
@@ -79,7 +85,11 @@ export function DiscoveryBoard() {
       return {
         dest,
         perPerson: total,
-        windowLabel: brief.windowId ? best.w.label : `cheapest on ${best.w.label}`,
+        windowLabel: substituted
+          ? `on ${best.w.label}, the nearest checked weekend`
+          : brief.windowId
+            ? best.w.label
+            : `cheapest on ${best.w.label}`,
         source: best.q.source,
         reason: best.q.verdict,
         overBudget: brief.budgetPerPerson !== null && total > brief.budgetPerPerson,

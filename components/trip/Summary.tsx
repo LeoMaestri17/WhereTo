@@ -10,7 +10,8 @@ import { Card, MEASURE, Provenance, SourceTag, Total } from '@/components/ui/pri
 import { TotalNotes } from '@/components/trip/BuildCanvas';
 import { TripFacts } from '@/components/trip/facts';
 import { useBrief } from '@/components/trip/ControlStrip';
-import { DESTINATIONS_BY_SLUG, WINDOWS } from '@/lib/trip/catalogue';
+import { useTripWindow } from '@/components/trip/useTripWindow';
+import { DESTINATIONS_BY_SLUG } from '@/lib/trip/catalogue';
 import { money, perPerson, provenance, quoteTrip, type TripRow } from '@/lib/trip/quote';
 import { decodeTrip, encodeTrip } from '@/lib/trip/share';
 import { SITE } from '@/lib/site';
@@ -67,10 +68,12 @@ export function Summary({ slug }: { slug: string }) {
     setBrief(shared.brief);
   }, [shared, setBrief]);
 
-  const window =
-    WINDOWS.find((w) => w.id === brief.windowId) ??
-    WINDOWS.find((w) => w.id === shared.brief.windowId) ??
-    WINDOWS[0];
+  const { window, loading, notice } = useTripWindow(
+    dest,
+    brief.windowId ?? shared.brief.windowId ?? null,
+    brief.partySize,
+    brief.driver,
+  );
 
   const quote = useMemo(
     () => quoteTrip(dest, window, brief.partySize, brief.driver, { travel: shared.prefer }),
@@ -122,9 +125,22 @@ export function Summary({ slug }: { slug: string }) {
           partySize={brief.partySize}
           driver={brief.driver}
         />
+        {notice ? (
+          <p role="status" className="type-body mt-3 rounded-[12px] border border-hairline-strong bg-paper px-4 py-3 font-semibold">
+            {notice}
+          </p>
+        ) : null}
       </section>
 
-      {quote.perPersonTotal === null ? (
+      {loading ? (
+        <section className={`${MEASURE} mt-6`}>
+          <Card className="p-5 sm:p-7" aria-busy>
+            <p role="status" className="text-[0.9375rem] font-bold">
+              Checking Google Hotels for {window.label}
+            </p>
+          </Card>
+        </section>
+      ) : quote.perPersonTotal === null ? (
         <section className={`${MEASURE} mt-6`}>
           <Card className="p-5 sm:p-7">
             <p className="type-body">{quote.verdict}</p>

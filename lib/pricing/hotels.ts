@@ -60,7 +60,7 @@ interface RawProperty {
   serpapi_property_details_link?: string;
 }
 
-function toQuote(raw: RawProperty): HotelQuote | null {
+export function toQuote(raw: RawProperty): HotelQuote | null {
   if (!raw.name) return null;
   const perNight = raw.rate_per_night?.extracted_lowest ?? null;
   const total = raw.total_rate?.extracted_lowest ?? null;

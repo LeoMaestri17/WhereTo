@@ -10,6 +10,7 @@ import { DestinationPhotoFrame } from '@/components/ui/Photo';
 import { Button, Card, Label, MEASURE, Provenance, SourceTag, Total } from '@/components/ui/primitives';
 import { PlaceTag, TripFacts } from '@/components/trip/facts';
 import { useBrief } from '@/components/trip/ControlStrip';
+import { useTripWindow } from '@/components/trip/useTripWindow';
 import { DESTINATIONS_BY_SLUG, WINDOWS } from '@/lib/trip/catalogue';
 import {
   money,
@@ -76,14 +77,9 @@ export function BuildCanvas({ slug }: { slug: string }) {
   const { partySize, driver } = brief;
 
   /* With no weekend chosen in the strip, the canvas costs the cheapest checked one and says so,
-     rather than defaulting to the first and quietly showing a worse number. */
-  const window = useMemo(() => {
-    if (brief.windowId) return WINDOWS.find((w) => w.id === brief.windowId) ?? WINDOWS[0];
-    const ranked = WINDOWS.map((w) => ({ w, q: quoteTrip(dest, w, partySize, driver) }))
-      .filter(({ q }) => q.perPersonTotal !== null)
-      .sort((a, b) => (a.q.perPersonTotal ?? 0) - (b.q.perPersonTotal ?? 0));
-    return ranked[0]?.w ?? WINDOWS[0];
-  }, [brief.windowId, dest, partySize, driver]);
+     rather than defaulting to the first and quietly showing a worse number. A weekend nobody
+     pre-priced is priced live, and until it answers the page says so rather than guessing. */
+  const { window, loading, notice, live } = useTripWindow(dest, brief.windowId, partySize, driver);
 
   const quote = useMemo(
     () => quoteTrip(dest, window, partySize, driver, choices),
@@ -181,8 +177,22 @@ export function BuildCanvas({ slug }: { slug: string }) {
           nights={window.nights}
           partySize={partySize}
           driver={driver}
-          note={brief.windowId === null ? `cheapest of ${WINDOWS.length} weekends checked` : null}
+          note={
+            brief.windowId === null
+              ? `cheapest of ${WINDOWS.length} weekends checked`
+              : live
+                ? 'priced live for these dates'
+                : null
+          }
         />
+        {notice ? (
+          <p
+            role="status"
+            className="type-body mt-3 rounded-[12px] border border-hairline-strong bg-paper px-4 py-3 font-semibold"
+          >
+            {notice}
+          </p>
+        ) : null}
       </section>
 
       {!quote.reachable ? (
@@ -196,7 +206,21 @@ export function BuildCanvas({ slug }: { slug: string }) {
 
       {/* ---------------------------------------------------------- the rows */}
       <section className={`${MEASURE} mt-5`}>
-        {focus === null ? (
+        {loading ? (
+          <Card className="p-5 sm:p-7" aria-busy>
+            <p role="status" className="text-[0.9375rem] font-bold">
+              Checking Google Hotels for {window.label}
+            </p>
+            <p className="type-body mt-1 text-muted">
+              This weekend was not pre-priced, so it is being priced now. It takes a few seconds.
+            </p>
+            <div className="mt-5 flex flex-col gap-3" aria-hidden>
+              {[0, 1, 2].map((i) => (
+                <span key={i} className="block h-12 animate-pulse rounded-[10px] bg-ground" />
+              ))}
+            </div>
+          </Card>
+        ) : focus === null ? (
           <Card className="divide-y divide-hairline overflow-hidden">
             {quote.rows.map((row) => (
               <AssembledRow
@@ -240,7 +264,7 @@ export function BuildCanvas({ slug }: { slug: string }) {
       </section>
 
       {/* ---------------------------------------------------------- entry and fees */}
-      {focus === null ? (
+      {!loading && focus === null ? (
         <section className={`${MEASURE} mt-5`}>
           <Card className="p-4 sm:p-5">
             <div className="flex items-center gap-2.5">
@@ -271,7 +295,7 @@ export function BuildCanvas({ slug }: { slug: string }) {
       ) : null}
 
       {/* ---------------------------------------------------------- the total */}
-      {focus === null ? (
+      {!loading && focus === null ? (
         <>
           <section className={`${MEASURE} mt-5`}>
             <Card className="p-5 sm:p-7">

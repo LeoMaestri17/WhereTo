@@ -2,7 +2,8 @@
 
 import Image from 'next/image';
 import type { ReactNode } from 'react';
-import { WINDOWS } from '@/lib/trip/catalogue';
+import { useUpcomingWindows } from '@/components/trip/useTripWindow';
+import { isPrePriced } from '@/lib/trip/weekends';
 import { AGE_BAND_LABELS, PARTY_SIZES, type AgeBand, type Driver, type PartySize } from '@/lib/trip/types';
 
 /**
@@ -81,11 +82,12 @@ export function LicenceGlyph({ driver }: { driver: Driver }) {
   );
 }
 
-/** Four bars, one per warmed weekend, the chosen one filled. */
+/** One bar per offered weekend, the chosen one filled. */
 export function DatesGlyph({ windowId }: { windowId: string | null }) {
+  const weekends = useUpcomingWindows();
   return (
     <span className="flex items-end gap-[3px]" aria-hidden>
-      {WINDOWS.map((w) => {
+      {weekends.map((w) => {
         const on = windowId === w.id;
         return (
           <span
@@ -234,20 +236,36 @@ export function DatesEditor({
   onChange: (id: string | null) => void;
 }) {
   /* A strip you scrub along rather than a list you pick from: the weekends are in order, and the
-     order is the information. */
+     order is the information. The two pre-priced ones carry a solid dot because they open at once;
+     the others are priced when a trip is opened. */
+  const weekends = useUpcomingWindows();
   return (
-    <div className="wt-rail flex items-stretch gap-1 overflow-x-auto">
-      <ScrubCell on={value === null} tone="var(--butter)" onClick={() => onChange(null)}>
-        <span className="text-[0.75rem] font-bold">Any</span>
-      </ScrubCell>
-      {WINDOWS.map((w) => (
-        <ScrubCell key={w.id} on={value === w.id} tone="var(--butter)" onClick={() => onChange(w.id)}>
-          <span className="text-[0.75rem] font-bold">{w.label.split(' ')[0]}</span>
-          <span className="mt-0.5 text-[0.625rem] font-semibold text-muted">
-            {w.label.split(' ').slice(1).join(' ')}
-          </span>
+    <div>
+      <div className="wt-rail flex items-stretch gap-1 overflow-x-auto">
+        <ScrubCell on={value === null} tone="var(--butter)" onClick={() => onChange(null)}>
+          <span className="text-[0.75rem] font-bold">Any</span>
         </ScrubCell>
-      ))}
+        {weekends.map((w) => {
+          const [days, ...month] = w.label.split(' ');
+          return (
+            <ScrubCell key={w.id} on={value === w.id} tone="var(--butter)" onClick={() => onChange(w.id)}>
+              <span className="flex items-center gap-1 text-[0.75rem] font-bold whitespace-nowrap">
+                {days}
+                {isPrePriced(w.id) ? (
+                  <span className="h-1.5 w-1.5 rounded-full bg-sage" aria-label="checked" />
+                ) : null}
+              </span>
+              <span className="mt-0.5 text-[0.625rem] font-semibold whitespace-nowrap text-muted">
+                {month.join(' ').replace(/([A-Za-z]{3})[A-Za-z]*/g, '$1')}
+              </span>
+            </ScrubCell>
+          );
+        })}
+      </div>
+      <p className="mt-2 flex items-center gap-1.5 text-[0.75rem] text-muted">
+        <span className="h-1.5 w-1.5 rounded-full bg-sage" aria-hidden />
+        Checked in advance. The others are priced live when you open a trip.
+      </p>
     </div>
   );
 }

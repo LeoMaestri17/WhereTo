@@ -1,4 +1,4 @@
-import { WINDOWS } from './catalogue';
+import { isOfferedWindow, windowFor } from './weekends';
 import type { AgeBand, Driver, PartySize } from './types';
 
 /**
@@ -59,7 +59,7 @@ function read(): TripBrief | null {
 
     // A hand-edited or stale value must not crash a page. Anything unrecognised falls back.
     const windowId =
-      parsed.windowId && WINDOWS.some((w) => w.id === parsed.windowId) ? parsed.windowId : null;
+      parsed.windowId && isOfferedWindow(parsed.windowId) ? parsed.windowId : null;
 
     return {
       origin: 'la',
@@ -120,7 +120,7 @@ export function describeDriver(driver: Driver): string {
 
 export function describeWindow(windowId: string | null): string {
   if (!windowId) return 'Any weekend';
-  return WINDOWS.find((w) => w.id === windowId)?.label ?? 'Any weekend';
+  return /^\d{4}-\d{2}-\d{2}$/.test(windowId) ? windowFor(windowId).label : 'Any weekend';
 }
 
 export function describeBudget(budget: number | null): string {

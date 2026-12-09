@@ -55,7 +55,7 @@ interface RawItinerary {
   layovers?: unknown[];
 }
 
-function toQuote(raw: RawItinerary, adults: number): FlightQuote | null {
+export function toQuote(raw: RawItinerary, adults: number): FlightQuote | null {
   const rawLegs = raw.flights ?? [];
   if (rawLegs.length === 0 || typeof raw.price !== 'number') return null;
 

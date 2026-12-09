@@ -86,6 +86,23 @@ export interface QuoteCache {
 
 const cache = raw as unknown as QuoteCache;
 
+/**
+ * Weekends priced live by /api/price during this visit, held in the browser.
+ *
+ * The one mutable thing in here, and deliberately narrow: entries are only ever added, and only
+ * from an answer the server got from the provider. The server never writes here, so nothing
+ * leaks between visitors.
+ */
+const live = new Map<string, QuoteEntry>();
+
+export function addLiveEntries(entries: (QuoteEntry | null)[]): void {
+  for (const e of entries) if (e) live.set(e.key, e);
+}
+
+export function hasLiveEntry(destination: string, window: string): boolean {
+  return live.has(quoteKey(destination, window, 'stays'));
+}
+
 export function quoteKey(destination: string, window: string, kind: 'flights' | 'stays'): string {
   return `${destination}:${window}:${kind}`;
 }
@@ -106,12 +123,13 @@ export function getQuote(
   window: string,
   kind: 'flights' | 'stays',
 ): QuoteEntry | null {
-  return cache.entries[quoteKey(destination, window, kind)] ?? null;
+  const key = quoteKey(destination, window, kind);
+  return cache.entries[key] ?? live.get(key) ?? null;
 }
 
 /** Every window warmed for a destination, soonest first. Drives the calendar view. */
 export function windowsFor(destination: string, kind: 'flights' | 'stays'): QuoteEntry[] {
-  return Object.values(cache.entries)
+  return [...Object.values(cache.entries), ...live.values()]
     .filter((e) => e.destination === destination && e.kind === kind)
     .sort((a, b) => a.window.localeCompare(b.window));
 }
