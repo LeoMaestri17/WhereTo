@@ -1,5 +1,5 @@
 {
-  "_comment": "SerpApi has no car rental engine, so this is data rather than a lookup. The rules object is the point of the file: the under-25 surcharge and the age floors are a real cost that every other travel site hides in a footnote, and this cohort is mostly 19 to 24. Rates carry source 'authored' until a real agency quote replaces them; the rules carry 'operator' because they were read off the agency's own page. Only 'compact' is listed because only 'compact' has a figure — an invented midsize rate would be worse than an absent one.",
+  "_comment": "SerpApi has no car rental engine, so these are quotes read by hand off Enterprise's own booking flow at LAX on 9 December 2026: pick-up Friday 10:00, return Sunday 18:00, three rental days, Enterprise's estimated total including taxes and fees. total25 is a renter aged 25 or over; under25Total is the same car and dates at age 24, so the difference is the young-driver surcharge exactly as Enterprise charges it, tax included. mpg is the EPA combined figure for the named model, from fueleconomy.gov.",
   "rules": {
     "los-angeles": {
       "minimumAge": 21,
@@ -8,12 +8,12 @@
         24
       ],
       "youngDriverFee": {
-        "label": "Under-25 young driver fee",
+        "label": "Under-25 surcharge",
         "provider": "Enterprise",
         "amount": 25,
         "unit": "per-vehicle-day",
         "checkedOn": "2026-09-16",
-        "note": "Enterprise states \"approximately $25.00 per day\", varying by location. Verified as a fact, soft as a figure. Applies to ages 21 to 24.",
+        "note": "Enterprise states approximately $25 a day. The figure charged is taken from each quote.",
         "source": "operator",
         "url": "https://www.enterprise.com/en/car-rental-faqs/us-renter-requirements/car-rental-under-25.html"
       },
@@ -37,29 +37,76 @@
       "note": "No major agency in California rents to under-21s. Enterprise and Avis both set the floor at 21, and only Hertz will consider a 20-year-old. A foreign licence is accepted at all three, but a debit card usually is not — the deposit hold needs a credit card in the driver's own name, which is the thing that actually stops most of this cohort."
     }
   },
-  "rates": {
-    "los-angeles": {
-      "compact": {
-        "label": "Compact hire",
-        "provider": "Enterprise, LAX",
-        "amount": 52,
-        "unit": "per-vehicle-day",
-        "checkedOn": "2026-09-16",
-        "note": "A Friday-to-Sunday weekend is three hire days, not two. Splits across the group. Collected by hand; it was previously carried at four slightly different rates per destination with no sourced reason for the difference, so it is one rate until a real quote replaces it.",
-        "source": "authored",
-        "url": "https://www.enterprise.com/en/car-rental/locations/us/ca/los-angeles.html"
-      }
-    }
-  },
   "fuel": {
     "california": {
-      "usdPerGallon": 6.0175,
-      "mpg": 30,
-      "usdPerMile": 0.2006,
-      "provider": "AAA California average, $6.0175/gal at 30 mpg",
-      "checkedOn": "2026-09-16",
+      "usdPerGallon": 5.2622,
+      "provider": "AAA California average, regular",
+      "checkedOn": "2026-12-09",
       "source": "operator",
-      "url": "https://gasprices.aaa.com/state-gas-price-averages/"
+      "url": "https://gasprices.aaa.com/?state=CA"
+    }
+  },
+  "sizes": {
+    "economy": {
+      "label": "Economy",
+      "model": "Mitsubishi Mirage or similar",
+      "seats": 4,
+      "mpg": 39,
+      "mpgSource": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2024&year2=2024&make=Mitsubishi&baseModel=Mirage"
+    },
+    "suv": {
+      "label": "Standard SUV",
+      "model": "Chevrolet Equinox or similar",
+      "seats": 5,
+      "mpg": 27,
+      "mpgSource": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Chevrolet&baseModel=Equinox"
+    },
+    "minivan": {
+      "label": "7-seat minivan",
+      "model": "Chrysler Pacifica or similar",
+      "seats": 7,
+      "mpg": 22,
+      "mpgSource": "https://www.fueleconomy.gov/feg/PowerSearch.do?action=noform&path=1&year1=2025&year2=2025&make=Chrysler&baseModel=Pacifica"
+    }
+  },
+  "quotes": {
+    "2027-01-22": {
+      "pickup": "2027-01-22T10:00",
+      "return": "2027-01-24T18:00",
+      "checkedOn": "2026-12-09",
+      "provider": "Enterprise, LAX",
+      "url": "https://www.enterprise.com/en/car-rental/locations/us/ca/los-angeles.html",
+      "economy": {
+        "total25": 287.59,
+        "under25Total": 379.48
+      },
+      "suv": {
+        "total25": 327.42,
+        "under25Total": 419.31
+      },
+      "minivan": {
+        "total25": 401.57,
+        "under25Total": 493.44
+      }
+    },
+    "2027-01-29": {
+      "pickup": "2027-01-29T10:00",
+      "return": "2027-01-31T18:00",
+      "checkedOn": "2026-12-09",
+      "provider": "Enterprise, LAX",
+      "url": "https://www.enterprise.com/en/car-rental/locations/us/ca/los-angeles.html",
+      "economy": {
+        "total25": 290.96,
+        "under25Total": 382.83
+      },
+      "suv": {
+        "total25": 379.06,
+        "under25Total": 470.93
+      },
+      "minivan": {
+        "total25": 398.19,
+        "under25Total": 490.06
+      }
     }
   }
 }

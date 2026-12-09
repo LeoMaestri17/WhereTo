@@ -80,6 +80,11 @@ export interface HotelQuote {
   reviews: number | null;
   amenities: string[];
   link?: string;
+  /** Google's pre-tax figures, kept so a stay with no all-in total can still say what it is. */
+  ratePerNightBeforeTaxUsd: number | null;
+  totalRateBeforeTaxUsd: number | null;
+  /** Google's id for the property, which is what a link to its Google Hotels page is built from. */
+  propertyToken?: string;
 }
 
 export interface HotelResult {

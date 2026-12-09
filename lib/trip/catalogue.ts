@@ -1,7 +1,7 @@
 import carsRaw from '@/data/cars.json';
 import destinationsRaw from '@/data/destinations.json';
 import warmRaw from '@/data/warm.json';
-import type { CarCatalogue, Destination } from './types';
+import type { CarCatalogue, CarSize, CarSpec, CarWindowQuote, CarPrice, Destination, PartySize } from './types';
 
 /**
  * The committed data, typed once.
@@ -58,8 +58,42 @@ export function carRules() {
   return CARS.rules['los-angeles'];
 }
 
-export function compactRate() {
-  return CARS.rates['los-angeles'].compact;
+export function carSizeFor(partySize: PartySize): CarSize {
+  return partySize <= 4 ? 'economy' : partySize === 5 ? 'suv' : 'minivan';
+}
+
+export interface CarQuote {
+  size: CarSize;
+  spec: CarSpec;
+  price: CarPrice;
+  window: CarWindowQuote;
+  /** The Friday the quote was taken for. */
+  quotedFor: string;
+  /** False when the quote was taken for another weekend and is standing in for this one. */
+  exact: boolean;
+}
+
+/**
+ * The hire for a weekend, from the quote for that weekend or, failing that, the nearest one.
+ *
+ * Every hire starts at LAX, so the price depends on the dates and the car size and nothing else.
+ * A weekend without its own quote borrows the closest quoted one for the same size, and the
+ * caller labels it an estimate with that quote's date — a real price for different dates is
+ * still a guess about these ones.
+ */
+export function carQuoteFor(windowId: string, size: CarSize): CarQuote {
+  const ids = Object.keys(CARS.quotes);
+  const exact = CARS.quotes[windowId];
+  const id = exact
+    ? windowId
+    : ids.reduce((best, id) =>
+        Math.abs(Date.parse(id) - Date.parse(windowId)) <
+        Math.abs(Date.parse(best) - Date.parse(windowId))
+          ? id
+          : best,
+      );
+  const window = CARS.quotes[id];
+  return { size, spec: CARS.sizes[size], price: window[size], window, quotedFor: id, exact: Boolean(exact) };
 }
 
 export function fuelRate() {

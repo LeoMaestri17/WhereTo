@@ -34,5 +34,5 @@ export const COST_LABEL: Record<CostCategory, string> = {
   travel: 'Getting there',
   stay: 'Beds',
   car: 'Car',
-  fees: 'Entry and fees',
+  fees: 'Food and entry',
 };

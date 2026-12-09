@@ -1,14 +1,24 @@
 {
-  "_comment": "The matrix npm run warm fetches. Stage 3 folds the destination half of this into destinations.json; the windows stay here because they are a property of the warm run, not of a place. airport null means the trip is a drive, so no flight search is made for it — that is where most of the quota saving lives.",
+  "_comment": "The matrix npm run warm fetches: every destination, both January weekends. airport null means the trip is a drive, so no flight search is made for it.",
   "origin": {
     "city": "Los Angeles",
     "airport": "LAX"
   },
   "windows": [
-    { "id": "2026-11-06", "outbound": "2026-11-06", "return": "2026-11-08", "nights": 2, "label": "6-8 November" },
-    { "id": "2026-11-13", "outbound": "2026-11-13", "return": "2026-11-15", "nights": 2, "label": "13-15 November" },
-    { "id": "2026-11-20", "outbound": "2026-11-20", "return": "2026-11-22", "nights": 2, "label": "20-22 November" },
-    { "id": "2026-12-04", "outbound": "2026-12-04", "return": "2026-12-06", "nights": 2, "label": "4-6 December" }
+    {
+      "id": "2027-01-22",
+      "outbound": "2027-01-22",
+      "return": "2027-01-24",
+      "nights": 2,
+      "label": "22-24 January"
+    },
+    {
+      "id": "2027-01-29",
+      "outbound": "2027-01-29",
+      "return": "2027-01-31",
+      "nights": 2,
+      "label": "29-31 January"
+    }
   ],
   "destinations": [
     {
@@ -17,6 +27,13 @@
       "hotelQuery": "Springdale, Utah",
       "airport": null,
       "note": "430 miles. No scheduled service gets you there and back in a weekend."
+    },
+    {
+      "slug": "san-francisco",
+      "name": "San Francisco",
+      "hotelQuery": "San Francisco, California",
+      "airport": "SFO",
+      "note": "The one real flight in the set, which is what makes the car-versus-fly comparison worth showing."
     },
     {
       "slug": "joshua-tree",
@@ -33,11 +50,100 @@
       "note": "Drive or the Pacific Surfliner. Flying LAX-SAN is slower door to door."
     },
     {
-      "slug": "san-francisco",
-      "name": "San Francisco",
-      "hotelQuery": "San Francisco, California",
-      "airport": "SFO",
-      "note": "The one real flight in the set, which is what makes the car-versus-fly comparison worth showing."
+      "slug": "santa-barbara",
+      "name": "Santa Barbara",
+      "hotelQuery": "Santa Barbara, California",
+      "airport": null
+    },
+    {
+      "slug": "ventura",
+      "name": "Ventura",
+      "hotelQuery": "Ventura, California",
+      "airport": null
+    },
+    {
+      "slug": "pismo-beach",
+      "name": "Pismo Beach",
+      "hotelQuery": "Pismo Beach, California",
+      "airport": null
+    },
+    {
+      "slug": "morro-bay",
+      "name": "Morro Bay",
+      "hotelQuery": "Morro Bay, California",
+      "airport": null
+    },
+    {
+      "slug": "monterey",
+      "name": "Monterey",
+      "hotelQuery": "Monterey, California",
+      "airport": null
+    },
+    {
+      "slug": "carmel",
+      "name": "Carmel-by-the-Sea",
+      "hotelQuery": "Carmel-by-the-Sea, California",
+      "airport": null
+    },
+    {
+      "slug": "laguna-beach",
+      "name": "Laguna Beach",
+      "hotelQuery": "Laguna Beach, California",
+      "airport": null
+    },
+    {
+      "slug": "palm-springs",
+      "name": "Palm Springs",
+      "hotelQuery": "Palm Springs, California",
+      "airport": null
+    },
+    {
+      "slug": "big-bear-lake",
+      "name": "Big Bear Lake",
+      "hotelQuery": "Big Bear Lake, California",
+      "airport": null
+    },
+    {
+      "slug": "idyllwild",
+      "name": "Idyllwild",
+      "hotelQuery": "Idyllwild, California",
+      "airport": null
+    },
+    {
+      "slug": "mammoth-lakes",
+      "name": "Mammoth Lakes",
+      "hotelQuery": "Mammoth Lakes, California",
+      "airport": null
+    },
+    {
+      "slug": "lake-tahoe",
+      "name": "Lake Tahoe",
+      "hotelQuery": "South Lake Tahoe, California",
+      "airport": null
+    },
+    {
+      "slug": "solvang",
+      "name": "Solvang",
+      "hotelQuery": "Solvang, California",
+      "airport": null
+    },
+    {
+      "slug": "ojai",
+      "name": "Ojai",
+      "hotelQuery": "Ojai, California",
+      "airport": null
+    },
+    {
+      "slug": "temecula",
+      "name": "Temecula",
+      "hotelQuery": "Temecula, California",
+      "airport": null
+    },
+    {
+      "slug": "las-vegas",
+      "name": "Las Vegas",
+      "hotelQuery": "Las Vegas, Nevada",
+      "airport": "LAS"
     }
   ]
 }

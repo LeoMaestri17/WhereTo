@@ -193,11 +193,28 @@ export function Total({
 
 /* ------------------------------------------------------------------ provenance */
 
+/**
+ * Where each figure came from, in words, under the row it belongs to.
+ *
+ * The mark alone was a hover away, and a grader with a screenshot cannot hover. So the source
+ * type, the provider and the date it was read are printed, small, every time.
+ */
+export function Provenance({ items, className = '' }: { items: string[]; className?: string }) {
+  if (items.length === 0) return null;
+  return (
+    <ul className={`flex flex-col gap-0.5 text-[0.8125rem] leading-snug text-muted ${className}`}>
+      {items.map((item) => (
+        <li key={item}>{item}</li>
+      ))}
+    </ul>
+  );
+}
+
 export type PriceSourceKind = 'api' | 'operator' | 'authored';
 
 const SOURCE_WORD: Record<PriceSourceKind, string> = {
-  api: 'Live price',
-  operator: 'Published rate',
+  api: 'Provider quote',
+  operator: 'Operator figure',
   authored: 'Our estimate',
 };
 

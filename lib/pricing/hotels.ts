@@ -36,11 +36,15 @@ export interface HotelSearchArgs {
   currency?: string;
 }
 
-const MAX_PROPERTIES = 8;
+/* Everything on the first page. The warm script picks the default and the alternatives from the
+   whole page, and picking "cheapest rated 3.8 or better" from a pre-trimmed list of the cheapest
+   eight would often find nothing. */
+const MAX_PROPERTIES = 30;
 
 interface RawRate {
   lowest?: string;
   extracted_lowest?: number;
+  extracted_before_taxes_fees?: number;
 }
 
 interface RawProperty {
@@ -52,6 +56,7 @@ interface RawProperty {
   reviews?: number;
   amenities?: string[];
   link?: string;
+  property_token?: string;
   serpapi_property_details_link?: string;
 }
 
@@ -59,8 +64,10 @@ function toQuote(raw: RawProperty): HotelQuote | null {
   if (!raw.name) return null;
   const perNight = raw.rate_per_night?.extracted_lowest ?? null;
   const total = raw.total_rate?.extracted_lowest ?? null;
+  const perNightPre = raw.rate_per_night?.extracted_before_taxes_fees ?? null;
+  const totalPre = raw.total_rate?.extracted_before_taxes_fees ?? null;
   // A property with no price is decoration — it cannot appear as a costed line.
-  if (perNight === null && total === null) return null;
+  if (perNight === null && total === null && totalPre === null) return null;
 
   return {
     name: raw.name,
@@ -71,6 +78,9 @@ function toQuote(raw: RawProperty): HotelQuote | null {
     reviews: raw.reviews ?? null,
     amenities: (raw.amenities ?? []).slice(0, 5),
     link: raw.link,
+    ratePerNightBeforeTaxUsd: perNightPre,
+    totalRateBeforeTaxUsd: totalPre,
+    propertyToken: raw.property_token,
   };
 }
 

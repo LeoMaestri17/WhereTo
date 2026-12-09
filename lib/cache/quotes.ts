@@ -35,7 +35,14 @@ export interface CachedStay {
   /** The whole stay for ONE room at the occupancy in `searchedFor`. Multiply by rooms, never by people. */
   totalRateUsd: number | null;
   rating: number | null;
+  reviews?: number | null;
   link?: string;
+  /** False when Google gave only a pre-tax price for this property. */
+  taxesIncluded?: boolean;
+  /** Google's id for the property; the link to its Google Hotels page is built from it. */
+  propertyToken?: string;
+  /** The cheapest rated 3.8 or better, or the highest rated if none is. Chosen by the warm run. */
+  isDefault?: boolean;
 }
 
 interface Common {

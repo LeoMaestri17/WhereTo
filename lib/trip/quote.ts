@@ -1,6 +1,6 @@
-import { freshness, getQuote } from '@/lib/cache/quotes';
-import { carRules, compactRate, fuelRate, type TripWindow } from './catalogue';
-import type { PriceSource, CostLine, Destination, Driver, PartySize, TransitRoute } from './types';
+import { freshness, getQuote, windowsFor, type QuoteEntry } from '@/lib/cache/quotes';
+import { carQuoteFor, carRules, carSizeFor, fuelRate, WINDOWS, type TripWindow } from './catalogue';
+import type { PriceSource, CostLine, Destination, Driver, FoodTier, PartySize, TransitRoute } from './types';
 
 /**
  * What a weekend actually costs this group.
@@ -48,6 +48,61 @@ export function perPerson(
 /** The weakest claim in a set of lines is the claim the set can make. */
 const RANK: Record<PriceSource, number> = { api: 0, operator: 1, authored: 2 };
 
+/* ------------------------------------------------------------------ provenance */
+
+const SOURCE_WORD: Record<PriceSource, string> = {
+  api: 'Provider quote',
+  operator: 'Operator figure',
+  authored: 'Our estimate',
+};
+
+/** "9 Dec 2026". The date a figure was read, not how long ago, because a screenshot outlives "2 days ago". */
+export function checkedDate(iso: string): string {
+  const d = new Date(iso.length === 10 ? `${iso}T12:00:00Z` : iso);
+  if (!Number.isFinite(d.getTime())) return iso;
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+}
+
+/**
+ * One line on where a figure came from, in words: "Provider quote · Google Hotels · checked
+ * 9 Dec 2026". Every costed line on screen carries one. Food has no provider, so it says only
+ * that it is ours.
+ */
+export function provenance(line: CostLine): string {
+  if (line.source === 'authored' && !line.url) return `${SOURCE_WORD.authored}${line.note ? ` · ${line.note}` : ''}`;
+  return `${SOURCE_WORD[line.source]} · ${line.provider} · checked ${checkedDate(line.checkedOn)}`;
+}
+
+/** What no total on this site includes, said once under every total. */
+export const NOT_INCLUDED =
+  'Not included: activities and tickets, tolls, hotel parking, drinks, souvenirs.';
+
+/* ------------------------------------------------------------------ food */
+
+export const FOOD_PER_DAY: Record<FoodTier, number> = { small: 40, default: 50, expensive: 60 };
+
+const FOOD_NOTE: Record<FoodTier, string> = {
+  small: 'a small-town rate',
+  default: 'our standard rate',
+  expensive: 'an expensive-town rate',
+};
+
+/** A Friday-to-Sunday weekend is three days of eating for two nights of beds. */
+export function foodLine(dest: Destination, window: TripWindow): CostLine {
+  const days = window.nights + 1;
+  const perDay = FOOD_PER_DAY[dest.foodTier];
+  return {
+    label: `Food, ${days} days at $${perDay} a day`,
+    provider: 'Wandertab',
+    amount: perDay * days,
+    unit: 'per-person',
+    source: 'authored',
+    url: '',
+    checkedOn: '2026-12-09',
+    note: `$${perDay} a head a day, ${FOOD_NOTE[dest.foodTier]}`,
+  };
+}
+
 export function weakestSource(lines: CostLine[]): PriceSource {
   return lines.reduce<PriceSource>(
     (worst, l) => (RANK[l.source] > RANK[worst] ? l.source : worst),
@@ -70,6 +125,8 @@ export interface TripRow {
   source: PriceSource;
   /** "checked 3 days ago", when any line in the row came from a real lookup. */
   checkedLabel: string | null;
+  /** Where each figure in the row came from, one entry per distinct source, in words. */
+  provenance: string[];
   bookingLink?: string;
   /** Door to door, one way. Only the travel row has one. */
   hoursEachWay?: number;
@@ -101,33 +158,40 @@ export function stayRow(
   const rooms = roomsFor(partySize);
   const cached = getQuote(dest.slug, window.id, 'stays');
   const priced = cached?.stays.filter((s) => s.totalRateUsd !== null) ?? [];
-  const cheapest =
-    stayIndex !== null && priced[stayIndex] ? priced[stayIndex] : (priced[0] ?? null);
+  const chosen =
+    stayIndex !== null && priced[stayIndex] ? priced[stayIndex] : (priced[defaultStayIndex(priced)] ?? null);
 
-  if (cached && cheapest && cheapest.totalRateUsd !== null) {
+  if (cached && chosen && chosen.totalRateUsd !== null) {
+    const preTax = chosen.taxesIncluded === false;
     const line: CostLine = {
-      label: `${cheapest.name}, ${window.nights} nights`,
+      label: `${chosen.name}, ${window.nights} nights`,
       provider: cached.provider,
-      amount: cheapest.totalRateUsd,
+      amount: chosen.totalRateUsd,
       unit: 'per-room-stay',
       source: 'api',
-      url: cheapest.link ?? cached.query,
+      url: chosen.link ?? cached.query,
       checkedOn: cached.fetchedAt,
-      note: cached.searchedFor,
+      note: preTax
+        ? 'Before tax: Google gave no all-in price for this one'
+        : `All-in for one room for 2 adults, taxes and fees included`,
     };
     return {
       kind: 'stay',
-      title: cheapest.name,
+      title: chosen.name,
       detail: [
         `${rooms} ${rooms === 1 ? 'room' : 'rooms'}, ${window.nights} nights`,
-        cheapest.rating ? `${cheapest.type}, rated ${cheapest.rating}` : cheapest.type,
-      ],
+        chosen.rating
+          ? `Rated ${chosen.rating}${chosen.reviews ? ` (${chosen.reviews.toLocaleString('en-US')} reviews)` : ''}`
+          : chosen.type,
+        preTax ? 'Before tax' : '',
+      ].filter(Boolean),
       lines: [line],
       perPersonTotal: perPerson(line, partySize, window.nights, rooms),
       available: true,
       source: 'api',
       checkedLabel: freshness(cached.fetchedAt, now).label,
-      bookingLink: cheapest.link,
+      provenance: [provenance(line)],
+      bookingLink: chosen.link,
     };
   }
 
@@ -137,7 +201,7 @@ export function stayRow(
   const line: CostLine = {
     label: `${window.nights} nights, ${partySize} ${partySize === 1 ? 'person' : 'people'}`,
     provider: 'Collected by hand, not yet quoted',
-    amount: dest.seededStayTotals[partySize - 1],
+    amount: dest.seededStayTotals[Math.min(partySize, dest.seededStayTotals.length) - 1],
     unit: 'per-party',
     source: 'authored',
     url: `https://www.google.com/travel/hotels/${encodeURIComponent(dest.hotelQuery)}`,
@@ -155,17 +219,25 @@ export function stayRow(
     available: true,
     source: 'authored',
     checkedLabel: null,
+    provenance: [provenance(line)],
   };
+}
+
+/** Which stay the warm run marked as the default, or the first if it marked none. */
+export function defaultStayIndex(stays: { isDefault?: boolean }[]): number {
+  const i = stays.findIndex((s) => s.isDefault);
+  return i === -1 ? 0 : i;
 }
 
 /* ------------------------------------------------------------------ travel */
 
-function fuelLine(dest: Destination): CostLine {
+function fuelLine(dest: Destination, partySize: PartySize): CostLine {
   const fuel = fuelRate();
+  const { spec } = carQuoteFor(WINDOWS[0].id, carSizeFor(partySize));
   return {
     label: `Fuel, ${dest.drive.roundTripMiles} miles round trip`,
-    provider: fuel.provider,
-    amount: Math.round(dest.drive.roundTripMiles * fuel.usdPerMile),
+    provider: `${fuel.provider}, $${fuel.usdPerGallon.toFixed(2)} a gallon, at ${spec.mpg} mpg (EPA, ${spec.model.replace(' or similar', '')})`,
+    amount: Math.round((dest.drive.roundTripMiles / spec.mpg) * fuel.usdPerGallon),
     unit: 'per-party',
     /* A sourced price times a guessed distance is a guess. The fuel rate is the AAA state
        average either way, but the line only claims that credibility once the mileage is real. */
@@ -185,7 +257,7 @@ interface TravelOption {
 }
 
 function driveOption(dest: Destination, window: TripWindow, partySize: PartySize): TravelOption {
-  const line = fuelLine(dest);
+  const line = fuelLine(dest, partySize);
   return {
     id: 'drive',
     row: {
@@ -197,6 +269,7 @@ function driveOption(dest: Destination, window: TripWindow, partySize: PartySize
       available: true,
       source: line.source,
       checkedLabel: null,
+      provenance: [provenance(line)],
       hoursEachWay: dest.drive.hoursEachWay,
       hoursNote: dest.drive.hoursNote,
     },
@@ -213,7 +286,12 @@ function transitOption(
 
   /* A flight has a real quote in the cache; a train does not, because SerpApi has no engine for
      one. So the same row is `quoted` for San Francisco and `seeded` for San Diego, and says so. */
-  const cached = dest.airport ? getQuote(dest.slug, window.id, 'flights') : null;
+  const exact = dest.airport ? getQuote(dest.slug, window.id, 'flights') : null;
+  /* No fare for these dates (Google Flights returned nothing for LAX-LAS on 22 January): borrow
+     the nearest weekend that has one, and call it an estimate with that quote's date. */
+  const cached: Extract<QuoteEntry, { kind: 'flights' }> | null =
+    exact ??
+    (dest.airport ? (nearestEntry(windowsFor(dest.slug, 'flights'), window.id) as Extract<QuoteEntry, { kind: 'flights' }> | null) : null);
   const cheapest = cached?.flights[0] ?? null;
 
   const fare: CostLine =
@@ -223,10 +301,10 @@ function transitOption(
           provider: `${cheapest.airline}, via ${cached.provider}`,
           amount: cheapest.perPersonUsd,
           unit: 'per-person',
-          source: 'api',
+          source: exact ? 'api' : 'authored',
           url: cheapest.bookingLink ?? dest.transit.fare.url,
           checkedOn: cached.fetchedAt,
-          note: cached.searchedFor,
+          note: exact ? cached.searchedFor : `The fare for ${labelFor(cached.window)}, not these dates`,
         }
       : dest.transit.fare;
 
@@ -246,6 +324,7 @@ function transitOption(
       available: true,
       source: weakestSource(lines),
       checkedLabel: cached ? freshness(cached.fetchedAt, now).label : null,
+      provenance: unique(lines.map(provenance)),
       bookingLink: cheapest?.bookingLink,
       hoursEachWay: dest.transit.hoursEachWay,
       hoursNote: dest.transit.hoursNote,
@@ -262,7 +341,29 @@ export function carRow(
   driver: Driver,
 ): TripRow {
   const rules = carRules();
-  const rate = compactRate();
+  const days = window.nights + 1;
+  const car = carQuoteFor(window.id, carSizeFor(partySize));
+  const shared = {
+    provider: car.window.provider,
+    unit: 'per-party' as const,
+    source: (car.exact ? 'operator' : 'authored') as PriceSource,
+    url: car.window.url,
+    checkedOn: car.window.checkedOn,
+  };
+  const rate: CostLine = {
+    ...shared,
+    label: `${car.spec.label} hire, ${days} days, ${car.spec.model}`,
+    amount: car.price.total25,
+    note: car.exact
+      ? 'Friday 10:00 to Sunday 18:00, taxes and fees included'
+      : `Quoted for ${labelFor(car.quotedFor)}, not these dates`,
+  };
+  const surcharge: CostLine = {
+    ...shared,
+    label: 'Under-25 surcharge',
+    amount: Math.round((car.price.under25Total - car.price.total25) * 100) / 100,
+    note: 'The difference between the same car quoted at 24 and at 25, tax included',
+  };
 
   /* Short enough to sit on a row. The agency detail belongs in the car panel, not here. */
   const blockedReason = !driver.hasLicence
@@ -276,18 +377,16 @@ export function carRow(
   const lines: CostLine[] = [rate];
   /* The surcharge goes in the headline, not a footnote. It is the single cost other travel sites
      hide from exactly this cohort, and it is often larger than the saving they came for. */
-  if (driver.ageBand === '21-24') lines.push(rules.youngDriverFee);
+  if (driver.ageBand === '21-24') lines.push(surcharge);
   if (dest.parkingPerNight) lines.push(dest.parkingPerNight);
-
-  const days = window.nights + 1;
 
   return {
     kind: 'car',
-    title: canHire ? `${rate.provider}, ${days} days` : 'No hire available',
+    title: canHire ? `Enterprise ${car.spec.label.toLowerCase()}, ${days} days` : 'No hire available',
     detail: canHire
       ? [
-          `${days} days`,
-          driver.ageBand === '21-24' ? `+${money(rules.youngDriverFee.amount)}/day under 25` : '',
+          car.spec.model,
+          driver.ageBand === '21-24' ? `+${money(surcharge.amount)} under-25 surcharge` : '',
           dest.parkingPerNight ? `+${money(dest.parkingPerNight.amount)}/night parking` : '',
         ].filter(Boolean)
       : [],
@@ -299,7 +398,24 @@ export function carRow(
     blockedReason: canHire ? undefined : blockedReason,
     source: canHire ? weakestSource(lines) : 'operator',
     checkedLabel: null,
+    provenance: canHire ? unique(lines.map(provenance)) : [],
   };
+}
+
+function unique(items: string[]): string[] {
+  return [...new Set(items)];
+}
+
+function labelFor(windowId: string): string {
+  return WINDOWS.find((w) => w.id === windowId)?.label ?? checkedDate(windowId);
+}
+
+function nearestEntry(entries: QuoteEntry[], windowId: string): QuoteEntry | null {
+  let best: QuoteEntry | null = null;
+  for (const e of entries) {
+    if (!best || Math.abs(Date.parse(e.window) - Date.parse(windowId)) < Math.abs(Date.parse(best.window) - Date.parse(windowId))) best = e;
+  }
+  return best;
 }
 
 /* ------------------------------------------------------------------ choosing */
@@ -383,7 +499,7 @@ export function optionsFor(
     const cached = getQuote(dest.slug, window.id, 'stays');
     const priced = cached?.stays.filter((s) => s.totalRateUsd !== null) ?? [];
     const rooms = roomsFor(partySize);
-    const chosenIndex = choices.stayIndex ?? 0;
+    const chosenIndex = choices.stayIndex ?? defaultStayIndex(priced);
 
     if (priced.length === 0) {
       return [
@@ -398,7 +514,7 @@ export function optionsFor(
       ];
     }
 
-    return priced.slice(0, 6).map((property, i) => ({
+    return priced.slice(0, 5).map((property, i) => ({
       id: String(i),
       title: property.name,
       tradeoff: [
@@ -458,6 +574,10 @@ export interface TripQuote {
   /** Travel, stay, car — in the order the build canvas shows them. Always three. */
   rows: [TripRow, TripRow, TripRow];
   fees: { lines: CostLine[]; perPersonTotal: number };
+  /** Our estimate, and the only one on a fully checked trip. Counted in the total. */
+  food: { line: CostLine; perPersonTotal: number };
+  /** Every line in the total that is our estimate rather than a checked figure. */
+  estimates: CostLine[];
   /** Null when this group cannot reach this destination at all. */
   perPersonTotal: number | null;
   partyTotal: number | null;
@@ -503,6 +623,7 @@ function noCarRow(): TripRow {
     available: true,
     source: 'operator',
     checkedLabel: null,
+    provenance: [],
   };
 }
 
@@ -533,6 +654,8 @@ export function quoteTrip(
   };
 
   const hire = carRow(dest, window, partySize, driver);
+  const food = { line: foodLine(dest, window), perPersonTotal: 0 };
+  food.perPersonTotal = perPerson(food.line, partySize, window.nights);
 
   /* Driving costs the fuel AND the vehicle, so the comparison counts both or it flatters the
      car. The hire and the parking are most of it, and the parking is the whole argument in
@@ -611,14 +734,16 @@ export function quoteTrip(
           blockedReason: hire.blockedReason,
           source: 'operator',
           checkedLabel: null,
+          provenance: [],
         },
         stay,
         hire,
       ];
 
   const perPersonTotal = reachable
-    ? chosen!.perPersonTotal + stay.perPersonTotal + fees.perPersonTotal
+    ? chosen!.perPersonTotal + stay.perPersonTotal + fees.perPersonTotal + food.perPersonTotal
     : null;
+  const counted = [...rows.flatMap((r) => r.lines), ...fees.lines, food.line];
 
   return {
     destination: dest,
@@ -628,6 +753,8 @@ export function quoteTrip(
     rooms,
     rows,
     fees,
+    food,
+    estimates: counted.filter((l) => l.source === 'authored'),
     perPersonTotal,
     partyTotal: perPersonTotal === null ? null : perPersonTotal * partySize,
     source: weakestSource([...rows.flatMap((r) => r.lines), ...fees.lines]),

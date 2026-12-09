@@ -10,7 +10,7 @@
  * like a price. So these are assertions rather than output to eyeball, and the ones that matter
  * most are the unit cases and the eligibility cases.
  */
-import { DESTINATIONS, DESTINATIONS_BY_SLUG, WINDOWS, carRules, compactRate } from '../lib/trip/catalogue';
+import { CARS, DESTINATIONS, DESTINATIONS_BY_SLUG, WINDOWS, carRules } from '../lib/trip/catalogue';
 import { perPerson, quoteTrip, roomsFor, weakestSource } from '../lib/trip/quote';
 import type { CostLine, Driver, Unit } from '../lib/trip/types';
 
@@ -46,7 +46,7 @@ function allLines(): CostLine[] {
     if (d.transit) lines.push(d.transit.fare, ...(d.transit.local ? [d.transit.local] : []));
     if (d.parkingPerNight) lines.push(d.parkingPerNight);
   }
-  lines.push(compactRate(), carRules().youngDriverFee);
+  lines.push(carRules().youngDriverFee);
   return lines;
 }
 
@@ -57,7 +57,8 @@ function main(): void {
     'every slug is unique',
     new Set(DESTINATIONS.map((d) => d.slug)).size === DESTINATIONS.length,
   );
-  check('four windows', WINDOWS.length === 4, `got ${WINDOWS.length}`);
+  check('two windows', WINDOWS.length === 2, `got ${WINDOWS.length}`);
+  check('every window has a car quote for every size', WINDOWS.every((w) => ['economy', 'suv', 'minivan'].every((s) => (CARS.quotes[w.id] as unknown as Record<string, { total25: number }>)?.[s]?.total25 > 0)));
   check(
     'every window is a Friday',
     WINDOWS.every((w) => new Date(`${w.outbound}T12:00:00Z`).getUTCDay() === 5),
@@ -96,7 +97,7 @@ function main(): void {
   );
   check(
     'every destination has five seeded stay totals',
-    DESTINATIONS.every((d) => d.seededStayTotals.length === 5 && d.seededStayTotals.every((n) => n > 0)),
+    DESTINATIONS.every((d) => d.seededStayTotals.length >= 5 && d.seededStayTotals.every((n) => n > 0)),
   );
   check(
     'every itinerary item states its catch',
@@ -110,7 +111,7 @@ function main(): void {
   check('all lines link to a page you can check', lines.every((l) => /^https?:\/\//.test(l.url)));
   check('all lines carry a check date', lines.every((l) => /^\d{4}-\d{2}-\d{2}/.test(l.checkedOn)));
   check('the park fees are operator-sourced, not authored', DESTINATIONS_BY_SLUG.zion.fees.every((f) => f.source === 'operator'));
-  check('the hire rate owns up to being authored', compactRate().source === 'authored');
+  check('the hire quotes carry the date they were read', Object.values(CARS.quotes).every((q) => /^\d{4}-\d{2}-\d{2}$/.test(q.checkedOn)));
   check('the under-25 fee is operator-sourced', carRules().youngDriverFee.source === 'operator');
   check('the weakest claim wins', weakestSource([{ source: 'api' } as CostLine, { source: 'authored' } as CostLine]) === 'authored');
 
@@ -167,10 +168,11 @@ function main(): void {
   const older = quoteTrip(zion, WINDOW, 4, OLDER);
   check('a 21-to-24 driver pays more than a 25-plus one', (young.perPersonTotal ?? 0) > (older.perPersonTotal ?? 0));
   const gap = (young.perPersonTotal ?? 0) - (older.perPersonTotal ?? 0);
-  // $25/day over three hire days, split four ways.
-  check('the gap is exactly the fee, split', Math.abs(gap - (25 * 3) / 4) < 0.01, `got ${gap.toFixed(2)}`);
+  // Enterprise's quote at 24 minus its quote at 25 for the same car, split four ways.
+  const econ = CARS.quotes[WINDOW.id].economy;
+  check('the gap is exactly the surcharge, split', Math.abs(gap - (econ.under25Total - econ.total25) / 4) < 0.01, `got ${gap.toFixed(2)}`);
   const carRowYoung = young.rows.find((r) => r.kind === 'car');
-  check('and the car row says so on its face', carRowYoung?.detail.some((d) => d.includes('under 25')) === true, JSON.stringify(carRowYoung?.detail));
+  check('and the car row says so on its face', carRowYoung?.detail.some((d) => d.includes('under-25')) === true, JSON.stringify(carRowYoung?.detail));
 
   heading('8. A carless group still gets San Diego');
   const sd = DESTINATIONS_BY_SLUG['san-diego'];
@@ -193,17 +195,17 @@ function main(): void {
       `${dest.slug}: every priced row carries detail`,
       q.rows.every((r) => r.perPersonTotal === 0 || r.detail.filter(Boolean).length > 0),
     );
-    const sum = q.rows.reduce((s, r) => s + r.perPersonTotal, 0) + q.fees.perPersonTotal;
+    const sum = q.rows.reduce((s, r) => s + r.perPersonTotal, 0) + q.fees.perPersonTotal + q.food.perPersonTotal;
     check(`${dest.slug}: the total is the sum of its rows`, Math.abs((q.perPersonTotal ?? 0) - sum) < 0.01, `${q.perPersonTotal} vs ${sum}`);
     check(`${dest.slug}: the party total is the per-person times the party`, Math.abs((q.partyTotal ?? 0) - (q.perPersonTotal ?? 0) * 4) < 0.01);
   }
 
-  heading('10. With an empty cache every stay is honestly seeded');
+  heading('10. Every stay on a checked weekend is a provider quote with a date');
   for (const dest of DESTINATIONS) {
     const q = quoteTrip(dest, WINDOW, 2, OLDER);
     const stay = q.rows[1];
-    check(`${dest.slug}: the stay row is marked authored until a warm run`, stay.source === 'authored', stay.source);
-    check(`${dest.slug}: and claims no check date`, stay.checkedLabel === null);
+    check(`${dest.slug}: the stay row is a provider quote`, stay.source === 'api', stay.source);
+    check(`${dest.slug}: and says when it was checked`, stay.provenance.some((p) => p.includes('checked')), stay.provenance.join(' | '));
   }
 
   heading('11. A bigger group is cheaper a head, because the car splits');
@@ -250,18 +252,15 @@ function main(): void {
   const sf = DESTINATIONS_BY_SLUG['san-francisco'];
   const sfQuote = quoteTrip(sf, WINDOW, 4, OLDER);
   check('San Francisco has two ways in', sfQuote.alternative !== null);
-  check(
-    'driving is cheaper but flying is quicker, so it is a close call',
-    sfQuote.closeCall,
-    `drive ${sfQuote.rows[0].title}, alternative ${sfQuote.alternative?.label}`,
-  );
-  check('and the verdict asks rather than tells', sfQuote.verdict.startsWith('Your call'), sfQuote.verdict);
-  check('the cheaper one is pre-filled, so no row is empty', sfQuote.perPersonTotal !== null);
-  check(
-    'the alternative costs more but saves hours',
-    (sfQuote.alternative?.perPersonTotal ?? 0) > (sfQuote.perPersonTotal ?? 0) - (sfQuote.rows[1].perPersonTotal + sfQuote.fees.perPersonTotal) &&
-      (sfQuote.alternative?.hoursEachWay ?? 99) < sfQuote.rows[0].hoursEachWay!,
-  );
+  /* Which way wins depends on the fares that came back, so this checks the rule, not the
+     outcome: a close call exactly when neither option wins on both money and time. */
+  const sfTravel = sfQuote.rows[0].perPersonTotal + sfQuote.rows[2].perPersonTotal;
+  const sfAlt = sfQuote.alternative!;
+  const sfCheaper = sfTravel <= sfAlt.perPersonTotal;
+  const sfFaster = (sfQuote.rows[0].hoursEachWay ?? 0) <= sfAlt.hoursEachWay;
+  check('it is a close call exactly when neither way wins on both', sfQuote.closeCall === (sfCheaper !== sfFaster), sfQuote.verdict);
+  check('and a close call is asked, not told', !sfQuote.closeCall || sfQuote.verdict.startsWith('Your call'), sfQuote.verdict);
+  check('the cheaper one is pre-filled, so no row is empty', sfQuote.perPersonTotal !== null && sfCheaper);
 
   const sdQuote = quoteTrip(DESTINATIONS_BY_SLUG['san-diego'], WINDOW, 4, OLDER);
   check('San Diego is a close call the other way round', sdQuote.closeCall, sdQuote.verdict);

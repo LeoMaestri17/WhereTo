@@ -1,0 +1,2033 @@
+{
+  "engine": "google_flights",
+  "params": {
+    "engine": "google_flights",
+    "departure_id": "LAX",
+    "arrival_id": "SFO",
+    "outbound_date": "2027-01-29",
+    "return_date": "2027-01-31",
+    "type": 1,
+    "adults": 1,
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us"
+  },
+  "recordedAt": "2026-12-09T09:58:33.389Z",
+  "data": {
+    "search_parameters": {
+      "engine": "google_flights",
+      "hl": "en",
+      "gl": "us",
+      "type": "1",
+      "departure_id": "LAX",
+      "arrival_id": "SFO",
+      "outbound_date": "2027-01-29",
+      "return_date": "2027-01-31",
+      "adults": 1,
+      "currency": "USD"
+    },
+    "best_flights": [
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 17:33"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 19:04"
+            },
+            "duration": 91,
+            "airplane": "Airbus A321",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 3307",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 77 kg"
+            ]
+          }
+        ],
+        "total_duration": 91,
+        "carbon_emissions": {
+          "this_flight": 77000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -26
+        },
+        "price": 83,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pHT1RNek1EY2FDZ2pvUUJBQ0dnTlZVMFE0SEhEb1FBPT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkY5IiwiMzMwNyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 08:00"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 09:29"
+            },
+            "duration": 89,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 201",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 81 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 89,
+        "carbon_emissions": {
+          "this_flight": 82000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -21
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZCVXpJd01Sb0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiMjAxIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 09:30"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 11:02"
+            },
+            "duration": 92,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 719",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 89 kg"
+            ]
+          }
+        ],
+        "total_duration": 92,
+        "carbon_emissions": {
+          "this_flight": 89000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -14
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZFVERjeE9Sb0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiNzE5Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 09:37"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 11:17"
+            },
+            "duration": 100,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 6249",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 114 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 100,
+        "carbon_emissions": {
+          "this_flight": 114000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 10
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRZeU5Ea2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiNjI0OSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 09:45"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 11:15"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737-700 (Scimitar Winglets) Pax",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2105",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "Stream media to your device",
+              "Carbon emissions estimate: 99 kg"
+            ]
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 99000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -5
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pYVGpJeE1EVWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIldOIiwiMjEwNSJdXV0="
+      }
+    ],
+    "other_flights": [
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 06:40"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 08:20"
+            },
+            "duration": 100,
+            "airplane": "Embraer 175",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 3073",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Stream media to your device",
+              "Carbon emissions estimate: 109 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as Alaska SkyWest"
+          }
+        ],
+        "total_duration": 100,
+        "carbon_emissions": {
+          "this_flight": 109000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 5
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCVXpNd056TWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiMzA3MyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:25"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 08:50"
+            },
+            "duration": 85,
+            "airplane": "Boeing 737-700 (Scimitar Winglets) Pax",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 4820",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "Stream media to your device",
+              "Carbon emissions estimate: 99 kg"
+            ]
+          }
+        ],
+        "total_duration": 85,
+        "carbon_emissions": {
+          "this_flight": 99000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -5
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pYVGpRNE1qQWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIldOIiwiNDgyMCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:30"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 09:09"
+            },
+            "duration": 99,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 6501",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 114 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 99,
+        "carbon_emissions": {
+          "this_flight": 114000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 10
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRZMU1ERWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiNjUwMSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:35"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 09:04"
+            },
+            "duration": 89,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 1421",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 89 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 89,
+        "carbon_emissions": {
+          "this_flight": 89000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -14
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERFME1qRWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMTQyMSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 08:54"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 10:24"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 307",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 87 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 87000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -16
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZCVXpNd054b0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiMzA3Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 11:55"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 13:35"
+            },
+            "duration": 100,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 6507",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 114 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 100,
+        "carbon_emissions": {
+          "this_flight": 114000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 10
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRZMU1EY2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiNjUwNyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 12:35"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 14:05"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2272",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 81 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 81000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -22
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERJeU56SWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMjI3MiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 13:21"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 14:48"
+            },
+            "duration": 87,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 233",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 81 kg"
+            ]
+          }
+        ],
+        "total_duration": 87,
+        "carbon_emissions": {
+          "this_flight": 82000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -21
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZCVXpJek14b0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiMjMzIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 13:58"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 15:35"
+            },
+            "duration": 97,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 4952",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 114 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 97,
+        "carbon_emissions": {
+          "this_flight": 114000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 10
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRRNU5USWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiNDk1MiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 14:29"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 15:58"
+            },
+            "duration": 89,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2267",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 89 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 89,
+        "carbon_emissions": {
+          "this_flight": 89000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -14
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERJeU5qY2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMjI2NyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 16:56"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 18:34"
+            },
+            "duration": 98,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 4919",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 114 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 98,
+        "carbon_emissions": {
+          "this_flight": 114000,
+          "typical_for_this_route": 104000,
+          "difference_percent": 10
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRRNU1Ua2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiNDkxOSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 17:35"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 19:04"
+            },
+            "duration": 89,
+            "airplane": "Airbus A321neo",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2197",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 67 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 89,
+        "carbon_emissions": {
+          "this_flight": 68000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -35
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERJeE9UY2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMjE5NyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 18:05"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 19:33"
+            },
+            "duration": 88,
+            "airplane": "Boeing 737",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 350",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 87 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 88,
+        "carbon_emissions": {
+          "this_flight": 87000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -16
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZCVXpNMU1Cb0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiMzUwIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:35"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 21:05"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737-700 (Scimitar Winglets) Pax",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2069",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "Stream media to your device",
+              "Carbon emissions estimate: 99 kg"
+            ]
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 99000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -5
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pYVGpJd05qa2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIldOIiwiMjA2OSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:55"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 21:27"
+            },
+            "duration": 92,
+            "airplane": "Airbus A321neo",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 1758",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 75 kg"
+            ]
+          }
+        ],
+        "total_duration": 92,
+        "carbon_emissions": {
+          "this_flight": 76000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -27
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRFM05UZ2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiMTc1OCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:58"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 21:25"
+            },
+            "duration": 87,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 1559",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 81 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 87,
+        "carbon_emissions": {
+          "this_flight": 81000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -22
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERFMU5Ua2FDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMTU1OSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 20:00"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 21:27"
+            },
+            "duration": 87,
+            "airplane": "Boeing 737",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 411",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 87 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 87,
+        "carbon_emissions": {
+          "this_flight": 87000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -16
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZCVXpReE1Sb0xDS21DQVJBQ0dnTlZVMFE0SEhDcGdnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiNDExIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 21:13"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 22:44"
+            },
+            "duration": 91,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2986",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 81 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 91,
+        "carbon_emissions": {
+          "this_flight": 81000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -22
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pFVERJNU9EWWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkRMIiwiMjk4NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 21:37"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 23:09"
+            },
+            "duration": 92,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 3176",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 80 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 92,
+        "carbon_emissions": {
+          "this_flight": 80000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -23
+        },
+        "price": 167,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pCUVRNeE56WWFDd2lwZ2dFUUFob0RWVk5FT0J4d3FZSUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFBIiwiMzE3NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 12:45"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 14:10"
+            },
+            "duration": 85,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2280",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 73 kg"
+            ]
+          }
+        ],
+        "total_duration": 85,
+        "carbon_emissions": {
+          "this_flight": 74000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -29
+        },
+        "price": 172,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pYVGpJeU9EQWFDd2lkaGdFUUFob0RWVk5FT0J4d25ZWUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIldOIiwiMjI4MCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 15:44"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 17:10"
+            },
+            "duration": 86,
+            "airplane": "Boeing 737",
+            "airline": "Alaska",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+            "travel_class": "Economy",
+            "flight_number": "AS 91",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 87 kg"
+            ]
+          }
+        ],
+        "total_duration": 86,
+        "carbon_emissions": {
+          "this_flight": 87000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -16
+        },
+        "price": 172,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AS.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1JCVXpreEdnc0luWVlCRUFJYUExVlRSRGdjY0oyR0FRPT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIkFTIiwiOTEiXV1d"
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 06:00"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 07:34"
+            },
+            "duration": 94,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 2492",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ]
+          }
+        ],
+        "total_duration": 94,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRJME9USWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMjQ5MiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:25"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 08:59"
+            },
+            "duration": 94,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 336",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 94,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZWUVRNek5ob0xDSkdLQVJBQ0dnTlZVMFE0SEhDUmlnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMzM2Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 09:30"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 11:05"
+            },
+            "duration": 95,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1293",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ]
+          }
+        ],
+        "total_duration": 95,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRFeU9UTWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMTI5MyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 10:51"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 12:25"
+            },
+            "duration": 94,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 2199",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 94,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRJeE9Ua2FDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMjE5OSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 11:35"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 13:10"
+            },
+            "duration": 95,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 2831",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 95,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRJNE16RWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMjgzMSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 13:10"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 14:45"
+            },
+            "duration": 95,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 469",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 95,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZWUVRRMk9Sb0xDSkdLQVJBQ0dnTlZVMFE0SEhDUmlnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiNDY5Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 15:05"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 16:36"
+            },
+            "duration": 91,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 2019",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 91,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRJd01Ua2FDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMjAxOSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 16:30"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 18:00"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1210",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ]
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRFeU1UQWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMTIxMCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 18:40"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 20:10"
+            },
+            "duration": 90,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 770",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ]
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1ZWUVRjM01Cb0xDSkdLQVJBQ0dnTlZVMFE0SEhDUmlnRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiNzcwIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:45"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 21:26"
+            },
+            "duration": 101,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1195",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 101,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRFeE9UVWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMTE5NSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 21:25"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 23:00"
+            },
+            "duration": 95,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 2056",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 84 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 95,
+        "carbon_emissions": {
+          "this_flight": 85000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -18
+        },
+        "price": 177,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pWUVRJd05UWWFDd2lSaWdFUUFob0RWVk5FT0J4d2tZb0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIlVBIiwiMjA1NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 17:00"
+            },
+            "arrival_airport": {
+              "name": "San Francisco International Airport",
+              "id": "SFO",
+              "time": "2027-01-29 18:25"
+            },
+            "duration": 85,
+            "airplane": "Boeing 737-700 (Scimitar Winglets) Pax",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 1100",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "Stream media to your device",
+              "Carbon emissions estimate: 99 kg"
+            ]
+          }
+        ],
+        "total_duration": 85,
+        "carbon_emissions": {
+          "this_flight": 99000,
+          "typical_for_this_route": 104000,
+          "difference_percent": -5
+        },
+        "price": 182,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJT0d4TFZGRndVM0V0TFc5QlEyVkpOMEZDUnkwdExTMHRMUzB0TFMxd1ptUm9PVUZCUVVGQlIzTmFTbXRuU0Y5alVGTkJFZ1pYVGpFeE1EQWFDd2lGamdFUUFob0RWVk5FT0J4d2hZNEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJTRk8iLG51bGwsIldOIiwiMTEwMCJdXV0="
+      }
+    ],
+    "price_insights": {
+      "lowest_price": 83,
+      "price_level": "typical",
+      "typical_price_range": [
+        70,
+        185
+      ],
+      "price_history": [
+        [
+          1791615600,
+          123
+        ],
+        [
+          1791702000,
+          123
+        ],
+        [
+          1791788400,
+          123
+        ],
+        [
+          1791874800,
+          123
+        ],
+        [
+          1791961200,
+          134
+        ],
+        [
+          1792047600,
+          89
+        ],
+        [
+          1792134000,
+          89
+        ],
+        [
+          1792220400,
+          157
+        ],
+        [
+          1792306800,
+          138
+        ],
+        [
+          1792393200,
+          103
+        ],
+        [
+          1792479600,
+          103
+        ],
+        [
+          1792566000,
+          103
+        ],
+        [
+          1792652400,
+          103
+        ],
+        [
+          1792738800,
+          94
+        ],
+        [
+          1792825200,
+          103
+        ],
+        [
+          1792911600,
+          103
+        ],
+        [
+          1792998000,
+          107
+        ],
+        [
+          1793084400,
+          58
+        ],
+        [
+          1793170800,
+          58
+        ],
+        [
+          1793257200,
+          53
+        ],
+        [
+          1793343600,
+          53
+        ],
+        [
+          1793430000,
+          53
+        ],
+        [
+          1793516400,
+          53
+        ],
+        [
+          1793606400,
+          53
+        ],
+        [
+          1793692800,
+          53
+        ],
+        [
+          1793779200,
+          62
+        ],
+        [
+          1793865600,
+          62
+        ],
+        [
+          1793952000,
+          62
+        ],
+        [
+          1794038400,
+          66
+        ],
+        [
+          1794124800,
+          66
+        ],
+        [
+          1794211200,
+          66
+        ],
+        [
+          1794297600,
+          66
+        ],
+        [
+          1794384000,
+          78
+        ],
+        [
+          1794470400,
+          107
+        ],
+        [
+          1794556800,
+          107
+        ],
+        [
+          1794643200,
+          107
+        ],
+        [
+          1794729600,
+          107
+        ],
+        [
+          1794816000,
+          107
+        ],
+        [
+          1794902400,
+          107
+        ],
+        [
+          1794988800,
+          107
+        ],
+        [
+          1795075200,
+          83
+        ],
+        [
+          1795161600,
+          83
+        ],
+        [
+          1795248000,
+          83
+        ],
+        [
+          1795334400,
+          83
+        ],
+        [
+          1795420800,
+          98
+        ],
+        [
+          1795507200,
+          141
+        ],
+        [
+          1795593600,
+          152
+        ],
+        [
+          1795680000,
+          160
+        ],
+        [
+          1795766400,
+          160
+        ],
+        [
+          1795852800,
+          160
+        ],
+        [
+          1795939200,
+          117
+        ],
+        [
+          1796025600,
+          117
+        ],
+        [
+          1796112000,
+          101
+        ],
+        [
+          1796198400,
+          101
+        ],
+        [
+          1796284800,
+          101
+        ],
+        [
+          1796371200,
+          123
+        ],
+        [
+          1796457600,
+          83
+        ],
+        [
+          1796544000,
+          83
+        ],
+        [
+          1796630400,
+          108
+        ],
+        [
+          1796716800,
+          83
+        ],
+        [
+          1796803200,
+          83
+        ]
+      ]
+    },
+    "airports": [
+      {
+        "departure": [
+          {
+            "airport": {
+              "id": "LAX",
+              "name": "Los Angeles International Airport"
+            },
+            "city": "Los Angeles",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFuS2Y5_b7ZIl-g2Hm7jnG7zoi2uk0CQltF_DFbp6gIzfYznnOB6uJm9d6ePT5PJO5XM1j8vigwCNxRA",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4B0K7etaN3KgEgtU5dJajdcmLtB5QSDRYr4KqcwH1iWxMm7TIqwtcUTTHD5AmNyeeFIpVpTnbSDeuD_HVlkYzOam-TO9w1worRSGRTUo"
+          }
+        ],
+        "arrival": [
+          {
+            "airport": {
+              "id": "SFO",
+              "name": "San Francisco International Airport"
+            },
+            "city": "San Francisco",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhLXJKshv7iRU8OcvmRyc3ZHyoSy8ZfBGcntDNb8iTixSq8i7XIcn9tZMPIcM6-rm7kKcu2VQS3BKoYw",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcxCKTUaj5vz8PrFeUUBVCm8J3fXiMRJpnz4UfNsPeLOkP1EZK9sez1dEX--y-VLxpPAaVB5zo1hzXliHeLl3l0VFwrWrVz7UCQpkzCY"
+          }
+        ]
+      },
+      {
+        "departure": [
+          {
+            "airport": {
+              "id": "SFO",
+              "name": "San Francisco International Airport"
+            },
+            "city": "San Francisco",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhLXJKshv7iRU8OcvmRyc3ZHyoSy8ZfBGcntDNb8iTixSq8i7XIcn9tZMPIcM6-rm7kKcu2VQS3BKoYw",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRbcxCKTUaj5vz8PrFeUUBVCm8J3fXiMRJpnz4UfNsPeLOkP1EZK9sez1dEX--y-VLxpPAaVB5zo1hzXliHeLl3l0VFwrWrVz7UCQpkzCY"
+          }
+        ],
+        "arrival": [
+          {
+            "airport": {
+              "id": "LAX",
+              "name": "Los Angeles International Airport"
+            },
+            "city": "Los Angeles",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFuS2Y5_b7ZIl-g2Hm7jnG7zoi2uk0CQltF_DFbp6gIzfYznnOB6uJm9d6ePT5PJO5XM1j8vigwCNxRA",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4B0K7etaN3KgEgtU5dJajdcmLtB5QSDRYr4KqcwH1iWxMm7TIqwtcUTTHD5AmNyeeFIpVpTnbSDeuD_HVlkYzOam-TO9w1worRSGRTUo"
+          }
+        ]
+      }
+    ]
+  }
+}

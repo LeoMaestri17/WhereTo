@@ -1,0 +1,1636 @@
+{
+  "engine": "google_flights",
+  "params": {
+    "engine": "google_flights",
+    "departure_id": "LAX",
+    "arrival_id": "LAS",
+    "outbound_date": "2027-01-29",
+    "return_date": "2027-01-31",
+    "type": 1,
+    "adults": 1,
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us"
+  },
+  "recordedAt": "2026-12-09T10:00:06.806Z",
+  "data": {
+    "search_parameters": {
+      "engine": "google_flights",
+      "hl": "en",
+      "gl": "us",
+      "type": "1",
+      "departure_id": "LAX",
+      "arrival_id": "LAS",
+      "outbound_date": "2027-01-29",
+      "return_date": "2027-01-31",
+      "adults": 1,
+      "currency": "USD"
+    },
+    "best_flights": [
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 11:23"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 12:39"
+            },
+            "duration": 76,
+            "airplane": "Airbus A320neo",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 3292",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 54 kg"
+            ]
+          }
+        ],
+        "total_duration": 76,
+        "carbon_emissions": {
+          "this_flight": 54000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -34
+        },
+        "price": 138,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pHT1RNeU9USWFDZ2prYXhBQ0dnTlZVMFE0SEhEa2F3PT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkY5IiwiMzI5MiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 15:45"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 16:55"
+            },
+            "duration": 70,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2106",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 62 kg"
+            ]
+          }
+        ],
+        "total_duration": 70,
+        "carbon_emissions": {
+          "this_flight": 63000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -23
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pYVGpJeE1EWWFDd2lSc1FFUUFob0RWVk5FT0J4d2tiRUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiMjEwNiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 15:45"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 16:54"
+            },
+            "duration": 69,
+            "airplane": "Airbus A321neo",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2991",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 57 kg"
+            ]
+          }
+        ],
+        "total_duration": 69,
+        "carbon_emissions": {
+          "this_flight": 58000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -29
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pFVERJNU9URWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkRMIiwiMjk5MSJdXV0="
+      }
+    ],
+    "other_flights": [
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:00"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 08:17"
+            },
+            "duration": 77,
+            "airplane": "Airbus A321neo",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 4642",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 47 kg"
+            ]
+          }
+        ],
+        "total_duration": 77,
+        "carbon_emissions": {
+          "this_flight": 47000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -43
+        },
+        "price": 138,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pHT1RRMk5ESWFDZ2prYXhBQ0dnTlZVMFE0SEhEa2F3PT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkY5IiwiNDY0MiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 15:57"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 17:13"
+            },
+            "duration": 76,
+            "airplane": "Airbus A320neo",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 1630",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 54 kg"
+            ]
+          }
+        ],
+        "total_duration": 76,
+        "carbon_emissions": {
+          "this_flight": 54000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -34
+        },
+        "price": 138,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pHT1RFMk16QWFDZ2prYXhBQ0dnTlZVMFE0SEhEa2F3PT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkY5IiwiMTYzMCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 18:02"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 19:17"
+            },
+            "duration": 75,
+            "airplane": "Airbus A321neo",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 2334",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 47 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 75,
+        "carbon_emissions": {
+          "this_flight": 47000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -43
+        },
+        "price": 138,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pHT1RJek16UWFDZ2prYXhBQ0dnTlZVMFE0SEhEa2F3PT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkY5IiwiMjMzNCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 12:30"
+            },
+            "arrival_airport": {
+              "name": "Phoenix Sky Harbor International Airport",
+              "id": "PHX",
+              "time": "2027-01-29 15:04"
+            },
+            "duration": 94,
+            "airplane": "Airbus A321",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 1062",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 88 kg"
+            ]
+          },
+          {
+            "departure_airport": {
+              "name": "Phoenix Sky Harbor International Airport",
+              "id": "PHX",
+              "time": "2027-01-29 16:15"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 16:30"
+            },
+            "duration": 75,
+            "airplane": "Airbus A321",
+            "airline": "Frontier",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+            "travel_class": "Economy",
+            "flight_number": "F9 1895",
+            "legroom": "28 in",
+            "extensions": [
+              "Below average legroom (28 in)",
+              "Carbon emissions estimate: 74 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "layovers": [
+          {
+            "duration": 71,
+            "name": "Phoenix Sky Harbor International Airport",
+            "id": "PHX"
+          }
+        ],
+        "total_duration": 240,
+        "carbon_emissions": {
+          "this_flight": 163000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 99
+        },
+        "price": 152,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/F9.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZzFHT1RFd05qSjhSamt4T0RrMUdnb0lubllRQWhvRFZWTkVPQnh3bm5ZPSIsW1siTEFYIiwiMjAyNy0wMS0yOSIsIlBIWCIsbnVsbCwiRjkiLCIxMDYyIl0sWyJQSFgiLCIyMDI3LTAxLTI5IiwiTEFTIixudWxsLCJGOSIsIjE4OTUiXV1d"
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 08:15"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 09:38"
+            },
+            "duration": 83,
+            "airplane": "Boeing 737MAX 9 Passenger",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1731",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 64 kg"
+            ]
+          }
+        ],
+        "total_duration": 83,
+        "carbon_emissions": {
+          "this_flight": 64000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -22
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pWUVRFM016RWFDd2pNcndFUUFob0RWVk5FT0J4d3pLOEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiMTczMSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 10:55"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 12:14"
+            },
+            "duration": 79,
+            "airplane": "Boeing 737MAX 9 Passenger",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1287",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 64 kg"
+            ]
+          }
+        ],
+        "total_duration": 79,
+        "carbon_emissions": {
+          "this_flight": 64000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -22
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pWUVRFeU9EY2FDd2pNcndFUUFob0RWVk5FT0J4d3pLOEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiMTI4NyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 13:15"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 14:34"
+            },
+            "duration": 79,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 325",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 77 kg"
+            ]
+          }
+        ],
+        "total_duration": 79,
+        "carbon_emissions": {
+          "this_flight": 77000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -6
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZWUVRNeU5Sb0xDTXl2QVJBQ0dnTlZVMFE0SEhETXJ3RT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiMzI1Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 16:40"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 17:57"
+            },
+            "duration": 77,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1013",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 80 kg"
+            ]
+          }
+        ],
+        "total_duration": 77,
+        "carbon_emissions": {
+          "this_flight": 80000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -2
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pWUVRFd01UTWFDd2pNcndFUUFob0RWVk5FT0J4d3pLOEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiMTAxMyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:03"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 20:20"
+            },
+            "duration": 77,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 679",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 77 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 77,
+        "carbon_emissions": {
+          "this_flight": 77000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -6
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZWUVRZM09Sb0xDTXl2QVJBQ0dnTlZVMFE0SEhETXJ3RT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiNjc5Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 22:35"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 23:53"
+            },
+            "duration": 78,
+            "airplane": "Boeing 737",
+            "airline": "United",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+            "travel_class": "Economy",
+            "flight_number": "UA 1546",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Wi-Fi for a fee",
+              "In-seat power & USB outlets",
+              "On-demand video",
+              "Carbon emissions estimate: 80 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 78,
+        "carbon_emissions": {
+          "this_flight": 80000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -2
+        },
+        "price": 225,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/UA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pWUVRFMU5EWWFDd2pNcndFUUFob0RWVk5FT0J4d3pLOEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlVBIiwiMTU0NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 06:10"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 07:20"
+            },
+            "duration": 70,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2259",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 62 kg"
+            ]
+          }
+        ],
+        "total_duration": 70,
+        "carbon_emissions": {
+          "this_flight": 63000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -23
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pYVGpJeU5Ua2FDd2lSc1FFUUFob0RWVk5FT0J4d2tiRUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiMjI1OSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:50"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 09:05"
+            },
+            "duration": 75,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 456",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 62 kg"
+            ]
+          }
+        ],
+        "total_duration": 75,
+        "carbon_emissions": {
+          "this_flight": 63000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -23
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZYVGpRMU5ob0xDSkd4QVJBQ0dnTlZVMFE0SEhDUnNRRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiNDU2Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:20"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 20:30"
+            },
+            "duration": 70,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 4056",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 62 kg"
+            ]
+          }
+        ],
+        "total_duration": 70,
+        "carbon_emissions": {
+          "this_flight": 63000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -23
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pYVGpRd05UWWFDd2lSc1FFUUFob0RWVk5FT0J4d2tiRUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiNDA1NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 06:35"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 07:56"
+            },
+            "duration": 81,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 4931",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 93 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 81,
+        "carbon_emissions": {
+          "this_flight": 94000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 15
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pCUVRRNU16RWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkFBIiwiNDkzMSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 12:14"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 13:38"
+            },
+            "duration": 84,
+            "airplane": "Boeing 737",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 2424",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 74 kg"
+            ]
+          }
+        ],
+        "total_duration": 84,
+        "carbon_emissions": {
+          "this_flight": 74000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -10
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pCUVRJME1qUWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkFBIiwiMjQyNCJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 18:56"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 20:09"
+            },
+            "duration": 73,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2202",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 71 kg"
+            ]
+          }
+        ],
+        "total_duration": 73,
+        "carbon_emissions": {
+          "this_flight": 71000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -13
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pFVERJeU1ESWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkRMIiwiMjIwMiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 19:50"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 21:13"
+            },
+            "duration": 83,
+            "airplane": "Airbus A321",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 2785",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 83 kg"
+            ]
+          }
+        ],
+        "total_duration": 83,
+        "carbon_emissions": {
+          "this_flight": 83000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 1
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pCUVRJM09EVWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkFBIiwiMjc4NSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 20:55"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 22:10"
+            },
+            "duration": 75,
+            "airplane": "Boeing 737",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2653",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 76 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 75,
+        "carbon_emissions": {
+          "this_flight": 77000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -6
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pFVERJMk5UTWFDd2lYc1FFUUFob0RWVk5FT0J4d2w3RUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkRMIiwiMjY1MyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 21:08"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 22:29"
+            },
+            "duration": 81,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 314",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 63 kg"
+            ],
+            "often_delayed_by_over_30_min": true
+          }
+        ],
+        "total_duration": 81,
+        "carbon_emissions": {
+          "this_flight": 64000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -22
+        },
+        "price": 227,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZCUVRNeE5Cb0xDSmV4QVJBQ0dnTlZVMFE0SEhDWHNRRT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkFBIiwiMzE0Il1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 13:30"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 14:40"
+            },
+            "duration": 70,
+            "airplane": "Boeing 737MAX 8 Passenger",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2261",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat USB outlet",
+              "Stream media to your device",
+              "Carbon emissions estimate: 62 kg"
+            ]
+          }
+        ],
+        "total_duration": 70,
+        "carbon_emissions": {
+          "this_flight": 63000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -23
+        },
+        "price": 267,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pYVGpJeU5qRWFDd2kwMEFFUUFob0RWVk5FT0J4d3ROQUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiMjI2MSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 14:20"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 15:41"
+            },
+            "duration": 81,
+            "airplane": "Embraer 175",
+            "airline": "American",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+            "travel_class": "Economy",
+            "flight_number": "AA 6487",
+            "legroom": "30 in",
+            "extensions": [
+              "Average legroom (30 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Stream media to your device",
+              "Carbon emissions estimate: 93 kg"
+            ],
+            "plane_and_crew_by": "SkyWest Airlines as American Eagle"
+          }
+        ],
+        "total_duration": 81,
+        "carbon_emissions": {
+          "this_flight": 94000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 15
+        },
+        "price": 267,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AA.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pCUVRZME9EY2FDd2kzMEFFUUFob0RWVk5FT0J4d3Q5QUIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkFBIiwiNjQ4NyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 11:25"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 12:35"
+            },
+            "duration": 70,
+            "airplane": "Boeing 737-700 (Scimitar Winglets) Pax",
+            "airline": "Southwest",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+            "travel_class": "Economy",
+            "flight_number": "WN 2791",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "Stream media to your device",
+              "Carbon emissions estimate: 85 kg"
+            ]
+          }
+        ],
+        "total_duration": 70,
+        "carbon_emissions": {
+          "this_flight": 86000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 5
+        },
+        "price": 284,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/WN.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pYVGpJM09URWFDd2pZM1FFUUFob0RWVk5FT0J4dzJOMEIiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIldOIiwiMjc5MSJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 07:48"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 09:01"
+            },
+            "duration": 73,
+            "airplane": "Airbus A319",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 2253",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 83 kg"
+            ]
+          }
+        ],
+        "total_duration": 73,
+        "carbon_emissions": {
+          "this_flight": 83000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 1
+        },
+        "price": 317,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pFVERJeU5UTWFDd2kvOXdFUUFob0RWVk5FT0J4d3YvY0IiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkRMIiwiMjI1MyJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 11:44"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 12:55"
+            },
+            "duration": 71,
+            "airplane": "Airbus A321neo",
+            "airline": "Delta",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+            "travel_class": "Economy",
+            "flight_number": "DL 1696",
+            "legroom": "31 in",
+            "extensions": [
+              "Average legroom (31 in)",
+              "Free Wi-Fi",
+              "In-seat power & USB outlets",
+              "Live TV",
+              "Carbon emissions estimate: 57 kg"
+            ]
+          }
+        ],
+        "total_duration": 71,
+        "carbon_emissions": {
+          "this_flight": 58000,
+          "typical_for_this_route": 82000,
+          "difference_percent": -29
+        },
+        "price": 367,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/DL.png",
+        "extensions": [
+          "Checked baggage for a fee",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1pFVERFMk9UWWFDd2pIbmdJUUFob0RWVk5FT0J4d3g1NEMiLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIkRMIiwiMTY5NiJdXV0="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 10:10"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 11:40"
+            },
+            "duration": 90,
+            "airplane": "Embraer ERJ-135",
+            "airline": "JSX",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/XE.png",
+            "travel_class": "Economy",
+            "flight_number": "XE 321",
+            "extensions": [
+              "Carbon emissions estimate: 195 kg"
+            ],
+            "plane_and_crew_by": "Jsx Operated as JetSuiteX Public Charter"
+          }
+        ],
+        "total_duration": 90,
+        "carbon_emissions": {
+          "this_flight": 196000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 139
+        },
+        "price": 719,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/XE.png",
+        "extensions": [
+          "1 checked bag included",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZZUlRNeU1Sb0xDUG13QkJBQ0dnTlZVMFE0SEhENXNBUT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlhFIiwiMzIxIl1dXQ=="
+      },
+      {
+        "flights": [
+          {
+            "departure_airport": {
+              "name": "Los Angeles International Airport",
+              "id": "LAX",
+              "time": "2027-01-29 16:00"
+            },
+            "arrival_airport": {
+              "name": "Harry Reid International Airport",
+              "id": "LAS",
+              "time": "2027-01-29 17:20"
+            },
+            "duration": 80,
+            "airplane": "Embraer ERJ-135",
+            "airline": "JSX",
+            "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/XE.png",
+            "travel_class": "Economy",
+            "flight_number": "XE 323",
+            "extensions": [
+              "Carbon emissions estimate: 195 kg"
+            ],
+            "plane_and_crew_by": "Jsx Operated as JetSuiteX Public Charter"
+          }
+        ],
+        "total_duration": 80,
+        "carbon_emissions": {
+          "this_flight": 196000,
+          "typical_for_this_route": 82000,
+          "difference_percent": 139
+        },
+        "price": 719,
+        "type": "Round trip",
+        "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/XE.png",
+        "extensions": [
+          "1 checked bag included",
+          "Bag and fare conditions depend on the return flight"
+        ],
+        "departure_token": "WyJDalJJV2tsUGFUWmxObHBEYTI5QlEyYzBWMmRDUnkwdExTMHRMUzB0WldwaWFuY3lNa0ZCUVVGQlIzTmFTbkZSVFZaNlVHTkJFZ1ZZUlRNeU14b0xDUG13QkJBQ0dnTlZVMFE0SEhENXNBUT0iLFtbIkxBWCIsIjIwMjctMDEtMjkiLCJMQVMiLG51bGwsIlhFIiwiMzIzIl1dXQ=="
+      }
+    ],
+    "price_insights": {
+      "lowest_price": 138,
+      "price_level": "typical",
+      "typical_price_range": [
+        55,
+        140
+      ],
+      "price_history": [
+        [
+          1791615600,
+          92
+        ],
+        [
+          1791702000,
+          92
+        ],
+        [
+          1791788400,
+          110
+        ],
+        [
+          1791874800,
+          110
+        ],
+        [
+          1791961200,
+          110
+        ],
+        [
+          1792047600,
+          90
+        ],
+        [
+          1792134000,
+          90
+        ],
+        [
+          1792220400,
+          147
+        ],
+        [
+          1792306800,
+          147
+        ],
+        [
+          1792393200,
+          139
+        ],
+        [
+          1792479600,
+          118
+        ],
+        [
+          1792566000,
+          118
+        ],
+        [
+          1792652400,
+          118
+        ],
+        [
+          1792738800,
+          76
+        ],
+        [
+          1792825200,
+          73
+        ],
+        [
+          1792911600,
+          73
+        ],
+        [
+          1792998000,
+          61
+        ],
+        [
+          1793084400,
+          61
+        ],
+        [
+          1793170800,
+          61
+        ],
+        [
+          1793257200,
+          98
+        ],
+        [
+          1793343600,
+          98
+        ],
+        [
+          1793430000,
+          98
+        ],
+        [
+          1793516400,
+          98
+        ],
+        [
+          1793606400,
+          98
+        ],
+        [
+          1793692800,
+          98
+        ],
+        [
+          1793779200,
+          106
+        ],
+        [
+          1793865600,
+          115
+        ],
+        [
+          1793952000,
+          107
+        ],
+        [
+          1794038400,
+          105
+        ],
+        [
+          1794124800,
+          105
+        ],
+        [
+          1794211200,
+          105
+        ],
+        [
+          1794297600,
+          139
+        ],
+        [
+          1794384000,
+          159
+        ],
+        [
+          1794470400,
+          143
+        ],
+        [
+          1794556800,
+          143
+        ],
+        [
+          1794643200,
+          143
+        ],
+        [
+          1794729600,
+          143
+        ],
+        [
+          1794816000,
+          142
+        ],
+        [
+          1794902400,
+          147
+        ],
+        [
+          1794988800,
+          147
+        ],
+        [
+          1795075200,
+          133
+        ],
+        [
+          1795161600,
+          133
+        ],
+        [
+          1795248000,
+          133
+        ],
+        [
+          1795334400,
+          133
+        ],
+        [
+          1795420800,
+          138
+        ],
+        [
+          1795507200,
+          128
+        ],
+        [
+          1795593600,
+          128
+        ],
+        [
+          1795680000,
+          128
+        ],
+        [
+          1795766400,
+          128
+        ],
+        [
+          1795852800,
+          128
+        ],
+        [
+          1795939200,
+          128
+        ],
+        [
+          1796025600,
+          76
+        ],
+        [
+          1796112000,
+          76
+        ],
+        [
+          1796198400,
+          76
+        ],
+        [
+          1796284800,
+          76
+        ],
+        [
+          1796371200,
+          136
+        ],
+        [
+          1796457600,
+          142
+        ],
+        [
+          1796544000,
+          142
+        ],
+        [
+          1796630400,
+          142
+        ],
+        [
+          1796716800,
+          138
+        ],
+        [
+          1796803200,
+          138
+        ]
+      ]
+    },
+    "airports": [
+      {
+        "departure": [
+          {
+            "airport": {
+              "id": "LAX",
+              "name": "Los Angeles International Airport"
+            },
+            "city": "Los Angeles",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFuS2Y5_b7ZIl-g2Hm7jnG7zoi2uk0CQltF_DFbp6gIzfYznnOB6uJm9d6ePT5PJO5XM1j8vigwCNxRA",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4B0K7etaN3KgEgtU5dJajdcmLtB5QSDRYr4KqcwH1iWxMm7TIqwtcUTTHD5AmNyeeFIpVpTnbSDeuD_HVlkYzOam-TO9w1worRSGRTUo"
+          }
+        ],
+        "arrival": [
+          {
+            "airport": {
+              "id": "LAS",
+              "name": "Harry Reid International Airport"
+            },
+            "city": "Las Vegas",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxzlQKvw3ufT2AIJBpJ5abnavHzCQtmtXAoDFf7TfPscbI_2venzoI8JxedJ3xJomFf3qr-8IXHTYW-Q",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS01Bm3sjZsZDN26n9Hxmpje0Clftk0ckL52qQPUIsxbihJsPb00aSeAVGvkdOcZbZ2paRYvPMVGHTiX-HjHAztabiDkHTA2bqM-mTG1nQ"
+          }
+        ]
+      },
+      {
+        "departure": [
+          {
+            "airport": {
+              "id": "LAS",
+              "name": "Harry Reid International Airport"
+            },
+            "city": "Las Vegas",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxzlQKvw3ufT2AIJBpJ5abnavHzCQtmtXAoDFf7TfPscbI_2venzoI8JxedJ3xJomFf3qr-8IXHTYW-Q",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS01Bm3sjZsZDN26n9Hxmpje0Clftk0ckL52qQPUIsxbihJsPb00aSeAVGvkdOcZbZ2paRYvPMVGHTiX-HjHAztabiDkHTA2bqM-mTG1nQ"
+          }
+        ],
+        "arrival": [
+          {
+            "airport": {
+              "id": "LAX",
+              "name": "Los Angeles International Airport"
+            },
+            "city": "Los Angeles",
+            "country": "United States",
+            "country_code": "US",
+            "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTFuS2Y5_b7ZIl-g2Hm7jnG7zoi2uk0CQltF_DFbp6gIzfYznnOB6uJm9d6ePT5PJO5XM1j8vigwCNxRA",
+            "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4B0K7etaN3KgEgtU5dJajdcmLtB5QSDRYr4KqcwH1iWxMm7TIqwtcUTTHD5AmNyeeFIpVpTnbSDeuD_HVlkYzOam-TO9w1worRSGRTUo"
+          }
+        ]
+      }
+    ]
+  }
+}

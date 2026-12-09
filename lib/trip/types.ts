@@ -53,7 +53,7 @@ export interface CostLine {
 
 /* ------------------------------------------------------------------ the group */
 
-export const PARTY_SIZES = [1, 2, 3, 4, 5] as const;
+export const PARTY_SIZES = [1, 2, 3, 4, 5, 6] as const;
 export type PartySize = (typeof PARTY_SIZES)[number];
 
 /**
@@ -167,6 +167,8 @@ export interface GeneratedContent {
   model: string;
 }
 
+export type FoodTier = 'small' | 'default' | 'expensive';
+
 export interface Destination {
   slug: string;
   name: string;
@@ -255,7 +257,14 @@ export interface Destination {
    * never show an empty row, and a `seeded` figure the reader can see is seeded beats a blank
    * where a price should be. A warm run replaces it with a `quoted` line.
    */
-  seededStayTotals: [number, number, number, number, number];
+  seededStayTotals: number[];
+
+  /**
+   * What eating costs there, as one of three tiers: $40, $50 or $60 a head a day. An estimate,
+   * and labelled as one wherever it appears. Small and remote towns are cheaper; San Francisco,
+   * Carmel, Monterey, Laguna and Tahoe are not.
+   */
+  foodTier: FoodTier;
 
   itinerary: ItineraryItem[];
 
@@ -282,16 +291,44 @@ export interface CarRules {
 
 export interface FuelRate {
   usdPerGallon: number;
-  mpg: number;
-  usdPerMile: number;
   provider: string;
   url: string;
   checkedOn: string;
   source: PriceSource;
 }
 
+/** Economy for one to four, a standard SUV for five, a minivan for six. */
+export type CarSize = 'economy' | 'suv' | 'minivan';
+
+export interface CarSpec {
+  label: string;
+  /** "Mitsubishi Mirage or similar", as Enterprise lists the class. */
+  model: string;
+  seats: number;
+  /** EPA combined, for the named model, from fueleconomy.gov. */
+  mpg: number;
+  mpgSource: string;
+}
+
+export interface CarPrice {
+  /** Enterprise's estimated total for the rental, taxes and fees in, renter 25 or over. */
+  total25: number;
+  /** The same car and dates for a renter aged 24. The difference is the surcharge. */
+  under25Total: number;
+}
+
+export interface CarWindowQuote extends Record<CarSize, CarPrice> {
+  pickup: string;
+  return: string;
+  checkedOn: string;
+  provider: string;
+  url: string;
+}
+
 export interface CarCatalogue {
   rules: Record<string, CarRules>;
-  rates: Record<string, Record<string, CostLine>>;
+  sizes: Record<CarSize, CarSpec>;
+  /** Keyed by window id, the Friday. */
+  quotes: Record<string, CarWindowQuote>;
   fuel: Record<string, FuelRate>;
 }

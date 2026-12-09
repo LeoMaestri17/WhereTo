@@ -58,7 +58,7 @@ export function TripFacts({
   nights: number;
   partySize: PartySize;
   driver: Driver;
-  /** "cheapest of the warmed weekends", when no dates are set. */
+  /** "cheapest of 2 weekends checked", when no dates are set. */
   note?: string | null;
   className?: string;
 }) {

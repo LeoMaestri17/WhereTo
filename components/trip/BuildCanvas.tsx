@@ -7,7 +7,7 @@ import { AnimatedMoney } from '@/components/ui/AnimatedMoney';
 import { CostIcon, type IconName } from '@/components/ui/icons';
 import { MoneyBar, partsFromQuote } from '@/components/trip/MoneyBar';
 import { DestinationPhotoFrame } from '@/components/ui/Photo';
-import { Button, Card, Label, MEASURE, SourceTag, Total } from '@/components/ui/primitives';
+import { Button, Card, Label, MEASURE, Provenance, SourceTag, Total } from '@/components/ui/primitives';
 import { PlaceTag, TripFacts } from '@/components/trip/facts';
 import { useBrief } from '@/components/trip/ControlStrip';
 import { DESTINATIONS_BY_SLUG, WINDOWS } from '@/lib/trip/catalogue';
@@ -19,6 +19,9 @@ import {
   type RowOption,
   type TripChoices,
   type TripRow,
+  NOT_INCLUDED,
+  provenance,
+  type TripQuote,
 } from '@/lib/trip/quote';
 import type { CostCategory } from '@/lib/trip/categories';
 import type { PriceSource } from '@/lib/trip/types';
@@ -72,7 +75,7 @@ export function BuildCanvas({ slug }: { slug: string }) {
 
   const { partySize, driver } = brief;
 
-  /* With no weekend chosen in the strip, the canvas costs the cheapest warmed one and says so,
+  /* With no weekend chosen in the strip, the canvas costs the cheapest checked one and says so,
      rather than defaulting to the first and quietly showing a worse number. */
   const window = useMemo(() => {
     if (brief.windowId) return WINDOWS.find((w) => w.id === brief.windowId) ?? WINDOWS[0];
@@ -178,7 +181,7 @@ export function BuildCanvas({ slug }: { slug: string }) {
           nights={window.nights}
           partySize={partySize}
           driver={driver}
-          note={brief.windowId === null ? 'cheapest of the warmed weekends' : null}
+          note={brief.windowId === null ? `cheapest of ${WINDOWS.length} weekends checked` : null}
         />
       </section>
 
@@ -237,22 +240,25 @@ export function BuildCanvas({ slug }: { slug: string }) {
       </section>
 
       {/* ---------------------------------------------------------- entry and fees */}
-      {focus === null && quote.fees.lines.length > 0 ? (
+      {focus === null ? (
         <section className={`${MEASURE} mt-5`}>
           <Card className="p-4 sm:p-5">
             <div className="flex items-center gap-2.5">
               <CostIcon name="ticket" category="fees" size={30} />
-              <Label>Entry and fees</Label>
+              <Label>{quote.fees.lines.length > 0 ? 'Food and entry' : 'Food'}</Label>
             </div>
             <ul className="mt-3.5 flex flex-col gap-3">
-              {quote.fees.lines.map((line) => (
-                <li key={line.label} className="flex items-baseline justify-between gap-4">
-                  <span className="flex min-w-0 items-center gap-1.5">
-                    <span className="text-[0.9375rem] font-semibold">{line.label}</span>
-                    <SourceTag
-                      source={line.source}
-                      detail={`${line.provider}, ${hostOf(line.url)}`}
-                    />
+              {[quote.food.line, ...quote.fees.lines].map((line) => (
+                <li key={line.label} className="flex items-start justify-between gap-4">
+                  <span className="min-w-0">
+                    <span className="flex items-center gap-1.5">
+                      <span className="text-[0.9375rem] font-semibold">{line.label}</span>
+                      <SourceTag
+                        source={line.source}
+                        detail={line.url ? `${line.provider}, ${hostOf(line.url)}` : 'Our estimate'}
+                      />
+                    </span>
+                    <Provenance items={[provenance(line)]} className="mt-0.5" />
                   </span>
                   <span className="type-figure shrink-0 text-[1rem]">
                     {money(perPerson(line, partySize, window.nights))}
@@ -284,6 +290,7 @@ export function BuildCanvas({ slug }: { slug: string }) {
                     {money(quote.partyTotal ?? 0)} for {partySize} of you, in {quote.rooms}{' '}
                     {quote.rooms === 1 ? 'room' : 'rooms'}
                   </p>
+                  <TotalNotes quote={quote} />
                   <MoneyBar
                     parts={partsFromQuote(quote)}
                     size="compact"
@@ -384,6 +391,7 @@ function AssembledRow({
               />
             ) : null}
           </p>
+          <Provenance items={row.provenance} className="mt-1.5" />
           {unavailable && row.blockedReason ? (
             <p className="type-body mt-1 text-muted">{row.blockedReason}</p>
           ) : null}
@@ -541,9 +549,29 @@ function RunningTotal({ current, preview }: { current: number; preview: number |
 function sourceDetail(source: PriceSource): string {
   return {
     api: 'Quoted for these dates',
-    operator: 'Published rates, checked on the dates shown',
+    operator: "From the operator's own page, checked on the dates shown",
     authored: 'Part estimate, not yet quoted',
   }[source];
+}
+
+/**
+ * The two sentences every total owes the reader: which of its figures are ours, and what it
+ * leaves out. Said once, under the number, rather than as a caveat on every row.
+ */
+export function TotalNotes({ quote }: { quote: TripQuote }) {
+  const estimates = quote.estimates.map((l) => (l === quote.food.line ? 'food' : l.label.toLowerCase()));
+  return (
+    <div className="type-body mt-3 flex flex-col gap-1 text-muted">
+      <p>
+        {estimates.length === 0
+          ? 'Every figure here was checked.'
+          : estimates.length === 1
+            ? `Every figure was checked except ${estimates[0]}, which is our estimate.`
+            : `Estimated by us: ${estimates.join(', ')}. Everything else was checked.`}
+      </p>
+      <p>{NOT_INCLUDED}</p>
+    </div>
+  );
 }
 
 function hostOf(url: string): string {

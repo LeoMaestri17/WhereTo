@@ -1,0 +1,3555 @@
+{
+  "engine": "google_hotels",
+  "params": {
+    "engine": "google_hotels",
+    "q": "Twentynine Palms, California",
+    "check_in_date": "2027-01-29",
+    "check_out_date": "2027-01-31",
+    "adults": 2,
+    "currency": "USD",
+    "hl": "en",
+    "gl": "us"
+  },
+  "recordedAt": "2026-12-09T09:58:37.273Z",
+  "data": {
+    "search_parameters": {
+      "engine": "google_hotels",
+      "q": "Twentynine Palms, California",
+      "gl": "us",
+      "hl": "en",
+      "currency": "USD",
+      "check_in_date": "2027-01-29",
+      "check_out_date": "2027-01-31",
+      "adults": 2,
+      "children": 0
+    },
+    "search_information": {
+      "total_results": 60
+    },
+    "brands": [
+      {
+        "id": 28,
+        "name": "Hilton Honors",
+        "children": [
+          {
+            "id": 408,
+            "name": "Autocamp"
+          }
+        ]
+      },
+      {
+        "id": 17,
+        "name": "IHG Hotels & Resorts",
+        "children": [
+          {
+            "id": 56,
+            "name": "Holiday Inn Express"
+          }
+        ]
+      },
+      {
+        "id": 46,
+        "name": "Marriott Bonvoy",
+        "children": [
+          {
+            "id": 58,
+            "name": "Fairfield Inn by Marriott"
+          },
+          {
+            "id": 507,
+            "name": "Outdoor Collection"
+          }
+        ]
+      },
+      {
+        "id": 44,
+        "name": "Motel 6"
+      }
+    ],
+    "ads": [
+      {
+        "name": "Twentynine Palms Joshua Tree",
+        "source": "Expedia.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQAxoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YASABEgKhUvD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_3JDyKnyX3ffGt1LpJLuAzxMMHDLw&adurl=",
+        "property_token": "CgoIxeLz282VuPBzEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgoIxeLz282VuPBzEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.134817999999996,
+          "longitude": -116.10308599999999
+        },
+        "hotel_class": 3,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsN1DphMwgcLvTLLOAnJWaavEtNVZG-sofxNamAzbficQiUA&s=10",
+        "overall_rating": 3.6,
+        "reviews": 1025,
+        "price": "$95",
+        "extracted_price": 95,
+        "amenities": [
+          "Hot tub",
+          "Pool",
+          "Free parking",
+          "Golf",
+          "Free Wi-Fi",
+          "Outdoor pool",
+          "Free breakfast"
+        ]
+      },
+      {
+        "name": "Motel 6 Twentynine Palms, CA",
+        "source": "Hotels.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/306127930749010778.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQCRoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YAiABEgIH7PD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_3s3dbUeBeBOpa396UR4H0_IbfUIg&adurl=",
+        "property_token": "CgsInK7Ek8iuiJzXARAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgsInK7Ek8iuiJzXARAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.136022,
+          "longitude": -116.07929800000001
+        },
+        "hotel_class": 2,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeT1bQUU-XoI611-i0xwETApo6F1cklwwmK2SGdDErKk8zNA&s=10",
+        "overall_rating": 3.8,
+        "reviews": 1775,
+        "price": "$52",
+        "extracted_price": 52,
+        "amenities": [
+          "Pool",
+          "Pet-friendly",
+          "Free parking",
+          "Free Wi-Fi",
+          "Outdoor pool"
+        ]
+      },
+      {
+        "name": "Holiday Inn Express & Suites Twentynine Palms- Joshua Tree by IHG",
+        "source": "Booking.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQDRoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YAyABEgIHPPD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_3kPtewPx-LAPFCYA68PILlzlA15g&adurl=",
+        "property_token": "CgsIy976zZjslcGDARAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgsIy976zZjslcGDARAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.135011999999996,
+          "longitude": -116.07977799999999
+        },
+        "hotel_class": 3,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL5zQslqDzMOpbSF1r3oC98F0PgwfD5PuYl2eTpHEmt-ut8Q&s=10",
+        "overall_rating": 4.3,
+        "reviews": 714,
+        "price": "$196",
+        "extracted_price": 196,
+        "amenities": [
+          "Hot tub",
+          "Pool",
+          "Free parking",
+          "Parking",
+          "Fitness center",
+          "Free Wi-Fi",
+          "Outdoor pool",
+          "Free breakfast"
+        ],
+        "free_cancellation": true
+      },
+      {
+        "name": "Fairfield by Marriott Inn & Suites Twentynine Palms-Joshua Tree National Park",
+        "source": "Fairfield by Marriott Inn & Suites Twentynine Palms-Joshua Tree National Park",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/df3424c9-7799-4d27-aeb5-cdcabf8bf950.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQERoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YBCABEgJqBvD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_3vlyCQ6P-D8FOpXaefm-7PQAgn7g&adurl=",
+        "property_token": "CgoIoab9jMTz7rsqEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgoIoab9jMTz7rsqEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.137066,
+          "longitude": -116.097277
+        },
+        "hotel_class": 3,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsuXpBkW4j4v0pq8Sd7igBBrgzXrnSjn1TwxNVipsETs3KCw&s=10",
+        "overall_rating": 4.3,
+        "reviews": 709,
+        "price": "$199",
+        "extracted_price": 199,
+        "amenities": [
+          "Pool",
+          "Pet-friendly",
+          "Parking",
+          "Fitness center",
+          "Free Wi-Fi",
+          "Wi-Fi",
+          "Outdoor pool",
+          "Free breakfast"
+        ]
+      },
+      {
+        "name": "RESET Hotel Joshua Tree National Park, Outdoor Collection by Marriott Bonvoy",
+        "source": "Expedia.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQBRoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YBSABEgKBvvD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_2iBY_Zi5SLQNJlCIf0dBGoZJnt_Q&adurl=",
+        "property_token": "CgoI5tCQx6aX6sQ8EAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgoI5tCQx6aX6sQ8EAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.125598000000004,
+          "longitude": -116.06021
+        },
+        "hotel_class": 4,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpYDYBFjGy_otnqHghHdFc-buV9hclVjKYcPx0SXKlUI25oA&s=10",
+        "overall_rating": 4.3,
+        "reviews": 304,
+        "price": "$371",
+        "extracted_price": 371,
+        "amenities": [
+          "Hot tub",
+          "Pool",
+          "Pet-friendly",
+          "Free parking",
+          "Free Wi-Fi",
+          "Outdoor pool"
+        ]
+      },
+      {
+        "name": "Oasis Inn & Suites Joshua Tree National Park",
+        "source": "Booking.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQCxoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YBiABEgIMDfD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_2PiTruJdyh00Rfj6jcaUy6xi5ANw&adurl=",
+        "property_token": "CgoIkL2PjvDH_ctLEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgoIkL2PjvDH_ctLEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.134975,
+          "longitude": -116.095797
+        },
+        "hotel_class": 3,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTzQTSUr6ImHpQsdBqPLRss5d-wOpUjOT_oR9q7CzJdMMbKw&s=10",
+        "overall_rating": 3.9,
+        "reviews": 525,
+        "price": "$270",
+        "extracted_price": 270,
+        "amenities": [
+          "Hot tub",
+          "Pool",
+          "Casino",
+          "Free parking",
+          "Parking",
+          "Golf",
+          "Fitness center",
+          "Free Wi-Fi",
+          "Outdoor pool"
+        ]
+      },
+      {
+        "name": "9 Palms Inn",
+        "source": "Travelocity.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_185.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQARoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YByABEgIXYfD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_2I6rXRs40ySJA9tSV8zkQR_ATfLQ&adurl=",
+        "property_token": "CgsI_YHn5a_VtIfxARAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgsI_YHn5a_VtIfxARAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.135118999999996,
+          "longitude": -116.06512300000001
+        },
+        "hotel_class": 2,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzTAgh4twJ79fk9KTjtO4hTEgNXZUDoD4fg_6z8vErEZRGpw&s=10",
+        "overall_rating": 3.7,
+        "reviews": 252,
+        "price": "$75",
+        "extracted_price": 75,
+        "amenities": [
+          "Free parking",
+          "Free Wi-Fi"
+        ],
+        "free_cancellation": true
+      },
+      {
+        "name": "Harmony Motel",
+        "source": "Booking.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/icon_184.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQDxoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YCCABEgLzIvD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_2gPjoFf_v9dmXT59U86MTQ8H3uEA&adurl=",
+        "property_token": "CgsI6qa-m-i6nbPUARAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgsI6qa-m-i6nbPUARAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.134822,
+          "longitude": -116.11004699999998
+        },
+        "hotel_class": 2,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYtdtZKvFJ3hxkXFlIQhSprXlpTFyTgz4nx94ZY7Erl942mw&s=10",
+        "overall_rating": 4.2,
+        "reviews": 261,
+        "price": "$155",
+        "extracted_price": 155,
+        "amenities": [
+          "Hot tub",
+          "Pool",
+          "Free parking",
+          "Parking",
+          "Free Wi-Fi",
+          "Outdoor pool"
+        ],
+        "free_cancellation": true
+      },
+      {
+        "name": "El Rancho Dolores Motel",
+        "source": "Expedia.com",
+        "source_icon": "https://www.gstatic.com/travel-hotels/branding/ac238c97-1652-4830-8da8-bb8d8883af88.png",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjjjKOFiMaYAxWGXUcBHV15ArkYACICCAEQBxoCcXU&co=1&ase=2&gclid=EAIaIQobChMI44yjhYjGmAMVhl1HAR1deQK5EA0YCSABEgJVivD_BwE&cid=CAASuwHkaLyFb3p0W6aZUWNHQdK69msk0HOpq-nhbxN0me09E8TU7PBpAT0rjYbkEjMGn5Kd5lZGsbp5fOhfZK4zFLwPrOY7e5IU2eiejSLYm8DwaWbDohkN3VO2OPBfUlau128RLEtsMyQH3v3K31dCtPbgEKi154qXUNcijNfk0MoLId-zoNxfacF5Wt1Rgtk970rq_luY7k_Zk5V-YaKHLaci-f-3l37w_5AkiWvC3N3MzbXTggY9QqkGIOcI&category=acrcp_v1_48&sig=AOD64_0z3b3dxFIBvqy_7JVRJUEzypiSTA&adurl=",
+        "property_token": "CgoI3am7t4nsouE2EAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=CgoI3am7t4nsouE2EAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.135782,
+          "longitude": -116.061826
+        },
+        "hotel_class": 3,
+        "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiKZumZNSe7_gN1FPntkjo9mDtYagxTI8_tMk9fBZ0Mf3nQw&s=10",
+        "overall_rating": 4,
+        "reviews": 473,
+        "price": "$109",
+        "extracted_price": 109,
+        "amenities": [
+          "Pool",
+          "Free parking",
+          "Golf",
+          "Free Wi-Fi",
+          "Outdoor pool"
+        ],
+        "free_cancellation": true
+      }
+    ],
+    "properties": [
+      {
+        "type": "hotel",
+        "name": "28 Palms Ranch Stargazing Yurt Village",
+        "link": "http://www.28palmsranch.com/",
+        "property_token": "ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1790685,
+          "longitude": -116.16407620000001
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$218",
+          "extracted_display_price": 218,
+          "lowest": "$238",
+          "extracted_lowest": 238,
+          "before_taxes_fees": "$218",
+          "extracted_before_taxes_fees": 218,
+          "after_taxes_fees": "$238",
+          "extracted_after_taxes_fees": 238
+        },
+        "total_rate": {
+          "display_price": "$436",
+          "extracted_display_price": 436,
+          "lowest": "$475",
+          "extracted_lowest": 475,
+          "before_taxes_fees": "$436",
+          "extracted_before_taxes_fees": 436,
+          "after_taxes_fees": "$475",
+          "extracted_after_taxes_fees": 475
+        },
+        "nearby_places": [
+          {
+            "name": "Indian Cove Boy Scout Trail",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "9 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 1 min"
+              }
+            ]
+          },
+          {
+            "name": "Vaqueros | Mexican Cuisine and Seafood",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "10 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3giFRyq7TRJYnozhVEooyNQvnb9CE7KNII-mbsyV5SPUxmeMihvVSDm6Km7nrV0NqNj_8zB9W15uhTIYJMWhlI1BJ28nKr10U1zQyirLXccok0YIt58x209ZMOzBqGSzTQSgqGbtFIpBpVr_pSChdxNdxV6cugVP7wbRVshTzn1UbDcWzo2D60=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/20/68/82/caption.jpg?w=1900&h=1400&s=1"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQK8zqRS4fttJo6FUOaPkFwb3g6QzA0INGHc1nxq8HH40j2Z24E1vwIna__N2F23PvNYAfnOYwWJdydHeusFoxC3bx1zZ_KVdoReV0r5JPrjadsWps0Uf7lR6p9nvBa20kPv_3=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQK8zqRS4fttJo6FUOaPkFwb3g6QzA0INGHc1nxq8HH40j2Z24E1vwIna__N2F23PvNYAfnOYwWJdydHeusFoxC3bx1zZ_KVdoReV0r5JPrjadsWps0Uf7lR6p9nvBa20kPv_3=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc8S1BjyrfeH3iiFgijVvIToXaKUPDWrrQSYexK8Do7Q5WUQ1zrjTM9vyskModo7RmZ7xyXO-YDQRKoboSIv37DN18Ab_dP1bvS69XbPzyQ939QckpQK03Rs6h9Gj6ovG5aU-EPA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc8S1BjyrfeH3iiFgijVvIToXaKUPDWrrQSYexK8Do7Q5WUQ1zrjTM9vyskModo7RmZ7xyXO-YDQRKoboSIv37DN18Ab_dP1bvS69XbPzyQ939QckpQK03Rs6h9Gj6ovG5aU-EPA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyYy-r-mDP84Z3HpVvMa5efxqfyN6Qy5mXIazqbSwwq960TNZSK7Xk8jZjb_e0yMyg8DfYOLVR_0XrfjO2G6C_KmguboTjQFTKqjOkxBs9zpXsrrUvebXxtOXkw1m9Iyyju-8=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyYy-r-mDP84Z3HpVvMa5efxqfyN6Qy5mXIazqbSwwq960TNZSK7Xk8jZjb_e0yMyg8DfYOLVR_0XrfjO2G6C_KmguboTjQFTKqjOkxBs9zpXsrrUvebXxtOXkw1m9Iyyju-8=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLo4kmgm-p72PUZkMJf3jLKF0nsSDmgfB8N_EnW3_L0953GdBffw5IOBuK95VqjQ4d85Dl0p8wmh5v19lYIRFzQ6NS5CuTkenGmjhBgS5aHJKLNd0Y5NNjZFx-ISeGt0prDVS7=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLo4kmgm-p72PUZkMJf3jLKF0nsSDmgfB8N_EnW3_L0953GdBffw5IOBuK95VqjQ4d85Dl0p8wmh5v19lYIRFzQ6NS5CuTkenGmjhBgS5aHJKLNd0Y5NNjZFx-ISeGt0prDVS7=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyFGLye6Umy1_eBVlSNV1g6jKL3mJOHWybOdMqeG3ExA6_kHdWBBKKL4j4HHtEU8aezfVrF3ClQf-Qn1sOIycI5xYrVfr_x4iTJhjx1FpzZmiTuIfBLjYHszoATdRJFg2nPOY=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyFGLye6Umy1_eBVlSNV1g6jKL3mJOHWybOdMqeG3ExA6_kHdWBBKKL4j4HHtEU8aezfVrF3ClQf-Qn1sOIycI5xYrVfr_x4iTJhjx1FpzZmiTuIfBLjYHszoATdRJFg2nPOY=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyx_btGURjtWh8dboxuwjYEbPNtybUzUKN6mYLLeg2kNM_kxO-Mf88DoordBAaBjNBRBntb2FpQFTnSXCnEWDPqygN4byEnxgLOo0UVDitq1Eim8vHWlG4XqPtSrl9w0eZu3SsrQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyx_btGURjtWh8dboxuwjYEbPNtybUzUKN6mYLLeg2kNM_kxO-Mf88DoordBAaBjNBRBntb2FpQFTnSXCnEWDPqygN4byEnxgLOo0UVDitq1Eim8vHWlG4XqPtSrl9w0eZu3SsrQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAes3DGFd3pnPWfF49ZyK7xKBH9YnLIWb1QK1lgzIc7VKB-zkCX-9OS9485FlaxGyOytFAo1scrKW9QuUn_hS7GLUaFlWcVklfCCGKG-Y244e2Al3G6UY_DzYWmN2c5Cziz37W=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAes3DGFd3pnPWfF49ZyK7xKBH9YnLIWb1QK1lgzIc7VKB-zkCX-9OS9485FlaxGyOytFAo1scrKW9QuUn_hS7GLUaFlWcVklfCCGKG-Y244e2Al3G6UY_DzYWmN2c5Cziz37W=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNPeMlZVTJqOwl8cZ6NCMmYoebCRBpkisjuEtg9STs_pSe17_ibTYy3ddtT2s-AdOPg-QgbuyFJGzxNj0Qhyosymjz8cT6JoRcTxOTIwSej65W7hnXFcTBvMgxZGb3GjnIy1us=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfNPeMlZVTJqOwl8cZ6NCMmYoebCRBpkisjuEtg9STs_pSe17_ibTYy3ddtT2s-AdOPg-QgbuyFJGzxNj0Qhyosymjz8cT6JoRcTxOTIwSej65W7hnXFcTBvMgxZGb3GjnIy1us=s10000"
+          }
+        ],
+        "overall_rating": 4.8,
+        "reviews": 68,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 62
+          },
+          {
+            "stars": 4,
+            "count": 4
+          },
+          {
+            "stars": 3,
+            "count": 0
+          },
+          {
+            "stars": 2,
+            "count": 0
+          },
+          {
+            "stars": 1,
+            "count": 2
+          }
+        ],
+        "location_rating": 3.2,
+        "reviews_breakdown": [
+          {
+            "name": "Sleep",
+            "description": "Sleep",
+            "total_mentioned": 15,
+            "positive": 15,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "WYlIUnica1yRnFiSmp5fVDl5aXBOamoBI4QCAIaxClg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WYlIUnica1yRnFiSmp5fVDl5aXBOamoBI4QCAIaxClg&engine=google_hotels_reviews&hl=en&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB"
+          },
+          {
+            "name": "Service",
+            "description": "Service",
+            "total_mentioned": 13,
+            "positive": 13,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB"
+          },
+          {
+            "name": "Room",
+            "description": "Room amenities",
+            "total_mentioned": 13,
+            "positive": 11,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H&engine=google_hotels_reviews&hl=en&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB"
+          }
+        ],
+        "amenities": [
+          "Free parking",
+          "Air conditioning",
+          "Pet-friendly"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI4b2-u7CArIioARoNL2cvMTF0amZqbXkzZBAB"
+      },
+      {
+        "type": "hotel",
+        "name": "AutoCamp Joshua Tree",
+        "link": "https://autocamp.com/joshua-tree/?utm_source=gmb&utm_medium=organic",
+        "property_token": "ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.138185899999996,
+          "longitude": -116.30664030000001
+        },
+        "check_in_time": "4:00 PM",
+        "check_out_time": "10:00 AM",
+        "rate_per_night": {
+          "display_price": "$331",
+          "extracted_display_price": 331,
+          "lowest": "$356",
+          "extracted_lowest": 356,
+          "before_taxes_fees": "$331",
+          "extracted_before_taxes_fees": 331,
+          "after_taxes_fees": "$356",
+          "extracted_after_taxes_fees": 356
+        },
+        "total_rate": {
+          "display_price": "$661",
+          "extracted_display_price": 661,
+          "lowest": "$712",
+          "extracted_lowest": 712,
+          "before_taxes_fees": "$661",
+          "extracted_before_taxes_fees": 661,
+          "after_taxes_fees": "$712",
+          "extracted_after_taxes_fees": 712
+        },
+        "nearby_places": [
+          {
+            "name": "Noah Purifoy Outdoor Desert Art Museum",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "9 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & Sunburst",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "10 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "47 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 34 min"
+              }
+            ]
+          },
+          {
+            "name": "JT Country Kitchen",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "2 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "9 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "4-star hotel",
+        "extracted_hotel_class": 4,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUAIeROtrkdqIxWdniX-32HXdwVHwSaysqJYwVLDMUUq4kvhV3hBrbg_U5uNIHgnUv373DlscLSW3Ve7xOd2B80Zymn8XOzFk_G6OX7kL8xJsFCWHO-d_xnAoKF9cfbjE-NzBd=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUAIeROtrkdqIxWdniX-32HXdwVHwSaysqJYwVLDMUUq4kvhV3hBrbg_U5uNIHgnUv373DlscLSW3Ve7xOd2B80Zymn8XOzFk_G6OX7kL8xJsFCWHO-d_xnAoKF9cfbjE-NzBd=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQF9OgyddBCKqo3R2LTx_TjvtxOlSan-RknLwlICZv9BYEwdCmXp7bssWe15KhZKaNKUiLTOCM6XNsOE1A8KuzU6fyXtmgyhBkyabrFgiHWEfHe128igiDMJ1UPjjDgS6rEn0=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQF9OgyddBCKqo3R2LTx_TjvtxOlSan-RknLwlICZv9BYEwdCmXp7bssWe15KhZKaNKUiLTOCM6XNsOE1A8KuzU6fyXtmgyhBkyabrFgiHWEfHe128igiDMJ1UPjjDgS6rEn0=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcalCiFA3Lto8KW4M22iTJnXpQOqYoawfq6PswbNYyRomaXptowUwD_aLYH9JxT6-kqDFMt1DUc24E9lJgioINndYuRFE9HObGUpAp6U8DHwZXwKwX7UIXAR8fomN3MYcnVIYG7=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcalCiFA3Lto8KW4M22iTJnXpQOqYoawfq6PswbNYyRomaXptowUwD_aLYH9JxT6-kqDFMt1DUc24E9lJgioINndYuRFE9HObGUpAp6U8DHwZXwKwX7UIXAR8fomN3MYcnVIYG7=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4K8GmGJtUaau16vv5vShBy2J23Cs9nYtWbsAm9vihKCELPovKqjjqTF0mm3U0iH3QzDumpJfYsOGPFniYkbCJzE0rfSW4vgRV2FXpG-aSZ5O1d2KPMpMb6CizjDozNu0wqgKp=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4K8GmGJtUaau16vv5vShBy2J23Cs9nYtWbsAm9vihKCELPovKqjjqTF0mm3U0iH3QzDumpJfYsOGPFniYkbCJzE0rfSW4vgRV2FXpG-aSZ5O1d2KPMpMb6CizjDozNu0wqgKp=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkZLAQLcXA1ZzrzI8gcSzwhAE6aS1PfCEmyzsnE5DMQ4lj0LOMMW7c7fiMJXSyydlsNLE7YChBK64ZIngoVrlKijHQp_gBZCbo4y4g_bmABVyjJzIbA74rqqUVckp_LdRiA6lq=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdkZLAQLcXA1ZzrzI8gcSzwhAE6aS1PfCEmyzsnE5DMQ4lj0LOMMW7c7fiMJXSyydlsNLE7YChBK64ZIngoVrlKijHQp_gBZCbo4y4g_bmABVyjJzIbA74rqqUVckp_LdRiA6lq=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0hErVncCOQw_z_l8HSNJo9XxhhBcpb9AYgc2rtCHl6Fxon8iN6E-KBcTFKAAAVfRg5VXkBCk_8FrDEyjO_j4BCmab8-vhsqByvuqA3YYn1y8SCXl29f87GUifjIrYo4sI1phM4PpG09ktG1lTouqprKPXUzcf3VabVQTyl4xn4qrcpoJCmVlc=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/2/0/215/775/443/hSMRzKjnaUmjprPFJE0KKA_MCEYMOU_CabinGalley_NoPhotog_S.jpg"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfI5v3MVzTUY77eoMWWsZq7TTQqFRRbqfh4H5TtNig3AGfT60fCbXfufri4CgAzxnqENdDHixRaXcKQVI5oixx2T8eHX1tEuSLHJ-PXpabi4Bn62pkglOwHnDqjypX09-yorUDjrw=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfI5v3MVzTUY77eoMWWsZq7TTQqFRRbqfh4H5TtNig3AGfT60fCbXfufri4CgAzxnqENdDHixRaXcKQVI5oixx2T8eHX1tEuSLHJ-PXpabi4Bn62pkglOwHnDqjypX09-yorUDjrw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3j3l_KYymf7yG7MPDTpc_Hcsq63Rlu_LykpnUS_kIDaRlzKY_GaFrN8zzTFR_Eg104kRoQ2NTKGDievjtQjvoWuf6YZW3fCTZPdsv5wwp3wEWrsBZzBO43DVZhEDKdT6pX5teydeCzkJTxy3i4WqOYWHSy6G1SKMg1ldOh7aRC41tH9cQa3ZEF=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://images.trvl-media.com/lodging/69000000/68910000/68906400/68906374/f30d4559.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW06qeHh9yLKMJudV0YXaTvexoE83ENzWMj--6jgpmoeS7f0vTNrMOOGpirlLMmzoIu6YsYnsWc497msmbj30GgjivjoaOcrOlAGT_rC6eyk2FEhg7dWRs5tXPuYpctjoH1FGUp84WgdqWxEr8CK4m8QVCFqtl7jD7uuEwZ5Cbohn1eLZ5M4eka_=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://images.trvl-media.com/lodging/69000000/68910000/68906400/68906374/71e2a16d.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+          }
+        ],
+        "location_rating": 3.8,
+        "reviews_breakdown": [
+          {
+            "name": "Family",
+            "description": "Family friendly",
+            "total_mentioned": 27,
+            "positive": 21,
+            "negative": 4,
+            "neutral": 2,
+            "category_token": "kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          },
+          {
+            "name": "Dining",
+            "description": "Food and Beverage",
+            "total_mentioned": 17,
+            "positive": 8,
+            "negative": 6,
+            "neutral": 3,
+            "category_token": "DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          },
+          {
+            "name": "Service",
+            "description": "Service",
+            "total_mentioned": 126,
+            "positive": 105,
+            "negative": 18,
+            "neutral": 3,
+            "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          },
+          {
+            "name": "Air Conditioning",
+            "description": "Air conditioning",
+            "total_mentioned": 21,
+            "positive": 8,
+            "negative": 11,
+            "neutral": 2,
+            "category_token": "tBbQvXica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoDWMQZSQQAyY0S3Q",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=tBbQvXica1yRnFiSmp5fVDl5g2NmkUJyfl5KZklmfl5mXjoDWMQZSQQAyY0S3Q&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 32,
+            "positive": 26,
+            "negative": 3,
+            "neutral": 3,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          },
+          {
+            "name": "Nightlife",
+            "description": "Nightlife",
+            "total_mentioned": 15,
+            "positive": 12,
+            "negative": 1,
+            "neutral": 2,
+            "category_token": "jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i&engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Restaurant",
+          "Kitchen",
+          "Full-service laundry",
+          "Accessible",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIzpb7wI6sjJ6sARoNL2cvMTFwd2IwNXBndhAB"
+      },
+      {
+        "type": "hotel",
+        "name": "The Castle House - Estate",
+        "link": "https://thecastlehouseestate.guestybookings.com/",
+        "property_token": "ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1653291,
+          "longitude": -116.26176559999999
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$207",
+          "extracted_display_price": 207,
+          "lowest": "$221",
+          "extracted_lowest": 221,
+          "before_taxes_fees": "$207",
+          "extracted_before_taxes_fees": 207,
+          "after_taxes_fees": "$221",
+          "extracted_after_taxes_fees": 221
+        },
+        "total_rate": {
+          "display_price": "$413",
+          "extracted_display_price": 413,
+          "lowest": "$441",
+          "extracted_lowest": 441,
+          "before_taxes_fees": "$413",
+          "extracted_before_taxes_fees": 413,
+          "after_taxes_fees": "$441",
+          "extracted_after_taxes_fees": 441
+        },
+        "nearby_places": [
+          {
+            "name": "World Famous Crochet Museum",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "9 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "53 min"
+              }
+            ]
+          },
+          {
+            "name": "Joshua Tree Saloon",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "9 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaBrdzL4zllDjmP0jaaLKtFjZ1TMt9zBzpj4Ud2vpX42bF7erX9r82KuyRIdRMPk22llJm5QddxyNot8jYrkXXYV3F4z36EkArgri-eo6OdGlQQ3PSKq5gdDKjDB_Hxc2SXSZ8=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaBrdzL4zllDjmP0jaaLKtFjZ1TMt9zBzpj4Ud2vpX42bF7erX9r82KuyRIdRMPk22llJm5QddxyNot8jYrkXXYV3F4z36EkArgri-eo6OdGlQQ3PSKq5gdDKjDB_Hxc2SXSZ8=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDGYMlhqppLwqOwlVFdgeFkwxOekEXwaRejiM9x7seTwxz_zvkMRbQYm0TtyqOfqMk0DlctHW4ZE2_EQNf5K2iYLYZWj-RglCxD1GFCJo1zp6lXVAkfHTjPhurXLd_K5iNCw4n=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDGYMlhqppLwqOwlVFdgeFkwxOekEXwaRejiM9x7seTwxz_zvkMRbQYm0TtyqOfqMk0DlctHW4ZE2_EQNf5K2iYLYZWj-RglCxD1GFCJo1zp6lXVAkfHTjPhurXLd_K5iNCw4n=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW15pA3vfL9adap8vJwdCuJ2omECmq2abnLcE3_fq6KVewipeCRgaHHwrvEKMLc-qg0R4PdkZcdxVPAS-c7VfK4R4qqUpz4VIWmEfmqIfseVhtWlBwBpVl9BHGOFR5sBnULr9AP-dYPj00kAi1pgFoJu4N5m2O_kfC41MSCGu5CoUGpR__022N4m=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/27/e3/bb/f0/the-castle-house-estate.jpg?w=1900&h=1400&s=1"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVnuqRMqiMO4_45SfgG9uTnRadH4fFBW6IqS2YFcYWXGUFoZ50Z3bhdbQuDI6VNql562TXxdMVNY7ED6Oyj5GpDehangm4Pye_6mdPYWJbONChrrS5Kh7Zs8qKBbSpG6dLiGvD=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVnuqRMqiMO4_45SfgG9uTnRadH4fFBW6IqS2YFcYWXGUFoZ50Z3bhdbQuDI6VNql562TXxdMVNY7ED6Oyj5GpDehangm4Pye_6mdPYWJbONChrrS5Kh7Zs8qKBbSpG6dLiGvD=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT2qpSsh4bAlbTo2cpTX_9AvW8KxuGKqvG8bC76VuM_xcDse03humtHltvhvbMEbmIzw12VbipZwgOrsM6fZL0yhkO3myU7naCrvZ8PgXqJ-GrByXTTXxb_S7v_zh0gk0Z3amtjQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdT2qpSsh4bAlbTo2cpTX_9AvW8KxuGKqvG8bC76VuM_xcDse03humtHltvhvbMEbmIzw12VbipZwgOrsM6fZL0yhkO3myU7naCrvZ8PgXqJ-GrByXTTXxb_S7v_zh0gk0Z3amtjQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7pqdM2CuNPXfYnj8h8zCEv_LHKkBmlBi4kYj4Uqby-8H4WqUhMxl4_7wQJcH3k0yuLBcLFlAINIH_o-g2cX389-LA-H7WB8ipltbDdvWqTVYRnafai-I1l-CyOASaVbHCZi1eQA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc7pqdM2CuNPXfYnj8h8zCEv_LHKkBmlBi4kYj4Uqby-8H4WqUhMxl4_7wQJcH3k0yuLBcLFlAINIH_o-g2cX389-LA-H7WB8ipltbDdvWqTVYRnafai-I1l-CyOASaVbHCZi1eQA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJEGhIuAWeAL6Vooq4sglvVOOddE9AFMlDsFxwE4Uqh0UWjX68nXDr5RyAVQRYJO9ksuFLrmXD2Ziadm3kAj6QFn5SDePV3qgGK8bLD0wPqHhOt8Bb2kqHOzZStq789ZA6wMjp=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJEGhIuAWeAL6Vooq4sglvVOOddE9AFMlDsFxwE4Uqh0UWjX68nXDr5RyAVQRYJO9ksuFLrmXD2Ziadm3kAj6QFn5SDePV3qgGK8bLD0wPqHhOt8Bb2kqHOzZStq789ZA6wMjp=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIT8qnEJsSE9bNl70MORxT8ytdruZwQpfLVFcVSsS2hpHhbS1Zarnn_PUfhA-rCbB8HixsrJJCV-wPj9X5ij7uf6sAHeqA3KlKJrik7jppfryAUJh-uVox3z6rsB4qwrmdCqE=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIT8qnEJsSE9bNl70MORxT8ytdruZwQpfLVFcVSsS2hpHhbS1Zarnn_PUfhA-rCbB8HixsrJJCV-wPj9X5ij7uf6sAHeqA3KlKJrik7jppfryAUJh-uVox3z6rsB4qwrmdCqE=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9KHI7wcTwcnLRnvmxv5AvjKRPpM0k30_AvpCoVWpmybkIH8WJxqhpN67Zno3PTOLSs5Qnc665aym5k7ls9L4TbSvmpAcFeqUvwz1PZ4GJZ46_2TWgqLjWTOW1boZbCQtYOXyN=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9KHI7wcTwcnLRnvmxv5AvjKRPpM0k30_AvpCoVWpmybkIH8WJxqhpN67Zno3PTOLSs5Qnc665aym5k7ls9L4TbSvmpAcFeqUvwz1PZ4GJZ46_2TWgqLjWTOW1boZbCQtYOXyN=s10000"
+          }
+        ],
+        "location_rating": 3.3,
+        "reviews_breakdown": [
+          {
+            "name": "Service",
+            "description": "Service",
+            "total_mentioned": 94,
+            "positive": 76,
+            "negative": 17,
+            "neutral": 1,
+            "category_token": "DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DZ7RYHica1yRnFiSmp5fVDl5eXBqUVlmciojjAEAtX8MDA&engine=google_hotels_reviews&hl=en&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB"
+          },
+          {
+            "name": "Property",
+            "description": "Property",
+            "total_mentioned": 70,
+            "positive": 53,
+            "negative": 12,
+            "neutral": 5,
+            "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB"
+          },
+          {
+            "name": "Cleanliness",
+            "description": "Cleanliness",
+            "total_mentioned": 40,
+            "positive": 32,
+            "negative": 6,
+            "neutral": 2,
+            "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB"
+          }
+        ],
+        "amenities": [
+          "Free Wi-Fi",
+          "Free parking",
+          "Pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Golf",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI-JSE_PKj1tjrARoNL2cvMTFma3J0NHF4ahAB"
+      },
+      {
+        "type": "hotel",
+        "name": "29 Palms Inn",
+        "description": "Rooms, bungalows & cabins in a bright hotel offering free breakfast, a pool, dining & workshops.",
+        "link": "http://www.29palmsinn.com/",
+        "property_token": "ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1294618,
+          "longitude": -116.048818
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "nearby_places": [
+          {
+            "name": "29 Palms Art Gallery",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 5 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "2 hr 7 min"
+              }
+            ]
+          },
+          {
+            "name": "The Restaurant At The 29 Palms Inn",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "1 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiEMZZsUkTRW1jqE0eN8WkvPeDMA-vkX04s9sINyTV_Jjjy99-9IQ1ZnWjsVealXfAfVqexYnVZrLANtbBfDmCOx79wbLGjjji1WXDrTaXFrWkOnxenzUV5pC3nEKeSS6cxnI=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiEMZZsUkTRW1jqE0eN8WkvPeDMA-vkX04s9sINyTV_Jjjy99-9IQ1ZnWjsVealXfAfVqexYnVZrLANtbBfDmCOx79wbLGjjji1WXDrTaXFrWkOnxenzUV5pC3nEKeSS6cxnI=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSWT7VSKlv9xMYAfGGYjSYYjNDpuM8fZLKV6FT3-D-PClKCVxQlB9m53mnVVvOo3KVN6FLY9GPxvDMIWCJ9byPCMeEqfaboHYdVcMgAPwoOp-soA6XQIWNEojoQCIifmphHi4=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcSWT7VSKlv9xMYAfGGYjSYYjNDpuM8fZLKV6FT3-D-PClKCVxQlB9m53mnVVvOo3KVN6FLY9GPxvDMIWCJ9byPCMeEqfaboHYdVcMgAPwoOp-soA6XQIWNEojoQCIifmphHi4=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM5HpxzCBAgWsEUbEfswx-htt5hFZ7gpIB8ljjntLrsOoizMrCSCuOyIPWiKgUJKOaxBp_kfqg0NufasfxXe_lB_-5Qus-_GZFuMTbiBcddwZsDLqIKWu4eSAVuM1OBE3TEQx-Zw=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfM5HpxzCBAgWsEUbEfswx-htt5hFZ7gpIB8ljjntLrsOoizMrCSCuOyIPWiKgUJKOaxBp_kfqg0NufasfxXe_lB_-5Qus-_GZFuMTbiBcddwZsDLqIKWu4eSAVuM1OBE3TEQx-Zw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2lTb2nGjZQsupmMOhFqfPtWiNuqFpUhMNPbaPWojdkFXygsFbzI5LHgxcimp46WtE59bRCXtpC8O5QL8bO5wNAEvf6-TrXhU0eTOD0JXVHrHK1J0BH9LRld9ozcQQZloCFsG82Q=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe2lTb2nGjZQsupmMOhFqfPtWiNuqFpUhMNPbaPWojdkFXygsFbzI5LHgxcimp46WtE59bRCXtpC8O5QL8bO5wNAEvf6-TrXhU0eTOD0JXVHrHK1J0BH9LRld9ozcQQZloCFsG82Q=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLesJRmOGoX-pATThiVuyMm_rKrquAYZuEvna_7e98V0qwFkv8ipVBRTOiwUK_DZxuIi4_pqQpcXPstknlJ8bYeVlmklom7tYnBY76Tr5aPOFF5QXQEi2BTK6JaSA2Rr3vqJ84qAgA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLesJRmOGoX-pATThiVuyMm_rKrquAYZuEvna_7e98V0qwFkv8ipVBRTOiwUK_DZxuIi4_pqQpcXPstknlJ8bYeVlmklom7tYnBY76Tr5aPOFF5QXQEi2BTK6JaSA2Rr3vqJ84qAgA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfML4COSUpuJGEzX9ZlUyT3yHz7JO38AymlSMSx0BJnN2xEi3fnouXw4BXJcr0l_7epvQuxdr0vhZekFkc9Y1V5Ce3-C26udomv6VWdJ8SVXuLtC7htAoKEkR9uRsF1UtVI7YjmGA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfML4COSUpuJGEzX9ZlUyT3yHz7JO38AymlSMSx0BJnN2xEi3fnouXw4BXJcr0l_7epvQuxdr0vhZekFkc9Y1V5Ce3-C26udomv6VWdJ8SVXuLtC7htAoKEkR9uRsF1UtVI7YjmGA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWVA5VwRK4rj28hOy5LMiXGvCfAlWD9-gwvP6g7JjLuKe-xD6Ri6FdTF7Pazr_sCd_2c_Wq1cWbMo8kPUfMIWTxeydNidAvcfrqITkxF011WZhTLkFuUpse57yb8o2abxSR5c=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWVA5VwRK4rj28hOy5LMiXGvCfAlWD9-gwvP6g7JjLuKe-xD6Ri6FdTF7Pazr_sCd_2c_Wq1cWbMo8kPUfMIWTxeydNidAvcfrqITkxF011WZhTLkFuUpse57yb8o2abxSR5c=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzeMEIKLIJ83MakXN6LU0fojy5T9JB_lMmK7SM7IDc3gvg-hUowUdoqZVfIkdg1-6MmYFZCGCJ-AIwWvisU5qfQ5i3LeL6juv6YiqkhShzh6mOsvEkwH7mvZ3XgmsfxbvoP74l=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzeMEIKLIJ83MakXN6LU0fojy5T9JB_lMmK7SM7IDc3gvg-hUowUdoqZVfIkdg1-6MmYFZCGCJ-AIwWvisU5qfQ5i3LeL6juv6YiqkhShzh6mOsvEkwH7mvZ3XgmsfxbvoP74l=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZZ2JrrG8BubnyETjT1sqPvJxhjifewa6XxOdub55ysegsKqDrrKcEmQ_HeoAOhSB9LFR_vdCZ6AhJvjlj0adGU-N3Uuaeqc80p4KqEWQGuiMo3mTSe892w_AzJqurv9n-7raNoQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZZ2JrrG8BubnyETjT1sqPvJxhjifewa6XxOdub55ysegsKqDrrKcEmQ_HeoAOhSB9LFR_vdCZ6AhJvjlj0adGU-N3Uuaeqc80p4KqEWQGuiMo3mTSe892w_AzJqurv9n-7raNoQ=s10000"
+          }
+        ],
+        "overall_rating": 4.5,
+        "reviews": 915,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 652
+          },
+          {
+            "stars": 4,
+            "count": 164
+          },
+          {
+            "stars": 3,
+            "count": 52
+          },
+          {
+            "stars": 2,
+            "count": 20
+          },
+          {
+            "stars": 1,
+            "count": 27
+          }
+        ],
+        "location_rating": 4.3,
+        "reviews_breakdown": [
+          {
+            "name": "Dining",
+            "description": "Food and Beverage",
+            "total_mentioned": 261,
+            "positive": 231,
+            "negative": 20,
+            "neutral": 10,
+            "category_token": "2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=2aMhPHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoq4zKXzLzMvHQAKAwO6A&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          },
+          {
+            "name": "Breakfast",
+            "description": "Breakfast",
+            "total_mentioned": 130,
+            "positive": 120,
+            "negative": 6,
+            "neutral": 4,
+            "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          },
+          {
+            "name": "Bar",
+            "description": "Bar or lounge",
+            "total_mentioned": 72,
+            "positive": 56,
+            "negative": 10,
+            "neutral": 6,
+            "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          },
+          {
+            "name": "Nightlife",
+            "description": "Nightlife",
+            "total_mentioned": 55,
+            "positive": 48,
+            "negative": 2,
+            "neutral": 5,
+            "category_token": "jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          },
+          {
+            "name": "Couples",
+            "description": "Couple friendly",
+            "total_mentioned": 11,
+            "positive": 10,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "yVmAdXica1yRnFiSmp5fVDl5vXN-aUFOqkJaUWZqXkpOJeNyiEAxACK1DzI",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=yVmAdXica1yRnFiSmp5fVDl5vXN-aUFOqkJaUWZqXkpOJeNyiEAxACK1DzI&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          },
+          {
+            "name": "Restaurant",
+            "description": "Restaurant",
+            "total_mentioned": 40,
+            "positive": 31,
+            "negative": 3,
+            "neutral": 6,
+            "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Bar",
+          "Restaurant",
+          "Kitchen in some rooms",
+          "Accessible",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI1-m9vPTPu8KTARoLL2cvMXRqN3duX3IQAQ"
+      },
+      {
+        "type": "hotel",
+        "name": "Twentynine Palms Joshua Tree",
+        "description": "Unfussy hotel offering a gym, a hot tub & an outdoor pool, plus free breakfast, parking & Wi-Fi.",
+        "link": "https://www.bestwestern.com/en_US/book/hotel-rooms.05405.html?iata=90000026&ssob=BLSSH0004G&cid=BLSSH0004G:google:gmb:05405",
+        "property_token": "ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1348184,
+          "longitude": -116.1030859
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$79",
+          "extracted_display_price": 79,
+          "lowest": "$87",
+          "extracted_lowest": 87,
+          "before_taxes_fees": "$79",
+          "extracted_before_taxes_fees": 79,
+          "after_taxes_fees": "$87",
+          "extracted_after_taxes_fees": 87
+        },
+        "total_rate": {
+          "display_price": "$157",
+          "extracted_display_price": 157,
+          "lowest": "$174",
+          "extracted_lowest": 174,
+          "before_taxes_fees": "$157",
+          "extracted_before_taxes_fees": 157,
+          "after_taxes_fees": "$174",
+          "extracted_after_taxes_fees": 174
+        },
+        "nearby_places": [
+          {
+            "name": "Fortynine Palms Oasis",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "7 min"
+              }
+            ]
+          },
+          {
+            "name": "29 Palms Stater Bros (Hwy 62 & Encelia)",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "6 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "58 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 56 min"
+              }
+            ]
+          },
+          {
+            "name": "Nydia's Mexican Kitchen",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "9 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdURBbEMMoSy6jxenx68B_Di5mnLUPkW1zcTdOZPl1UjKcew0QMBtRemPbvBq864PchPAqjHVGG4KoVgUTWlx38tpS2chfUHLegatVNlLj3aIMsVcm9d9qr3fgrV_500kXv3YE7Sg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdURBbEMMoSy6jxenx68B_Di5mnLUPkW1zcTdOZPl1UjKcew0QMBtRemPbvBq864PchPAqjHVGG4KoVgUTWlx38tpS2chfUHLegatVNlLj3aIMsVcm9d9qr3fgrV_500kXv3YE7Sg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv6EL1D2QV00LCdUmwQGVAFJB6k_LCywkEqy0GxrN04J45oUu0-Mg1211MR_-2Xf11ZBj8iWp18lZirrs7cXqvJOckcfdNUmzbpkkiXxgX9rB-FX-jYZuX2YTVs2vPELh19rrdpuqmaIYN=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfv6EL1D2QV00LCdUmwQGVAFJB6k_LCywkEqy0GxrN04J45oUu0-Mg1211MR_-2Xf11ZBj8iWp18lZirrs7cXqvJOckcfdNUmzbpkkiXxgX9rB-FX-jYZuX2YTVs2vPELh19rrdpuqmaIYN=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW17ED2HwThhUYdQLUfaW9sxupIzDRax5guI0-LLB5qpRr6oi4Cf6vzWnwkWZCtvQ76FTSaIy5_TAk9fzhmt4N9O_DtWHHjsyQSsYjZYhDaJN1TmXtVu04CZuA5G7JlU4h04EOpWuadA-mu0EYMNnsORXtTC8md5WyfK8rREJ7AA3TByYj--pP_F=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://photos.hotelbeds.com/giata/original/16/167747/167747a_hb_a_001.jpg?20200812213456?20250622002415"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6salDIvhFaem2De-sozU1v2X_tA2NYdHtP4PSCJmwxhjevFHfyjQBjR0_Ur8Fm-AL4EHh57JPOMl2wwHuQSr3M2r9GTzlpTaPTbpW9V0EWzQOBCcw6vy5wXRQxXYxmwKpjX7RRQzKK4lA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6salDIvhFaem2De-sozU1v2X_tA2NYdHtP4PSCJmwxhjevFHfyjQBjR0_Ur8Fm-AL4EHh57JPOMl2wwHuQSr3M2r9GTzlpTaPTbpW9V0EWzQOBCcw6vy5wXRQxXYxmwKpjX7RRQzKK4lA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeykLW-MqmB6myALd74Z-I1TN0zk4sqxRSBS7c0cGZa7HEwvVzRZUUCPGiSU1hZo7glBeZEVUYlsk6da7QQsIyc2GccKt9Ngrw3oQTJ_3N3GZxA6YcZ-vqO9RKr4WksRqhpvRobz1_xZCl_=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeykLW-MqmB6myALd74Z-I1TN0zk4sqxRSBS7c0cGZa7HEwvVzRZUUCPGiSU1hZo7glBeZEVUYlsk6da7QQsIyc2GccKt9Ngrw3oQTJ_3N3GZxA6YcZ-vqO9RKr4WksRqhpvRobz1_xZCl_=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7BUIn7HywPiE3h89FU5TpdiVGZ_18AuOSwdRJ37xKcGtFzpY1mLvgis6ubc_FelA6_tqaXr9R4S0bzQ8vPivWrAoXhJWcnlkwZsNDH-nzgaljdj0v3-aBpH8yCgku43zlhgH70X6iSziS=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7BUIn7HywPiE3h89FU5TpdiVGZ_18AuOSwdRJ37xKcGtFzpY1mLvgis6ubc_FelA6_tqaXr9R4S0bzQ8vPivWrAoXhJWcnlkwZsNDH-nzgaljdj0v3-aBpH8yCgku43zlhgH70X6iSziS=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3hpc5GHa7Yiap2eNEeYkbAYYrT8bUUA8gVw-9-fOGTpvHcxv09JrOzgXl-RiCxZra7VG9GRsus8ClLr3yAHF4bfQxUhJNWTaNXMZUXD1BPv5bEWMQuPMjKhHaBXNlnDs3joZCtEEl2nIX=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3hpc5GHa7Yiap2eNEeYkbAYYrT8bUUA8gVw-9-fOGTpvHcxv09JrOzgXl-RiCxZra7VG9GRsus8ClLr3yAHF4bfQxUhJNWTaNXMZUXD1BPv5bEWMQuPMjKhHaBXNlnDs3joZCtEEl2nIX=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1G6etOOpSLVVS5DrPsOnNDKSAnorvV4JrtgdsCFQPvGeqS6i5s31ZNvfgkIGaEY6P4DH8PJjKEs3wYIa5nwtjd48kzkSkRgYwuQJl5HVZulMgT_tEs2N8Sp-rHy9h6V46eaV82KyjQWk=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1G6etOOpSLVVS5DrPsOnNDKSAnorvV4JrtgdsCFQPvGeqS6i5s31ZNvfgkIGaEY6P4DH8PJjKEs3wYIa5nwtjd48kzkSkRgYwuQJl5HVZulMgT_tEs2N8Sp-rHy9h6V46eaV82KyjQWk=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3T8N4Fsob-SyHa4hu7IBOEjnq_tA-kpf_gsO7FdbKf3wMENikPYvxFIRRabPQBhuuhmC3r5DFuuznQ_QWAP04LHz5bWt5fj5DWQubbpP54SKOWwvk8RGmu3zuSmrjlpfTRqYDk8YqiNFVXClbhc37Lqu4AaRkPJvSkMDH5qHf7rD4N8gcEGAzr=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/3/0/44/680/262/DSC_1487adjcrop_P.jpg"
+          }
+        ],
+        "overall_rating": 3.6,
+        "reviews": 1025,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 351
+          },
+          {
+            "stars": 4,
+            "count": 322
+          },
+          {
+            "stars": 3,
+            "count": 134
+          },
+          {
+            "stars": 2,
+            "count": 66
+          },
+          {
+            "stars": 1,
+            "count": 152
+          }
+        ],
+        "location_rating": 4,
+        "reviews_breakdown": [
+          {
+            "name": "Breakfast",
+            "description": "Breakfast",
+            "total_mentioned": 173,
+            "positive": 119,
+            "negative": 38,
+            "neutral": 16,
+            "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          },
+          {
+            "name": "Restaurant",
+            "description": "Restaurant",
+            "total_mentioned": 73,
+            "positive": 53,
+            "negative": 14,
+            "neutral": 6,
+            "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 106,
+            "positive": 23,
+            "negative": 77,
+            "neutral": 6,
+            "category_token": "ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          },
+          {
+            "name": "Hot Tub",
+            "description": "Hot tub",
+            "total_mentioned": 30,
+            "positive": 12,
+            "negative": 15,
+            "neutral": 3,
+            "category_token": "r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 95,
+            "positive": 49,
+            "negative": 36,
+            "neutral": 10,
+            "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          },
+          {
+            "name": "Wellness",
+            "description": "Wellness",
+            "total_mentioned": 9,
+            "positive": 4,
+            "negative": 4,
+            "neutral": 1,
+            "category_token": "7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU&engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Hot tub",
+          "Air conditioning",
+          "Kitchen in some rooms",
+          "Golf",
+          "Accessible",
+          "Business center",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIxeLz282VuPBzGgsvZy8xd2ZjcGZiehAB"
+      },
+      {
+        "type": "hotel",
+        "name": "Joshua Tree Ranch House Motel",
+        "description": "Western-inspired motel offering casual quarters with kitchenettes, plus an outdoor pool.",
+        "link": "http://www.jtrhmotel.com/",
+        "property_token": "ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.13332930000001,
+          "longitude": -116.31985589999998
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "12:00 PM",
+        "rate_per_night": {
+          "display_price": "$161",
+          "extracted_display_price": 161,
+          "lowest": "$172",
+          "extracted_lowest": 172,
+          "before_taxes_fees": "$161",
+          "extracted_before_taxes_fees": 161,
+          "after_taxes_fees": "$172",
+          "extracted_after_taxes_fees": 172
+        },
+        "total_rate": {
+          "display_price": "$322",
+          "extracted_display_price": 322,
+          "lowest": "$343",
+          "extracted_lowest": 343,
+          "before_taxes_fees": "$322",
+          "extracted_before_taxes_fees": 322,
+          "after_taxes_fees": "$343",
+          "extracted_after_taxes_fees": 343
+        },
+        "nearby_places": [
+          {
+            "name": "Stone Adventures",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "2 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & Park Blvd",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "8 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "45 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 34 min"
+              }
+            ]
+          },
+          {
+            "name": "Royal Siam Cuisine Thai Restaurant",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "3 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPdjAYPmCXsCFx6rXoROtHUgQsr9PkvqRtg8pQ397Welzf3hXnfRsm4P9wXAOwfoqbbjn9dCLDkiHLLed5wzMspL39ySna46C7dCPs4L3CCRaz8Exf7o_54ZIOpcMBXBv-MK87CW2BV-BZ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPdjAYPmCXsCFx6rXoROtHUgQsr9PkvqRtg8pQ397Welzf3hXnfRsm4P9wXAOwfoqbbjn9dCLDkiHLLed5wzMspL39ySna46C7dCPs4L3CCRaz8Exf7o_54ZIOpcMBXBv-MK87CW2BV-BZ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeI2lrZjvqMvIfFrMvetHkTTcX4UMHTl3XTrTVyU4y9JDNJufKa_tNBrOl_PtJgTeuAu_hoRN1_qVnUG3peejxjAuy8n0egByklJgf5ywX7wyNbr9uMfbnapK9UY7FHrFOUpya7iQv8HtM=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeI2lrZjvqMvIfFrMvetHkTTcX4UMHTl3XTrTVyU4y9JDNJufKa_tNBrOl_PtJgTeuAu_hoRN1_qVnUG3peejxjAuy8n0egByklJgf5ywX7wyNbr9uMfbnapK9UY7FHrFOUpya7iQv8HtM=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqGm5kAyomhxG1qp4iEYVEzMdaBfm7uVNrJNrkBJ72KpwbUoSktO9ZGocVUQzpSy0jGb75Q3uqDXvK4VadDou2QNlqZryDZiEw1TcWLD19RYG83mKSTzQkixfzQjXT4zFaCePfl15koQXx=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqGm5kAyomhxG1qp4iEYVEzMdaBfm7uVNrJNrkBJ72KpwbUoSktO9ZGocVUQzpSy0jGb75Q3uqDXvK4VadDou2QNlqZryDZiEw1TcWLD19RYG83mKSTzQkixfzQjXT4zFaCePfl15koQXx=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcINZhuwByG1PlfnGTaVJR5E8F29KfFEc2nLdjlzA9arKHlgTouyIXNdcB8HjumULYUEtddutayRqebyvN4MsW-zGVNSibKEFmGfE2dVPDIDY9-42849eTFoMsqxMpy9qwA736_HGUZ9cmT=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcINZhuwByG1PlfnGTaVJR5E8F29KfFEc2nLdjlzA9arKHlgTouyIXNdcB8HjumULYUEtddutayRqebyvN4MsW-zGVNSibKEFmGfE2dVPDIDY9-42849eTFoMsqxMpy9qwA736_HGUZ9cmT=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLffnUrubpyk_cEB2a6WFcBCenWILytG-Vs6a2PdJAGQgvLU7xgik4APSJQ08edXz3-_W-8RkAISHDxLrxUYcowws5jIq_mH3lxyl_72lnTcF-Pub-kOXuAjc5oLwmycmeOyBJV-LJzvqey1=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLffnUrubpyk_cEB2a6WFcBCenWILytG-Vs6a2PdJAGQgvLU7xgik4APSJQ08edXz3-_W-8RkAISHDxLrxUYcowws5jIq_mH3lxyl_72lnTcF-Pub-kOXuAjc5oLwmycmeOyBJV-LJzvqey1=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfU_5Wo_g-68BG2mLQSH0C7RQF46FHgmVW5Gs2J0uAfo5R5Y1o25090RGGZ5Y0IaAvmmOPGabJz5rZOZoHIBGr-lHrh19Lja-f4m0HgKdESHWY4m2D4VenaY5atOvaqblQSEUzFhsLfyO0b=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfU_5Wo_g-68BG2mLQSH0C7RQF46FHgmVW5Gs2J0uAfo5R5Y1o25090RGGZ5Y0IaAvmmOPGabJz5rZOZoHIBGr-lHrh19Lja-f4m0HgKdESHWY4m2D4VenaY5atOvaqblQSEUzFhsLfyO0b=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLduab79iAfrge6I7T8KbD1DEQ09CWpBcNspNs1Xp6fMtrwOsnGLjIhUNzBSyC3Z7mGe5sz2L4Nn-OVFhv7de_iVXJN9rTIrRE8C7R9ZOzr2DFy7eytVUSTUnu-3yRqW5SXu2VEKMS7xK6M=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLduab79iAfrge6I7T8KbD1DEQ09CWpBcNspNs1Xp6fMtrwOsnGLjIhUNzBSyC3Z7mGe5sz2L4Nn-OVFhv7de_iVXJN9rTIrRE8C7R9ZOzr2DFy7eytVUSTUnu-3yRqW5SXu2VEKMS7xK6M=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDt5YlgicWAGhGAf7VPsJIG4f80wgxptHC8NY6TfCS_kiYt10wO2-nUrmq0PS1DSHZBbXdomXk88GHKz-AMnx3E_XEKpXw-1RtjzBOnrAqdSB4pMx5BeCD2QghpLj519ZsVkuZiw=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDt5YlgicWAGhGAf7VPsJIG4f80wgxptHC8NY6TfCS_kiYt10wO2-nUrmq0PS1DSHZBbXdomXk88GHKz-AMnx3E_XEKpXw-1RtjzBOnrAqdSB4pMx5BeCD2QghpLj519ZsVkuZiw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0161a9OnG5ImJGNMkbwLEMKiETvb7uqMksLYfw8imu-bbCffotZmtGSInU61D6Hwh-fc3Oi8t7PwfbHv8gbXPZ7lwB52HGjz10uF7bk9So79a7U37hQGXpux_ZPCCY6XjIcYk2XzwlgtYFNXPGKblQn251zL8h20TPBLILgpSWhaY6lUPgMWI=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://cdn.worldota.net/t/1024x768/content/d3/32/d3329a10752d8c2d578eb6527fcd75227d41db85.jpeg"
+          }
+        ],
+        "overall_rating": 4.3,
+        "reviews": 156,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 110
+          },
+          {
+            "stars": 4,
+            "count": 19
+          },
+          {
+            "stars": 3,
+            "count": 8
+          },
+          {
+            "stars": 2,
+            "count": 2
+          },
+          {
+            "stars": 1,
+            "count": 17
+          }
+        ],
+        "location_rating": 4.3,
+        "reviews_breakdown": [
+          {
+            "name": "Pets",
+            "description": "Pets",
+            "total_mentioned": 10,
+            "positive": 10,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "T02wwnica1yRnFiSmp5fVDl5SUBqSTEjmAQAcngJnA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=T02wwnica1yRnFiSmp5fVDl5SUBqSTEjmAQAcngJnA&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          },
+          {
+            "name": "Cleanliness",
+            "description": "Cleanliness",
+            "total_mentioned": 25,
+            "positive": 20,
+            "negative": 4,
+            "neutral": 1,
+            "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          },
+          {
+            "name": "Property",
+            "description": "Property",
+            "total_mentioned": 44,
+            "positive": 34,
+            "negative": 9,
+            "neutral": 1,
+            "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 15,
+            "positive": 8,
+            "negative": 6,
+            "neutral": 1,
+            "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          },
+          {
+            "name": "Kitchen",
+            "description": "Kitchen",
+            "total_mentioned": 15,
+            "positive": 14,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          },
+          {
+            "name": "Room",
+            "description": "Room amenities",
+            "total_mentioned": 18,
+            "positive": 15,
+            "negative": 1,
+            "neutral": 2,
+            "category_token": "Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=Rr34mHica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmox4xIQHwDoCw2H&engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+          }
+        ],
+        "amenities": [
+          "Free Wi-Fi",
+          "Free parking",
+          "Air conditioning",
+          "Pet-friendly",
+          "Kitchen",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI-KqH27D6k7ExGg0vZy8xMWNzcXhiZnp2EAE"
+      },
+      {
+        "type": "hotel",
+        "name": "Sacred Sands",
+        "description": "Eco-chic rooms in a straw-bale home offering panoramic desert views & private outdoor showers.",
+        "link": "http://www.sacredsands.com/",
+        "property_token": "ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.0934028,
+          "longitude": -116.28719319999999
+        },
+        "check_in_time": "4:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$352",
+          "extracted_display_price": 352,
+          "lowest": "$402",
+          "extracted_lowest": 402,
+          "before_taxes_fees": "$352",
+          "extracted_before_taxes_fees": 352,
+          "after_taxes_fees": "$402",
+          "extracted_after_taxes_fees": 402
+        },
+        "total_rate": {
+          "display_price": "$705",
+          "extracted_display_price": 705,
+          "lowest": "$804",
+          "extracted_lowest": 804,
+          "before_taxes_fees": "$705",
+          "extracted_before_taxes_fees": 705,
+          "after_taxes_fees": "$804",
+          "extracted_after_taxes_fees": 804
+        },
+        "nearby_places": [
+          {
+            "name": "World Famous Crochet Museum",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "6 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "49 min"
+              }
+            ]
+          },
+          {
+            "name": "Joshua Tree Saloon",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "6 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "4-star hotel",
+        "extracted_hotel_class": 4,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnIP_aknZ_pBWY5brUs-DT7wx7KB1TRWnBrXBnfVY7HhCrRE7_7hP5k3kvLQSLzeoq6MLTM7eqoIsAULS-TEemv7FwyXR6J822IbxTLAIWHzDr5wRYsYWEY5ESMGOZ6Hvzkbhb=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfnIP_aknZ_pBWY5brUs-DT7wx7KB1TRWnBrXBnfVY7HhCrRE7_7hP5k3kvLQSLzeoq6MLTM7eqoIsAULS-TEemv7FwyXR6J822IbxTLAIWHzDr5wRYsYWEY5ESMGOZ6Hvzkbhb=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcofVgaRbnmKlZrrfmc8nMFw9Ijfw24VMJTpVjTVzu6ISKOvfVX592RHZoen9pbkcgpet0ydz83Zmxvh4vGI80EjJRJ2KOph6eE9fH0YoU4gLPbE_A-eSCknzWsfXnMSv4PnTYKFA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcofVgaRbnmKlZrrfmc8nMFw9Ijfw24VMJTpVjTVzu6ISKOvfVX592RHZoen9pbkcgpet0ydz83Zmxvh4vGI80EjJRJ2KOph6eE9fH0YoU4gLPbE_A-eSCknzWsfXnMSv4PnTYKFA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT32tLsNPrFmw9_74HjafAoP7CY9FYjsPlxWI3HhQ3gD8wIOMAuUOFCDSPZf0-85-94W1DJ1f4qXikE0O4VDlkZN6OHay6p_9lyZdniSusDrQOg33tDwmCLy-qpwlHLlyGdrFWfx1_FjRL=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT32tLsNPrFmw9_74HjafAoP7CY9FYjsPlxWI3HhQ3gD8wIOMAuUOFCDSPZf0-85-94W1DJ1f4qXikE0O4VDlkZN6OHay6p_9lyZdniSusDrQOg33tDwmCLy-qpwlHLlyGdrFWfx1_FjRL=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWtZ4JhjeUB2COXcQDnUgldojB1Cnf2ivhZMqid3S8LMZtObeKXw5FEOqjxOXWHOOnOGvDrWPDYiTAnt4mi6bAUWDtjX_UAbbVTHTzlwc5ZK7_xmwMy-I7j8bA7TDjForTk7NQA4-C0AS_=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWtZ4JhjeUB2COXcQDnUgldojB1Cnf2ivhZMqid3S8LMZtObeKXw5FEOqjxOXWHOOnOGvDrWPDYiTAnt4mi6bAUWDtjX_UAbbVTHTzlwc5ZK7_xmwMy-I7j8bA7TDjForTk7NQA4-C0AS_=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ9IZvYo2JZnkJmWF7Cl5u1kLCSsBK8XleKr_UZ2G19rI1hBbRN_bwA61e-7p_y5nvuoXxC6hVBwc4WDvhzaTR-gxnZg4--dGomPc3gBz8mNZswQF0uxfJACd56bc8CW9nnrGqGXLK17eP=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZ9IZvYo2JZnkJmWF7Cl5u1kLCSsBK8XleKr_UZ2G19rI1hBbRN_bwA61e-7p_y5nvuoXxC6hVBwc4WDvhzaTR-gxnZg4--dGomPc3gBz8mNZswQF0uxfJACd56bc8CW9nnrGqGXLK17eP=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc3nNiEyc68FQBU9lza7pEJzO3o9kBGzFTlK0muA7t_WceYcK4q8ioQvR80aYpunIuJzQ6SdpjECWK8k3tvMw1CtVpYIUl1AjDq387qlmEHBKIAY6YSvODynjvD-bz7xj1akqg9AjqGaI=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc3nNiEyc68FQBU9lza7pEJzO3o9kBGzFTlK0muA7t_WceYcK4q8ioQvR80aYpunIuJzQ6SdpjECWK8k3tvMw1CtVpYIUl1AjDq387qlmEHBKIAY6YSvODynjvD-bz7xj1akqg9AjqGaI=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKnhDHrTJPrOGc_7RZWGkIda9t6bdd0Hq3NShS0z4Sk5Jh_TbvIvZPXrePmh8qFV0X-io9YnJK4M4vm8bDqCmlFFRYKpHqIG5j6cADI2_MBwX5dVJrOJNQMNUOrIcDbVg6WwwVRg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKnhDHrTJPrOGc_7RZWGkIda9t6bdd0Hq3NShS0z4Sk5Jh_TbvIvZPXrePmh8qFV0X-io9YnJK4M4vm8bDqCmlFFRYKpHqIG5j6cADI2_MBwX5dVJrOJNQMNUOrIcDbVg6WwwVRg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyqSxk5amJJz_Rupi1MXdyz9kVUeD52Za0DaUZRnysNOBtCsHRynlATKNisr9772mjEjwS3x9J8ITRCz3e0ZS3ac4Kmaf5WOR-lc5cv-uFF3Hm0S5yRadEDq4lTN9Hegj9X8-Q=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyqSxk5amJJz_Rupi1MXdyz9kVUeD52Za0DaUZRnysNOBtCsHRynlATKNisr9772mjEjwS3x9J8ITRCz3e0ZS3ac4Kmaf5WOR-lc5cv-uFF3Hm0S5yRadEDq4lTN9Hegj9X8-Q=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1mXzE2hlnN8lDZJb3ugfN45sNbcEe_OzXqmrzSh0Kz260aLy13sOFgpOpPYcYD63qHtONfFUkuBBgFcFVQrlp8lLs0yOvV1D5TrbPmYxCMFuufBS_sWPtRzJ0ra7AqoiRTDwVthjrbjn8=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLf1mXzE2hlnN8lDZJb3ugfN45sNbcEe_OzXqmrzSh0Kz260aLy13sOFgpOpPYcYD63qHtONfFUkuBBgFcFVQrlp8lLs0yOvV1D5TrbPmYxCMFuufBS_sWPtRzJ0ra7AqoiRTDwVthjrbjn8=s10000"
+          }
+        ],
+        "location_rating": 3.5,
+        "reviews_breakdown": [
+          {
+            "name": "Couples",
+            "description": "Couple friendly",
+            "total_mentioned": 11,
+            "positive": 9,
+            "negative": 0,
+            "neutral": 2,
+            "category_token": "yVmAdXica1yRnFiSmp5fVDl5vXN-aUFOqkJaUWZqXkpOJeNyiEAxACK1DzI",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=yVmAdXica1yRnFiSmp5fVDl5vXN-aUFOqkJaUWZqXkpOJeNyiEAxACK1DzI&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          },
+          {
+            "name": "Nature",
+            "description": "Nature and outdoor activities",
+            "total_mentioned": 9,
+            "positive": 9,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=3xjAEHica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmoxwzKINAAIXRQw&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          },
+          {
+            "name": "Property",
+            "description": "Property",
+            "total_mentioned": 18,
+            "positive": 18,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qPRjhHica1yRnFiSmp5fVDl5RUBRfkFqUUklI5wFANGQDTY&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 10,
+            "positive": 9,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "iMUWyHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox4wqYBAC6wxKq",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=iMUWyHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox4wqYBAC6wxKq&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          },
+          {
+            "name": "Location",
+            "description": "Location",
+            "total_mentioned": 13,
+            "positive": 11,
+            "negative": 0,
+            "neutral": 2,
+            "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          },
+          {
+            "name": "Room",
+            "description": "Room amenities",
+            "total_mentioned": 8,
+            "positive": 8,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+          }
+        ],
+        "amenities": [
+          "Free Wi-Fi",
+          "Free parking",
+          "Pool",
+          "Air conditioning"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIx8LJn8atzcR-GgsvZy8xdGhsbmM2ZBAB"
+      },
+      {
+        "type": "hotel",
+        "name": "Holiday Inn Express & Suites Twentynine Palms- Joshua Tree by IHG",
+        "description": "Unassuming hotel with free breakfast, as well as an outdoor pool & a fitness center.",
+        "link": "https://www.ihg.com/holidayinnexpress/hotels/us/en/twentynine-palms/tnpma/hoteldetail?cm_mmc=GoogleMaps-_-EX-_-US-_-TNPMA",
+        "property_token": "ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1350123,
+          "longitude": -116.07977809999998
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$155",
+          "extracted_display_price": 155,
+          "lowest": "$171",
+          "extracted_lowest": 171,
+          "before_taxes_fees": "$155",
+          "extracted_before_taxes_fees": 155,
+          "after_taxes_fees": "$171",
+          "extracted_after_taxes_fees": 171
+        },
+        "total_rate": {
+          "display_price": "$309",
+          "extracted_display_price": 309,
+          "lowest": "$342",
+          "extracted_lowest": 342,
+          "before_taxes_fees": "$309",
+          "extracted_before_taxes_fees": 309,
+          "after_taxes_fees": "$342",
+          "extracted_after_taxes_fees": 342
+        },
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & 49 Palms Rd (Motel 6)",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "2 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 1 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 52 min"
+              }
+            ]
+          },
+          {
+            "name": "SBR29",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "3 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "7 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLerldauOfyL3XrXi2WAzIhLq5KrDC7OorZSqB5YNcYj20zwuhq-cTgHrm3TqfR3kCjlHdIasGGakH6qT-Ch3lXvFzIyWcXRXHkIihsG_FVZFFKx7ox-dXwA3eCSO16uEKCJ4kZ3=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLerldauOfyL3XrXi2WAzIhLq5KrDC7OorZSqB5YNcYj20zwuhq-cTgHrm3TqfR3kCjlHdIasGGakH6qT-Ch3lXvFzIyWcXRXHkIihsG_FVZFFKx7ox-dXwA3eCSO16uEKCJ4kZ3=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZfibm-M1ak3j1qw-qvSKfv5_ZUnTN-Y5oNU6ASCkymH1BHuderJTtotfQF7ZbC6IwlJGBhffylJsjW3Nean9yXGN-COlBgBweuEiH1wDDO2-XeRBGvLme3GZwuqs9TZMBARxv-Q=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdZfibm-M1ak3j1qw-qvSKfv5_ZUnTN-Y5oNU6ASCkymH1BHuderJTtotfQF7ZbC6IwlJGBhffylJsjW3Nean9yXGN-COlBgBweuEiH1wDDO2-XeRBGvLme3GZwuqs9TZMBARxv-Q=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfy8wBbDRRjy5pncym3hd2-hcd9DKUYofMLDuB7i2gkp5rQL9kKvY5ZPGiQZqV4FWe6gYEeaR0bgyS0dEsXWsAs-7dh8havahRlZ-VleXsvAgAbHYSBR1IAXVAfdEltxXuW63PaLA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfy8wBbDRRjy5pncym3hd2-hcd9DKUYofMLDuB7i2gkp5rQL9kKvY5ZPGiQZqV4FWe6gYEeaR0bgyS0dEsXWsAs-7dh8havahRlZ-VleXsvAgAbHYSBR1IAXVAfdEltxXuW63PaLA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqgtlaXKln44j_sRZO_zIjMbSkS9yvgbJoQCWwtXDByNBS9qyTdzF_ysnTbmccxHiLrgQ-w1s_pV0C7SoNBPDUC3-PyTkWeCjyqXcuxIAnovPOqlRz4oLDLku-XDCB_4DhqC3d=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqgtlaXKln44j_sRZO_zIjMbSkS9yvgbJoQCWwtXDByNBS9qyTdzF_ysnTbmccxHiLrgQ-w1s_pV0C7SoNBPDUC3-PyTkWeCjyqXcuxIAnovPOqlRz4oLDLku-XDCB_4DhqC3d=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq4_SBxuR8pM0I6sg0JRIEwUjSNjPlIFX7HEbezLG6HXryLQ1255S35TaiJWYQCU3H-gJDzjUXONfrCn_rTOUijG8Hr9REn6t8Xj-BeCObNJ5m_uETf10tnN10Pk-vRfvZ4MC1pw=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq4_SBxuR8pM0I6sg0JRIEwUjSNjPlIFX7HEbezLG6HXryLQ1255S35TaiJWYQCU3H-gJDzjUXONfrCn_rTOUijG8Hr9REn6t8Xj-BeCObNJ5m_uETf10tnN10Pk-vRfvZ4MC1pw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyXQb1nty4_MFtMniOEz_09xoWBeenZKAuOsr0dllq-dF4v2E6BFpcrw1a-EQdJPEo-B7yTXu-6itNI433B3p87LQJ26xM_aAUKELOmANEbL8vSw3A2Q_ZQQ-L7jy0HbHZCUur=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyXQb1nty4_MFtMniOEz_09xoWBeenZKAuOsr0dllq-dF4v2E6BFpcrw1a-EQdJPEo-B7yTXu-6itNI433B3p87LQJ26xM_aAUKELOmANEbL8vSw3A2Q_ZQQ-L7jy0HbHZCUur=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCes4CUGY0OyjoeUKfNDbQB0zyMItJyvmSb90f5L3aXQbskMZfw47oI6MpEwq0DxEXOar-6KXGEjkUj6DIcuyYWZ7OMeBfqSMIGYd7lwF4XIMVQmlR3UQwvi05luanO6_eGljvXA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCes4CUGY0OyjoeUKfNDbQB0zyMItJyvmSb90f5L3aXQbskMZfw47oI6MpEwq0DxEXOar-6KXGEjkUj6DIcuyYWZ7OMeBfqSMIGYd7lwF4XIMVQmlR3UQwvi05luanO6_eGljvXA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzE5_oIRRjRMSpUa12S4rSY4C3e3th5Huj5Ma7Ga_m0aqA6DqDCG30Lsi0CDMCYWoOdG3p0G8qsuDp3rQms8bkU0txFj0Ism3b7M1I9FPgpZSBmhkknzt7Hzus-vlzctsAoyMeOuDQbsE=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzE5_oIRRjRMSpUa12S4rSY4C3e3th5Huj5Ma7Ga_m0aqA6DqDCG30Lsi0CDMCYWoOdG3p0G8qsuDp3rQms8bkU0txFj0Ism3b7M1I9FPgpZSBmhkknzt7Hzus-vlzctsAoyMeOuDQbsE=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC_TbonFdi4BAacxK1PTtg7c6m0pMtojWCcda0Ch3jzSCSQ4wprz8mftMZuaENJTNk7hZJa4X-9NddCoQh-5Ril2uH-mZzmjcrGCNIRTGmDK4NBcBzW9xHjIJ2RgC_atlFdn8x=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC_TbonFdi4BAacxK1PTtg7c6m0pMtojWCcda0Ch3jzSCSQ4wprz8mftMZuaENJTNk7hZJa4X-9NddCoQh-5Ril2uH-mZzmjcrGCNIRTGmDK4NBcBzW9xHjIJ2RgC_atlFdn8x=s10000"
+          }
+        ],
+        "location_rating": 4.2,
+        "reviews_breakdown": [
+          {
+            "name": "Breakfast",
+            "description": "Breakfast",
+            "total_mentioned": 122,
+            "positive": 98,
+            "negative": 15,
+            "neutral": 9,
+            "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          },
+          {
+            "name": "Restaurant",
+            "description": "Restaurant",
+            "total_mentioned": 65,
+            "positive": 52,
+            "negative": 7,
+            "neutral": 6,
+            "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          },
+          {
+            "name": "Accessibility",
+            "description": "Accessibility",
+            "total_mentioned": 13,
+            "positive": 6,
+            "negative": 7,
+            "neutral": 0,
+            "category_token": "RQHLCHica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUDKhcAZcgRBQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=RQHLCHica1yRnFiSmp5fVDl5rWNycmpxcWZSZk5mSSUDKhcAZcgRBQ&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 33,
+            "positive": 10,
+            "negative": 17,
+            "neutral": 6,
+            "category_token": "ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ygg_b3ica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox0wqYBAC6zRKr&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          },
+          {
+            "name": "Gym",
+            "description": "Gym",
+            "total_mentioned": 9,
+            "positive": 8,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "R22FLXica1yRnFiSmp5fVDl5sXtlLgOIAABfUAi7",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=R22FLXica1yRnFiSmp5fVDl5sXtlLgOIAABfUAi7&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 48,
+            "positive": 35,
+            "negative": 11,
+            "neutral": 2,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Pools",
+          "Hot tub",
+          "Air conditioning",
+          "Fitness center",
+          "Restaurant",
+          "Kitchen",
+          "Full-service laundry",
+          "Accessible",
+          "Business center",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIy976zZjslcGDARoML2cvMWhjMjd4dHhsEAE"
+      },
+      {
+        "type": "hotel",
+        "name": "Fairfield by Marriott Inn & Suites Twentynine Palms-Joshua Tree National Park",
+        "description": "Informal hotel offering complimentary Wi-Fi & breakfast, plus an outdoor pool & a fitness center.",
+        "link": "https://www.marriott.com/en-us/hotels/psptn-fairfield-inn-and-suites-twentynine-palms-joshua-tree-national-park/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+        "property_token": "ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.137065899999996,
+          "longitude": -116.09727679999997
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "12:00 PM",
+        "rate_per_night": {
+          "display_price": "$197",
+          "extracted_display_price": 197,
+          "lowest": "$218",
+          "extracted_lowest": 218,
+          "before_taxes_fees": "$197",
+          "extracted_before_taxes_fees": 197,
+          "after_taxes_fees": "$218",
+          "extracted_after_taxes_fees": 218
+        },
+        "total_rate": {
+          "display_price": "$394",
+          "extracted_display_price": 394,
+          "lowest": "$436",
+          "extracted_lowest": 436,
+          "before_taxes_fees": "$394",
+          "extracted_before_taxes_fees": 394,
+          "after_taxes_fees": "$436",
+          "extracted_after_taxes_fees": 436
+        },
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "7 min"
+              }
+            ]
+          },
+          {
+            "name": "29 Palms Stater Bros (Hwy 62 & Encelia)",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "4 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "59 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 51 min"
+              }
+            ]
+          },
+          {
+            "name": "Nydia's Mexican Kitchen",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "7 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf054nJXCXU9bNMsHfnWPxndwqDInGkQ_HLqeXsUFmDVw7HzTIGf1Ry1sJpirMFpIbySH1uUOCqJZjdSO9CcScbscwjlz5Wsz0F-iHQHC81V58ZCUx28FNBrybCbl3o6zcRHHrAW-DMlqA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLf054nJXCXU9bNMsHfnWPxndwqDInGkQ_HLqeXsUFmDVw7HzTIGf1Ry1sJpirMFpIbySH1uUOCqJZjdSO9CcScbscwjlz5Wsz0F-iHQHC81V58ZCUx28FNBrybCbl3o6zcRHHrAW-DMlqA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT2ZeQ9m8Ec-ksuZr5X7yFhW2MRvPBSBEO9Ipg4RQkNNr68VBi5NF22009Fu8sX5Y4tnCFCcN2-9yI3WFdUYuviCfVWyDpMMpSHt96lVaK9-d810mc-2be2NKmPl2F-scBeauHx0nZf_U=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeT2ZeQ9m8Ec-ksuZr5X7yFhW2MRvPBSBEO9Ipg4RQkNNr68VBi5NF22009Fu8sX5Y4tnCFCcN2-9yI3WFdUYuviCfVWyDpMMpSHt96lVaK9-d810mc-2be2NKmPl2F-scBeauHx0nZf_U=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjCZmJs_j254ucRK89UCRjj6ULYOvYEf6aX0wlEiS3IqXTgfdbbyEBTET3sVV9vPeWDcMmoDPANO5tXHQYIZ-gsXP7RGNJDDO3qx7Ll3roM8geiBJpuEwnIWa9M8eyqIQoqAAoZyZYveD2=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjCZmJs_j254ucRK89UCRjj6ULYOvYEf6aX0wlEiS3IqXTgfdbbyEBTET3sVV9vPeWDcMmoDPANO5tXHQYIZ-gsXP7RGNJDDO3qx7Ll3roM8geiBJpuEwnIWa9M8eyqIQoqAAoZyZYveD2=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLejYoUqHvVDYLRXkws6wwZ9LBQLTkEG9dIXQCylP8dQta7n5zCr_5I7LeMXX2Yls1lWLfL4CjJXox3N_XgOqyARYapWEQ4MsoBCqxApxp9yMb-HNdyV2bQ4kxtWQR1QDxPazteW=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLejYoUqHvVDYLRXkws6wwZ9LBQLTkEG9dIXQCylP8dQta7n5zCr_5I7LeMXX2Yls1lWLfL4CjJXox3N_XgOqyARYapWEQ4MsoBCqxApxp9yMb-HNdyV2bQ4kxtWQR1QDxPazteW=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfthhqkfNGdqw8_WAQmiV8K9Tr62QKQLRjkB-0yQN9UqgCM53eEZNoDLr0r0yStDz9SpfHIDITYqJBXp4e5ntDdNI7l6WJlAcgv04Fgkgxn8detHU1Bmm7SqBt0EpdnXcPTnQAqiop-7QYe=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfthhqkfNGdqw8_WAQmiV8K9Tr62QKQLRjkB-0yQN9UqgCM53eEZNoDLr0r0yStDz9SpfHIDITYqJBXp4e5ntDdNI7l6WJlAcgv04Fgkgxn8detHU1Bmm7SqBt0EpdnXcPTnQAqiop-7QYe=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZkqxw6ekypObCai-uT_VjRLITNSyYWWaP1PsEtKUUebdJ9LzgZ4cuTvNb2iBjWr5JAdQsZ5Bj2jKpKFM9kecAJKKxVd-tKYvzNwXGrUoLCmVwwiVcJBtBddaoz7yBizxHfoVUWrYwUsJj=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfZkqxw6ekypObCai-uT_VjRLITNSyYWWaP1PsEtKUUebdJ9LzgZ4cuTvNb2iBjWr5JAdQsZ5Bj2jKpKFM9kecAJKKxVd-tKYvzNwXGrUoLCmVwwiVcJBtBddaoz7yBizxHfoVUWrYwUsJj=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5dQ65xfjiyDaKYYmMbAfvgJmsLGHU3qHKn34Ys_XJamvH2AFk8Cv8LphF7PNU9Uk9hdRWL30_jWp4T69L-rwz8UzVG6O5hkcDgwrdn_nEKLoAlagOK8hj0gBiwcTb57jGkGGHkcnBr6q3=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe5dQ65xfjiyDaKYYmMbAfvgJmsLGHU3qHKn34Ys_XJamvH2AFk8Cv8LphF7PNU9Uk9hdRWL30_jWp4T69L-rwz8UzVG6O5hkcDgwrdn_nEKLoAlagOK8hj0gBiwcTb57jGkGGHkcnBr6q3=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPEsd6TwnTN3SoqXYS_OeaDKVQwCodkvTzby1jAZCbFQkf2eK8qR8swgtoy54IupDYUhnamKMlEzJwGLNbTghB3f2zC1hqAon7RQZ5qKK8Sk4piIDLbIghNTISYoFvu1-CJafUAyYVYo3t=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPEsd6TwnTN3SoqXYS_OeaDKVQwCodkvTzby1jAZCbFQkf2eK8qR8swgtoy54IupDYUhnamKMlEzJwGLNbTghB3f2zC1hqAon7RQZ5qKK8Sk4piIDLbIghNTISYoFvu1-CJafUAyYVYo3t=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7ozJLa1L47vAqajmZeNRMvw8GOC3UAOXp0N2fY-ogYqFDAtvlzxrkezIzJ20YwkZ46gR0u9C86L1M4dSirG_MrlFdzEkx7j8zX6-S_Wfc2f6_maxrLsjEsuQfCi8AWIWYWJvz7qZqF5Bo=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7ozJLa1L47vAqajmZeNRMvw8GOC3UAOXp0N2fY-ogYqFDAtvlzxrkezIzJ20YwkZ46gR0u9C86L1M4dSirG_MrlFdzEkx7j8zX6-S_Wfc2f6_maxrLsjEsuQfCi8AWIWYWJvz7qZqF5Bo=s10000"
+          }
+        ],
+        "overall_rating": 4.3,
+        "reviews": 709,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 419
+          },
+          {
+            "stars": 4,
+            "count": 165
+          },
+          {
+            "stars": 3,
+            "count": 62
+          },
+          {
+            "stars": 2,
+            "count": 36
+          },
+          {
+            "stars": 1,
+            "count": 27
+          }
+        ],
+        "location_rating": 4.3,
+        "reviews_breakdown": [
+          {
+            "name": "Breakfast",
+            "description": "Breakfast",
+            "total_mentioned": 143,
+            "positive": 113,
+            "negative": 14,
+            "neutral": 16,
+            "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          },
+          {
+            "name": "Restaurant",
+            "description": "Restaurant",
+            "total_mentioned": 77,
+            "positive": 55,
+            "negative": 9,
+            "neutral": 13,
+            "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          },
+          {
+            "name": "Parking",
+            "description": "Parking",
+            "total_mentioned": 38,
+            "positive": 11,
+            "negative": 19,
+            "neutral": 8,
+            "category_token": "yumor3ica1yRnFiSmp5fVDl5eUBiUXZmXjoTjAEAtNkMAw",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=yumor3ica1yRnFiSmp5fVDl5eUBiUXZmXjoTjAEAtNkMAw&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          },
+          {
+            "name": "Wi-Fi",
+            "description": "Wi-Fi",
+            "total_mentioned": 30,
+            "positive": 10,
+            "negative": 16,
+            "neutral": 4,
+            "category_token": "8xDzSXica1yRnFiSmp5fVDl5aXimrlsmA4QCAIJVCZ0",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=8xDzSXica1yRnFiSmp5fVDl5aXimrlsmA4QCAIJVCZ0&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          },
+          {
+            "name": "TV",
+            "description": "Room entertainment",
+            "total_mentioned": 20,
+            "positive": 4,
+            "negative": 9,
+            "neutral": 7,
+            "category_token": "ujBrSXica1yRnFiSmp5fVDl5U1B-fq5Cal5JalFJYmZeLpDFsCgkDAAGnA5U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ujBrSXica1yRnFiSmp5fVDl5U1B-fq5Cal5JalFJYmZeLpDFsCgkDAAGnA5U&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 27,
+            "positive": 11,
+            "negative": 13,
+            "neutral": 3,
+            "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Parking ($)",
+          "Outdoor pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Fitness center",
+          "Restaurant",
+          "Accessible",
+          "Business center",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChcIoab9jMTz7rsqGgsvZy8xdGdsaGx6cxAB"
+      },
+      {
+        "type": "hotel",
+        "name": "28 palms ranch",
+        "property_token": "ChoI7pG5wY2fl9uRARoNL2cvMTF5eXZyMmJkNBAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoI7pG5wY2fl9uRARoNL2cvMTF5eXZyMmJkNBAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1790685,
+          "longitude": -116.16407620000001
+        },
+        "check_in_time": "3:00 PM",
+        "rate_per_night": {
+          "display_price": "$218",
+          "extracted_display_price": 218,
+          "lowest": "$238",
+          "extracted_lowest": 238,
+          "before_taxes_fees": "$218",
+          "extracted_before_taxes_fees": 218,
+          "after_taxes_fees": "$238",
+          "extracted_after_taxes_fees": 238
+        },
+        "total_rate": {
+          "display_price": "$436",
+          "extracted_display_price": 436,
+          "lowest": "$475",
+          "extracted_lowest": 475,
+          "before_taxes_fees": "$436",
+          "extracted_before_taxes_fees": 436,
+          "after_taxes_fees": "$475",
+          "extracted_after_taxes_fees": 475
+        },
+        "nearby_places": [
+          {
+            "name": "Indian Cove Boy Scout Trail",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "9 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 1 min"
+              }
+            ]
+          },
+          {
+            "name": "Vaqueros | Mexican Cuisine and Seafood",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "10 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-VseFMn3npKedo2ujQah-PYOMZRnZVr1qsSGEtldLTChMUAEQW-Y4kdDNus_saOSWksD9jvk0ytTchzKkhtZ89FgGTl1pIwZx4WEdvp6ea_XnoqDBUosgqJ2SgvkhbdAGWrjKH83unRr2=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-VseFMn3npKedo2ujQah-PYOMZRnZVr1qsSGEtldLTChMUAEQW-Y4kdDNus_saOSWksD9jvk0ytTchzKkhtZ89FgGTl1pIwZx4WEdvp6ea_XnoqDBUosgqJ2SgvkhbdAGWrjKH83unRr2=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2FVlRC1a7JkCBV9WVoJxyG4_t1Fm1Zk5dOhRtQ4m_txltqdci_VCARQqRpqkHh0mJoSRcEhhm8E76jlh4vuszvJMB04u4SBJhc4f8k_pnVD0Juorg52kiNY3R7ahpRKFiKRMejbvJKlJx=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLf2FVlRC1a7JkCBV9WVoJxyG4_t1Fm1Zk5dOhRtQ4m_txltqdci_VCARQqRpqkHh0mJoSRcEhhm8E76jlh4vuszvJMB04u4SBJhc4f8k_pnVD0Juorg52kiNY3R7ahpRKFiKRMejbvJKlJx=s10000"
+          }
+        ],
+        "overall_rating": 5,
+        "reviews": 1,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 1
+          },
+          {
+            "stars": 4,
+            "count": 0
+          },
+          {
+            "stars": 3,
+            "count": 0
+          },
+          {
+            "stars": 2,
+            "count": 0
+          },
+          {
+            "stars": 1,
+            "count": 0
+          }
+        ],
+        "location_rating": 3.2,
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI7pG5wY2fl9uRARoNL2cvMTF5eXZyMmJkNBAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI7pG5wY2fl9uRARoNL2cvMTF5eXZyMmJkNBAB"
+      },
+      {
+        "type": "hotel",
+        "name": "Harmony Motel",
+        "description": "Bright quarters with patios in a warm motel offering an outdoor pool & hot tub with mountain views.",
+        "link": "https://harmonymotel.com/",
+        "property_token": "ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1348215,
+          "longitude": -116.11004679999999
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$147",
+          "extracted_display_price": 147,
+          "lowest": "$162",
+          "extracted_lowest": 162,
+          "before_taxes_fees": "$147",
+          "extracted_before_taxes_fees": 147,
+          "after_taxes_fees": "$162",
+          "extracted_after_taxes_fees": 162
+        },
+        "total_rate": {
+          "display_price": "$293",
+          "extracted_display_price": 293,
+          "lowest": "$324",
+          "extracted_lowest": 324,
+          "before_taxes_fees": "$293",
+          "extracted_before_taxes_fees": 293,
+          "after_taxes_fees": "$324",
+          "extracted_after_taxes_fees": 324
+        },
+        "nearby_places": [
+          {
+            "name": "Fortynine Palms Oasis",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "6 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "58 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "2 hr 7 min"
+              }
+            ]
+          },
+          {
+            "name": "Vaqueros | Mexican Cuisine and Seafood",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "2 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "2-star hotel",
+        "extracted_hotel_class": 2,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLchnacwFsOd0Hq731paajSLn1tB2f964Rt-XtkejmPkadx6BtmNCbPcWkprmwZJ41z2v010H0fU0NT_jAWAvS5t1hp867Yjc-z5XRXv-oesuRkkGY7hDS0DFndXdIpPTUPrtfXX6Q=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLchnacwFsOd0Hq731paajSLn1tB2f964Rt-XtkejmPkadx6BtmNCbPcWkprmwZJ41z2v010H0fU0NT_jAWAvS5t1hp867Yjc-z5XRXv-oesuRkkGY7hDS0DFndXdIpPTUPrtfXX6Q=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoABfxlDDgWFeUCWqJtFkJ77JZDTipjs9nOI3lz-gQtq2JFivHfVXUY-EuDUBg2Gy8tftvvh338OTBpflvXuIroVD2gTBbz-ogxnzKk3fF52rlU8A8quyVROl5sExcOhz8PmZ3EQeAAuY=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoABfxlDDgWFeUCWqJtFkJ77JZDTipjs9nOI3lz-gQtq2JFivHfVXUY-EuDUBg2Gy8tftvvh338OTBpflvXuIroVD2gTBbz-ogxnzKk3fF52rlU8A8quyVROl5sExcOhz8PmZ3EQeAAuY=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJn55G7oGIrzb8PwJ6WKpGgth4DL8ZOsQqZ3_QyKgrcSVnE5nUdNBpc88WubBHiuGCen_9tTDmzuxdErlg6_hheIiuhPAsGOGyX8SkidrTSLWMMawRWiT3t4Rvrn1mVduLwjK7Ln6Sneg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfJn55G7oGIrzb8PwJ6WKpGgth4DL8ZOsQqZ3_QyKgrcSVnE5nUdNBpc88WubBHiuGCen_9tTDmzuxdErlg6_hheIiuhPAsGOGyX8SkidrTSLWMMawRWiT3t4Rvrn1mVduLwjK7Ln6Sneg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3EYbAHupzLxYt6mtt5Ujhl1G4jWBumNTweFj4k8PAnxYN8K8eeoX7r0M3WtpXsDvDtykS_B-WFT-_4o7_J_Ouh-h27iCqvYfVllyh9TVmmHvS3Lgrz6lk87AMKsY0413hrAg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc3EYbAHupzLxYt6mtt5Ujhl1G4jWBumNTweFj4k8PAnxYN8K8eeoX7r0M3WtpXsDvDtykS_B-WFT-_4o7_J_Ouh-h27iCqvYfVllyh9TVmmHvS3Lgrz6lk87AMKsY0413hrAg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHjiJPiSNOXqK7Td-du0wwqbWtOAm397MTYceA3Gu1nTZ0yRIuh_WQJb7II5tKNVAZbUac8UnokpgXUkXw70-7l7C-3XjubWRh6_vYgwbOPC8xo1QJ5nC69USeEJlQG36g7NOdE3dOhSw7=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeHjiJPiSNOXqK7Td-du0wwqbWtOAm397MTYceA3Gu1nTZ0yRIuh_WQJb7II5tKNVAZbUac8UnokpgXUkXw70-7l7C-3XjubWRh6_vYgwbOPC8xo1QJ5nC69USeEJlQG36g7NOdE3dOhSw7=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLerIfM-uVD9PGPTLfrt5CodcPjK-RZ3U7Rr03Zp-kAixye1rIdxKlXnc9jnUX0szcyegqvoiz4bLhiVnlmm56DuvmZLrSNrUC9tAx4MS5XPfO9CjGih_3Qi-Ng2q1EwddRyeNM3Mw=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLerIfM-uVD9PGPTLfrt5CodcPjK-RZ3U7Rr03Zp-kAixye1rIdxKlXnc9jnUX0szcyegqvoiz4bLhiVnlmm56DuvmZLrSNrUC9tAx4MS5XPfO9CjGih_3Qi-Ng2q1EwddRyeNM3Mw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdM7Rvq2OChlCfAesC9r3jW-oHJuLffMc0q5qMcTiEBG5Ki21YB9SYDvSmFu3xDHHevbLE_HbAjZg6sjc3b1qih-a7qkQWv6bvrPmoEzqJfgVsokwRS7ExFYgTxCn_rUhFFo_q3j_ANTbcy=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdM7Rvq2OChlCfAesC9r3jW-oHJuLffMc0q5qMcTiEBG5Ki21YB9SYDvSmFu3xDHHevbLE_HbAjZg6sjc3b1qih-a7qkQWv6bvrPmoEzqJfgVsokwRS7ExFYgTxCn_rUhFFo_q3j_ANTbcy=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1BpiO8bDjxjbLl60nCgGZ3iIEHXrdW0TvVtgwVUhSQn0hNw1hkprm5xns7_IsFw3fyDGxj-TRsUOqDaqisEjdfrv_8yvHfmVoDaTH5WzrZT4CBp24EMP3GSioj-YuMfICWKeopdvgh6zKjWRovE7De8PXXkbgJN6JLfS7N3kn7OGN06tI9WSDi=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://photos.hotelbeds.com/giata/original/77/770584/770584a_hb_l_003.jpg"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3-3vOrfXoeTrkRVM5ma8RmHAejNGCdbUefmXq6dMmYbTTcogY5rIjv5Vw6OzI6DM7WXmAHtOYeRCkA0dMu_v9OAgB3bkPAhbl8AhCHQcISMBmq52wbsb4PtprPHdmcRg7GD1257187XW-U8rdggjr6fUhzlpQpDGvQLqK1GdSpQInXfsM9Vmi3Og=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://images.trvl-media.com/lodging/2000000/1210000/1203000/1202996/45dc2409.jpg?impolicy=ccrop&w=1000&h=666&q=medium"
+          }
+        ],
+        "overall_rating": 4.2,
+        "reviews": 261,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 169
+          },
+          {
+            "stars": 4,
+            "count": 39
+          },
+          {
+            "stars": 3,
+            "count": 19
+          },
+          {
+            "stars": 2,
+            "count": 6
+          },
+          {
+            "stars": 1,
+            "count": 28
+          }
+        ],
+        "location_rating": 3.8,
+        "reviews_breakdown": [
+          {
+            "name": "Hot Tub",
+            "description": "Hot tub",
+            "total_mentioned": 28,
+            "positive": 26,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "l8_alHica1yRnFiSmp5fVDl5uUd-iUJJaRIjmBFSmgQAsNILdg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=l8_alHica1yRnFiSmp5fVDl5uUd-iUJJaRIjmBFSmgQAsNILdg&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 37,
+            "positive": 27,
+            "negative": 8,
+            "neutral": 2,
+            "category_token": "iMUWyHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox4wqYBAC6wxKq",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=iMUWyHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmox4wqYBAC6wxKq&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          },
+          {
+            "name": "Kitchen",
+            "description": "Kitchen",
+            "total_mentioned": 30,
+            "positive": 26,
+            "negative": 3,
+            "neutral": 1,
+            "category_token": "N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 38,
+            "positive": 30,
+            "negative": 3,
+            "neutral": 5,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          },
+          {
+            "name": "Pool",
+            "description": "Pool",
+            "total_mentioned": 24,
+            "positive": 24,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          },
+          {
+            "name": "Nature",
+            "description": "Nature and outdoor activities",
+            "total_mentioned": 11,
+            "positive": 10,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+          }
+        ],
+        "amenities": [
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Hot tub",
+          "Air conditioning",
+          "Kitchen in some rooms",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgI6qa-m-i6nbPUARoLL2cvMXYxc2xoX3cQAQ"
+      },
+      {
+        "type": "hotel",
+        "name": "Sacred Sands - Lobo Luna",
+        "link": "https://sacredsands.com/lobo-luna",
+        "property_token": "ChoIgOGZxKO_oZOSARoNL2cvMTF3eGcwZzJkaxAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoIgOGZxKO_oZOSARoNL2cvMTF3eGcwZzJkaxAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.092478899999996,
+          "longitude": -116.28783349999999
+        },
+        "rate_per_night": {
+          "display_price": "$445",
+          "extracted_display_price": 445,
+          "lowest": "$476",
+          "extracted_lowest": 476,
+          "before_taxes_fees": "$445",
+          "extracted_before_taxes_fees": 445,
+          "after_taxes_fees": "$476",
+          "extracted_after_taxes_fees": 476
+        },
+        "total_rate": {
+          "display_price": "$890",
+          "extracted_display_price": 890,
+          "lowest": "$952",
+          "extracted_lowest": 952,
+          "before_taxes_fees": "$890",
+          "extracted_before_taxes_fees": 890,
+          "after_taxes_fees": "$952",
+          "extracted_after_taxes_fees": 952
+        },
+        "deal": "21% less than usual",
+        "deal_description": "Deal",
+        "nearby_places": [
+          {
+            "name": "World Famous Crochet Museum",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "6 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "49 min"
+              }
+            ]
+          },
+          {
+            "name": "JT Country Kitchen",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "6 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9w-01BHj64UUYQuFF7kbB_HehlG3M5tymU5H56r3zMuLViWw_2fisogWX9i4T7-TRXAIaoYDf39JnIas4kBz-s-CMcb6LtYaG64ka0q7Wm6-6kzTGSALeI0f6Q9IQQ_3yv0xHT8RxJckB=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe9w-01BHj64UUYQuFF7kbB_HehlG3M5tymU5H56r3zMuLViWw_2fisogWX9i4T7-TRXAIaoYDf39JnIas4kBz-s-CMcb6LtYaG64ka0q7Wm6-6kzTGSALeI0f6Q9IQQ_3yv0xHT8RxJckB=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8ZE7Vro68iWv3z7tQyJT1dfHlcJckUngmb18J52rS7TVCJCLqqDyOZBF-nd3n-kCcqsYeYhRlNRDuli3bJVqa5hPl3lYwGfj0pelGpBtcNnmA3CA4p2zwzVjXMZh7tAGrq2BSQIHIHpwp=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc8ZE7Vro68iWv3z7tQyJT1dfHlcJckUngmb18J52rS7TVCJCLqqDyOZBF-nd3n-kCcqsYeYhRlNRDuli3bJVqa5hPl3lYwGfj0pelGpBtcNnmA3CA4p2zwzVjXMZh7tAGrq2BSQIHIHpwp=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNX3mWBPiFAHajEBPHW4dRX3Kcb7j4XkQAGRe8Xx_fAVxe8roB4emJ3oG_TpCqshUKZK-c5lxftymG7-MOwOhZmbZjYoDLBo2W9Dl53jpjCbNk0YioSw3NNOXiz9kQqAHXV5jipHjcjO1y=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNX3mWBPiFAHajEBPHW4dRX3Kcb7j4XkQAGRe8Xx_fAVxe8roB4emJ3oG_TpCqshUKZK-c5lxftymG7-MOwOhZmbZjYoDLBo2W9Dl53jpjCbNk0YioSw3NNOXiz9kQqAHXV5jipHjcjO1y=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9xRevr394TMUcQZWeGSSGjq0aB327hn6cUqs26xdGm-BiIvN68wLEySWYU7L_g7fdR3fBQlLjsd2rw6wJxaflpEXDwV1zwHxCqWBYVUJrNL4nhU5V4e_N5xOHqqWteShBTS3rTA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9xRevr394TMUcQZWeGSSGjq0aB327hn6cUqs26xdGm-BiIvN68wLEySWYU7L_g7fdR3fBQlLjsd2rw6wJxaflpEXDwV1zwHxCqWBYVUJrNL4nhU5V4e_N5xOHqqWteShBTS3rTA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6tXO2vO9tJTVUxp704f5Fr07s2PQ_PYDST4UVPNQk2zECUPFHyoIYBe87_U_-bVqptghb50o_mnyC8oVEeBlbBL6M0fb1V6EWVAa5a-_fGXjRiQ__fZzvK2tEb3YTmqkztM7YOVw7__QS=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6tXO2vO9tJTVUxp704f5Fr07s2PQ_PYDST4UVPNQk2zECUPFHyoIYBe87_U_-bVqptghb50o_mnyC8oVEeBlbBL6M0fb1V6EWVAa5a-_fGXjRiQ__fZzvK2tEb3YTmqkztM7YOVw7__QS=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjz1-_rxhokFVItS83Hf4QoFO25dOH0GktMXmN0ZN--HUkW8YW9lwtjo8IHgR6_qm_YvdwhZ38iI_h-PsJ02_97DOD4FpK39lZR_1nJzl_lqTUAQHggFC3e4sH-dA0XTs8kCcwVPbGwno=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjz1-_rxhokFVItS83Hf4QoFO25dOH0GktMXmN0ZN--HUkW8YW9lwtjo8IHgR6_qm_YvdwhZ38iI_h-PsJ02_97DOD4FpK39lZR_1nJzl_lqTUAQHggFC3e4sH-dA0XTs8kCcwVPbGwno=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEvJPF9LDAmw2QTEQafdBU-E0cpGkLwN-UTVaV4OjoMLa4_nZnoW1kEH12cbKUKfOEUwuwNNc3ZJ2EZGfIrv8GNphEhbZSpSdND2iy1jQyQhddkMs-A8BIjMRkQ8o-fO-CqJeH=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEvJPF9LDAmw2QTEQafdBU-E0cpGkLwN-UTVaV4OjoMLa4_nZnoW1kEH12cbKUKfOEUwuwNNc3ZJ2EZGfIrv8GNphEhbZSpSdND2iy1jQyQhddkMs-A8BIjMRkQ8o-fO-CqJeH=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL8b30A7RSMxqQsmzr6DkO1HXQy93vr4DUHEayj3ku9ntP-SI_Uj913tfwK5xE34_oPsXedAL1CAk8cRxUpW6XMgaZylF5aYoLizwJZdvbOYjKKnUhEwmIJlMBpvNuLGkRJ1GeQhkN0ywf=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcL8b30A7RSMxqQsmzr6DkO1HXQy93vr4DUHEayj3ku9ntP-SI_Uj913tfwK5xE34_oPsXedAL1CAk8cRxUpW6XMgaZylF5aYoLizwJZdvbOYjKKnUhEwmIJlMBpvNuLGkRJ1GeQhkN0ywf=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxkXiGo2U3jOuJRNvu51dP2tnrF4KNkX8GLJJeaTCWoIYTwv239n0RyNoVEkEeee6ekhaAtKQkO3EQXT9jcoMufT5hYubYEk_JMSiJzYDwL6pyA3FyU_6TCs9GWlUP9dchYq5G=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxkXiGo2U3jOuJRNvu51dP2tnrF4KNkX8GLJJeaTCWoIYTwv239n0RyNoVEkEeee6ekhaAtKQkO3EQXT9jcoMufT5hYubYEk_JMSiJzYDwL6pyA3FyU_6TCs9GWlUP9dchYq5G=s10000"
+          }
+        ],
+        "location_rating": 3.5,
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoIgOGZxKO_oZOSARoNL2cvMTF3eGcwZzJkaxAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoIgOGZxKO_oZOSARoNL2cvMTF3eGcwZzJkaxAB"
+      },
+      {
+        "type": "hotel",
+        "name": "Casa Luisa Joshua Tree",
+        "link": "https://casaluisajoshuatree.com/",
+        "property_token": "ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1254032,
+          "longitude": -116.3186294
+        },
+        "check_in_time": "4:00 PM",
+        "check_out_time": "10:00 AM",
+        "rate_per_night": {
+          "display_price": "$564",
+          "extracted_display_price": 564,
+          "lowest": "$646",
+          "extracted_lowest": 646,
+          "before_taxes_fees": "$564",
+          "extracted_before_taxes_fees": 564,
+          "after_taxes_fees": "$646",
+          "extracted_after_taxes_fees": 646
+        },
+        "total_rate": {
+          "display_price": "$1,129",
+          "extracted_display_price": 1129,
+          "lowest": "$1,292",
+          "extracted_lowest": 1292,
+          "before_taxes_fees": "$1,129",
+          "extracted_before_taxes_fees": 1129,
+          "after_taxes_fees": "$1,292",
+          "extracted_after_taxes_fees": 1292
+        },
+        "nearby_places": [
+          {
+            "name": "Mojave Desert Land Trust (MDLT)",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "46 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 46 min"
+              }
+            ]
+          },
+          {
+            "name": "Joshua Tree Saloon",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "3 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNqGw6JvZUr5UnzPW_HexlO6ibejUop0Xp_gJcJ_ah4y-o-M3eg4ciehfyoTBXv-L9DqbvUMNpUsh1BdRxTeJRmp5VZzjW3VVMhkUzkO74dCrG4S5hzZLDfOWA_5hvJ9VAfBk60w=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeNqGw6JvZUr5UnzPW_HexlO6ibejUop0Xp_gJcJ_ah4y-o-M3eg4ciehfyoTBXv-L9DqbvUMNpUsh1BdRxTeJRmp5VZzjW3VVMhkUzkO74dCrG4S5hzZLDfOWA_5hvJ9VAfBk60w=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-YzFQhkw7Hxqqq72JnMoM6BxthlrWdiT1YAvHvzeLknf9SId3RIWvOIz4kMJyKgghcR1NCiY3hEm8yrFTpyx3hlbjTjDCMaTAKF04p5VZvejiPakPt5ih92ix9TsN3rEBpdbXCQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd-YzFQhkw7Hxqqq72JnMoM6BxthlrWdiT1YAvHvzeLknf9SId3RIWvOIz4kMJyKgghcR1NCiY3hEm8yrFTpyx3hlbjTjDCMaTAKF04p5VZvejiPakPt5ih92ix9TsN3rEBpdbXCQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqMOg5ze3Kfg0kFltvmpn9kKQPrHwtGCR6ng8W1_pWgmauqp85zcXDWJsbKyBVR6jlBYrXBxHsa6GjcdM6er-SJcjo_eDfRt81L7HQOfyyQmEEfEnPc_Dj8AHam_BoOPOvPTwjW45pM-OR=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfqMOg5ze3Kfg0kFltvmpn9kKQPrHwtGCR6ng8W1_pWgmauqp85zcXDWJsbKyBVR6jlBYrXBxHsa6GjcdM6er-SJcjo_eDfRt81L7HQOfyyQmEEfEnPc_Dj8AHam_BoOPOvPTwjW45pM-OR=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmSNIaMQL9jNOWWJIADZnVRumAv5Lod00GLa8QRucdi4vaek50HfUJ9NkOXi7_cefcC0jWIqNXc0-4xeV71HOMVNG_6M2v-59LLUBC_XhrVMtUSLyyXu6ij-VK4rVzVIpHcSVq=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfmSNIaMQL9jNOWWJIADZnVRumAv5Lod00GLa8QRucdi4vaek50HfUJ9NkOXi7_cefcC0jWIqNXc0-4xeV71HOMVNG_6M2v-59LLUBC_XhrVMtUSLyyXu6ij-VK4rVzVIpHcSVq=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9-vcj9cIkk5ESLInVTKqUUi_vvmvDQg7X-ZKliGJ8m2ns71APm8hFf3h9498h0Vp1echl5Wx-3qC8927c2BrwB5S8iwuVSmPJ-m3fQIrFlcNIQE18eyyGTzHa5CR9Xje2DZZU=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9-vcj9cIkk5ESLInVTKqUUi_vvmvDQg7X-ZKliGJ8m2ns71APm8hFf3h9498h0Vp1echl5Wx-3qC8927c2BrwB5S8iwuVSmPJ-m3fQIrFlcNIQE18eyyGTzHa5CR9Xje2DZZU=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7U9gl_X8AHAv7P0WK63G3493iSoMYCtYbNk70MlENuLAyjkx-RykwSMb0N9bIWAVl96J53yJZU9mzOl4yKKmPZMmpLsBIet0tV5csZLicQzUpDHJjm9IRZN8uq_qsjYCvNz4PIA=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7U9gl_X8AHAv7P0WK63G3493iSoMYCtYbNk70MlENuLAyjkx-RykwSMb0N9bIWAVl96J53yJZU9mzOl4yKKmPZMmpLsBIet0tV5csZLicQzUpDHJjm9IRZN8uq_qsjYCvNz4PIA=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrc9twin54d5OyEYTuBgNzrTESXGRBSmgnBKSfN15ttRFywzs2Y-Hs2txP3xP1EMBZllWsXSiDhApYv0dsMapAlfHR246bvOsvQA7TFOF7hYuxWhoePoIjoNxtN3yLCTnX2yWf=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcrc9twin54d5OyEYTuBgNzrTESXGRBSmgnBKSfN15ttRFywzs2Y-Hs2txP3xP1EMBZllWsXSiDhApYv0dsMapAlfHR246bvOsvQA7TFOF7hYuxWhoePoIjoNxtN3yLCTnX2yWf=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfl8jv58A6JqCe247E538nN8xnIPRQ3xIPmQaLnmwcnL_rgFGLka5QmjlwoOloNN6wOS-FGHTdgULbpp10m7Z8lIZBGcy58tIHF9ch_bQW4F324N_FRHWjEP6sDYuIYS0PbLtVLQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfl8jv58A6JqCe247E538nN8xnIPRQ3xIPmQaLnmwcnL_rgFGLka5QmjlwoOloNN6wOS-FGHTdgULbpp10m7Z8lIZBGcy58tIHF9ch_bQW4F324N_FRHWjEP6sDYuIYS0PbLtVLQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI1qvSM8Tw-v3cny_POZXTsTlrmBCxjZLZ600GSaJS_KgLhQIgIGBBdFZcGnwB_SmKw5knvtHHyG5ZmTfrpgF57XS6upxXQof2jcAdqU7sIW7nfCEyi00-VJPUh91ZXEaMdDj2cg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdI1qvSM8Tw-v3cny_POZXTsTlrmBCxjZLZ600GSaJS_KgLhQIgIGBBdFZcGnwB_SmKw5knvtHHyG5ZmTfrpgF57XS6upxXQof2jcAdqU7sIW7nfCEyi00-VJPUh91ZXEaMdDj2cg=s10000"
+          }
+        ],
+        "overall_rating": 4.8,
+        "reviews": 155,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 146
+          },
+          {
+            "stars": 4,
+            "count": 1
+          },
+          {
+            "stars": 3,
+            "count": 1
+          },
+          {
+            "stars": 2,
+            "count": 0
+          },
+          {
+            "stars": 1,
+            "count": 7
+          }
+        ],
+        "location_rating": 3.7,
+        "reviews_breakdown": [
+          {
+            "name": "Hot Tub",
+            "description": "Hot tub",
+            "total_mentioned": 43,
+            "positive": 41,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "l8_alHica1yRnFiSmp5fVDl5uUd-iUJJaRIjmBFSmgQAsNILdg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=l8_alHica1yRnFiSmp5fVDl5uUd-iUJJaRIjmBFSmgQAsNILdg&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          },
+          {
+            "name": "Family",
+            "description": "Family friendly",
+            "total_mentioned": 19,
+            "positive": 18,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=kuiVx3ica1yRnFiSmp5fVDl5vVtibmZOpUJaUWZqXkpOJeMyiAAAEmwOsg&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 36,
+            "positive": 33,
+            "negative": 1,
+            "neutral": 2,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          },
+          {
+            "name": "Nightlife",
+            "description": "Nightlife",
+            "total_mentioned": 12,
+            "positive": 11,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=jCBqW3ica1yRnFiSmp5fVDl5pV9mekZJTmZaKiOCCQDpcg2i&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          },
+          {
+            "name": "Cleanliness",
+            "description": "Cleanliness",
+            "total_mentioned": 44,
+            "positive": 43,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=JXKy3Xica1yRnFiSmp5fVDl5tXNOamJeTmZeanExIzIHACQKD1Q&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          },
+          {
+            "name": "Pool",
+            "description": "Pool",
+            "total_mentioned": 20,
+            "positive": 19,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA&engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Hot tub",
+          "Air conditioning",
+          "Pet-friendly",
+          "Spa",
+          "Kitchen",
+          "Full-service laundry",
+          "Business center"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI14qepayilrdaGg0vZy8xMWgwZ185azdwEAE"
+      },
+      {
+        "type": "hotel",
+        "name": "Ramsey 29 Boutique Motel | Joshua Tree",
+        "link": "http://ramsey29.com/",
+        "property_token": "ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1360472,
+          "longitude": -116.05110909999999
+        },
+        "check_in_time": "3:00 AM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$211",
+          "extracted_display_price": 211,
+          "lowest": "$211",
+          "extracted_lowest": 211,
+          "before_taxes_fees": "$211",
+          "extracted_before_taxes_fees": 211,
+          "after_taxes_fees": "$211",
+          "extracted_after_taxes_fees": 211
+        },
+        "total_rate": {
+          "display_price": "$423",
+          "extracted_display_price": 423,
+          "lowest": "$423",
+          "extracted_lowest": 423,
+          "before_taxes_fees": "$423",
+          "extracted_before_taxes_fees": 423,
+          "after_taxes_fees": "$423",
+          "extracted_after_taxes_fees": 423
+        },
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "3 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & Adobe Rd. (Rocky's Pizza)",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "4 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 3 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "2 hr 1 min"
+              }
+            ]
+          },
+          {
+            "name": "TAQUERÍA El Comandante",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "2 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyFViAhmR43ZpnpT_8s-erf_arvxx8R3-8Ev9hoKnDIlCKAeoXI9_BPwCDYsHtrzCM2GYA0_iVf01IGjw1Lv9F7LWIqaRBTjFieHnntSEd7RDq8CswbRE2hXUosycsQf2wO9qh=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfyFViAhmR43ZpnpT_8s-erf_arvxx8R3-8Ev9hoKnDIlCKAeoXI9_BPwCDYsHtrzCM2GYA0_iVf01IGjw1Lv9F7LWIqaRBTjFieHnntSEd7RDq8CswbRE2hXUosycsQf2wO9qh=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnqFwPbx6at6g2RZOZJAfL35dDY8UauSlghVWfRog4TMzuM45cCt1plE2A3OgT9UsdQUx0e0yO2Kez4hAMSkco0F1CD3zL1eEy9yVqE14nctVdPe5IjcdzrkIYaGuqaXrFYZ-idZMgKXz-=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcnqFwPbx6at6g2RZOZJAfL35dDY8UauSlghVWfRog4TMzuM45cCt1plE2A3OgT9UsdQUx0e0yO2Kez4hAMSkco0F1CD3zL1eEy9yVqE14nctVdPe5IjcdzrkIYaGuqaXrFYZ-idZMgKXz-=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxG1_niHJrT2v5Fuc1himWM0QljkB3av0TS88x1tyY3TlYBGJvb2cvnZW9PFaKgkXTWY_7_2czXHkaep3nZzxGm8MmmHEeUnQRyX8RgYGokjJl2iaSC2PcRxGptyKIlK_qv_X4=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxG1_niHJrT2v5Fuc1himWM0QljkB3av0TS88x1tyY3TlYBGJvb2cvnZW9PFaKgkXTWY_7_2czXHkaep3nZzxGm8MmmHEeUnQRyX8RgYGokjJl2iaSC2PcRxGptyKIlK_qv_X4=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQU6lJslpNwqLsm094pQyq503jCMa2JX8MbeV5AgYWRwae8TxyTTMg4VnYvkSASc-I65UWWiKPMFupbpjsht1PzVie5_RNvSTLqyOFEt1gyuwDYDGMuDfmN1ZLCt9erQpymghd-mF_6PTg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeQU6lJslpNwqLsm094pQyq503jCMa2JX8MbeV5AgYWRwae8TxyTTMg4VnYvkSASc-I65UWWiKPMFupbpjsht1PzVie5_RNvSTLqyOFEt1gyuwDYDGMuDfmN1ZLCt9erQpymghd-mF_6PTg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLevKlGHnEJ4Wp6-FaCp5s6_1yg1BqxfEtlL3LJgZ-AWAe1oTb1duIBz-86W6iyAZwhFWnENURfVzDgvnNv1uIdeLchqNggw4CNzkQ9Ahy6qOWSXXHuUHI1Dl5xhJ4h8l4_vXljGOGDo4DSS=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLevKlGHnEJ4Wp6-FaCp5s6_1yg1BqxfEtlL3LJgZ-AWAe1oTb1duIBz-86W6iyAZwhFWnENURfVzDgvnNv1uIdeLchqNggw4CNzkQ9Ahy6qOWSXXHuUHI1Dl5xhJ4h8l4_vXljGOGDo4DSS=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUzwO-oV_5MJmGRWS2Fnc1ZcT0813HfuqkkfKxK-kZ6Cxozdr-YDFJv6EdydTn69trZCHbvBGCXQbW8OdTqI8vPkb2fQkZXGENo-6-dDm3fYHvOULXav1rvv4sDivLd0wBNU4IYK99Bgk=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfUzwO-oV_5MJmGRWS2Fnc1ZcT0813HfuqkkfKxK-kZ6Cxozdr-YDFJv6EdydTn69trZCHbvBGCXQbW8OdTqI8vPkb2fQkZXGENo-6-dDm3fYHvOULXav1rvv4sDivLd0wBNU4IYK99Bgk=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyRfbBKMxvq9yGwfyicr-wMo5rSLo-rwwaNNsT8mW-IBOFc0dO___HKNNo_e0VxasSLIOCyvWJpoMCGK3Rs1nVCmaViLB3ENpSw7SoR0y9SOydJm43SgaZTm5bX5akHt0hM_BdlLGg885v=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyRfbBKMxvq9yGwfyicr-wMo5rSLo-rwwaNNsT8mW-IBOFc0dO___HKNNo_e0VxasSLIOCyvWJpoMCGK3Rs1nVCmaViLB3ENpSw7SoR0y9SOydJm43SgaZTm5bX5akHt0hM_BdlLGg885v=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLefKyTAZZi8wHOEw4UXICNOow1gdRmcRtqDaeDUYBgWTvj9SvKSM3dsIC3m9O4e0MN5aSkvvweUZXJexmfZIfuLbwmXz09d-hhN9M36U_dTfruNWG_nqZ0Ce-l_XT27K7-lqdsGnUA0q1bi=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLefKyTAZZi8wHOEw4UXICNOow1gdRmcRtqDaeDUYBgWTvj9SvKSM3dsIC3m9O4e0MN5aSkvvweUZXJexmfZIfuLbwmXz09d-hhN9M36U_dTfruNWG_nqZ0Ce-l_XT27K7-lqdsGnUA0q1bi=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS-SSmOaZ1TFSgUTo0Absh8Raf7LwRpGiCsnVkqJ_BDyHwAEyWLjdGHEkPSw-J3tTbipbYXySqABwwmTOYrh_zRLEs8Z0vcHA3sBANQK3jiyL4GtD3BUPAp0JeKoCj8Ki7sX5_CUH1no9d=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdS-SSmOaZ1TFSgUTo0Absh8Raf7LwRpGiCsnVkqJ_BDyHwAEyWLjdGHEkPSw-J3tTbipbYXySqABwwmTOYrh_zRLEs8Z0vcHA3sBANQK3jiyL4GtD3BUPAp0JeKoCj8Ki7sX5_CUH1no9d=s10000"
+          }
+        ],
+        "overall_rating": 4.7,
+        "reviews": 108,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 95
+          },
+          {
+            "stars": 4,
+            "count": 7
+          },
+          {
+            "stars": 3,
+            "count": 1
+          },
+          {
+            "stars": 2,
+            "count": 1
+          },
+          {
+            "stars": 1,
+            "count": 4
+          }
+        ],
+        "location_rating": 4.5,
+        "reviews_breakdown": [
+          {
+            "name": "Kitchen",
+            "description": "Kitchen",
+            "total_mentioned": 10,
+            "positive": 8,
+            "negative": 0,
+            "neutral": 2,
+            "category_token": "N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=N6mX_nica1yRnFiSmp5fVDl5uXdmSXJGah4jjAEAtGwL9g&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          },
+          {
+            "name": "Dining",
+            "description": "Food and Beverage",
+            "total_mentioned": 8,
+            "positive": 6,
+            "negative": 0,
+            "neutral": 2,
+            "category_token": "DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 6,
+            "positive": 5,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          },
+          {
+            "name": "Room",
+            "description": "Room amenities",
+            "total_mentioned": 5,
+            "positive": 4,
+            "negative": 1,
+            "neutral": 0,
+            "category_token": "JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=JWuianica1yRnFiSmp5fVDl5XVB-fq5CYm5qXmZJZmoxwxIQHwDoBQ2G&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          },
+          {
+            "name": "Location",
+            "description": "Location",
+            "total_mentioned": 12,
+            "positive": 11,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=jLN0PHica1yRnFiSmp5fVDl5hU8-kJ2Zn8cIZwEAzmAM3g&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          },
+          {
+            "name": "Cleanliness",
+            "description": "Cleanliness",
+            "total_mentioned": 9,
+            "positive": 7,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=3NLKrXica1yRnFiSmp5fVDl5tXNOamJeTmZeanExAzIHACP9D1M&engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+          }
+        ],
+        "amenities": [
+          "Breakfast ($)",
+          "Free Wi-Fi",
+          "Free parking",
+          "Pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Restaurant",
+          "Kitchen in some rooms",
+          "Accessible",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChoI3d2-1byf9tfAARoNL2cvMTFuY2t0YzZ2bhAB"
+      },
+      {
+        "type": "hotel",
+        "name": "Campbell House",
+        "description": "Country-chic hotel set across 8 buildings, offering 25 acres of gardens, a pool & free breakfast.",
+        "link": "http://www.visitcampbellhouse.com/",
+        "property_token": "ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1489906,
+          "longitude": -116.02877799999999
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 7 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "2 hr 37 min"
+              }
+            ]
+          },
+          {
+            "name": "Castañeda's Mexican Food",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW1Ciqy9Vm6P3sbCC4_DAGIxphhmyhUQUuTIC9M8T3YWbZ6tJLM4rt3BqPF_pn_rQsoc0D4Lg49ASfRxNyxV156NMOzHBJhAQyxQPLIygoI539J6O2QRPNWwv7QfqshS3VNpTz5sH_dFzjQq_03kAaLui8bc6WjyTMi0IDXpfHi8068byxeO4q-j=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/30/71/0c/18/seasonal-pool.jpg?w=2100&h=1400&s=1"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3LBTZNueoYv2xirYfO4lELUJNODRINNxqHawPKUk2DsQj_M16IwtQ3PxLezliBsK202UKmQKLILO65Q1EcHneA42Dnzgy2dlOLvsCYE7ilumbBsOul1RwFOX9YWi6QBSYeRj7fx_Y2pzVLMVP9IqYvzVUJWLhHN_DS1Srbb-gdUr3zpiDBesHR=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/10/65/96/0a/the-historic-main-house.jpg?w=2100&h=1400&s=1"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKItZ9sxi7gb-u1bMuyt5JzMt415e7ob--wDu387JkYOQWUupA_322K_G1dfLeLWCEiYzAVizK8Hu8ex253MMYJZnwU4Udu2bstCPsCiT2sL6k7eku9vn7WoX3KKWuexbKvYo=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeKItZ9sxi7gb-u1bMuyt5JzMt415e7ob--wDu387JkYOQWUupA_322K_G1dfLeLWCEiYzAVizK8Hu8ex253MMYJZnwU4Udu2bstCPsCiT2sL6k7eku9vn7WoX3KKWuexbKvYo=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDg3p2rXt41pUeLxAVkVoPPEX4JA-1jX5NVYsH7M7b6-wGbJsGInicHOGgDwTv8Dr3uSG3H_VLeZM1Li-T-CMdHUaxxet7RqZ6Ly5HPonxjywes9dtnhmSgtO2Z1DOoCMiebc=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDg3p2rXt41pUeLxAVkVoPPEX4JA-1jX5NVYsH7M7b6-wGbJsGInicHOGgDwTv8Dr3uSG3H_VLeZM1Li-T-CMdHUaxxet7RqZ6Ly5HPonxjywes9dtnhmSgtO2Z1DOoCMiebc=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0CjWb2os-Uv7pCVq1X6L8VSlfexVBE2PIVjRa4zj7v1AcwjWq9qk0ajjiXNRh0J1bbIBYLjdDuOnKFHFCkFhwPYdpYoEBO63gmaeAiqz6m39jpDa9_j-gRygYeQOLS-hESbER=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0CjWb2os-Uv7pCVq1X6L8VSlfexVBE2PIVjRa4zj7v1AcwjWq9qk0ajjiXNRh0J1bbIBYLjdDuOnKFHFCkFhwPYdpYoEBO63gmaeAiqz6m39jpDa9_j-gRygYeQOLS-hESbER=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeeuiNvi7Wn0-5LAblIxplwQE76Rvpnf1Y0LeP0aE0tTt7nO2QLCje_xPbBO84AQCQqgmXNPJ2GhuL6x8a4oaB_l0bmO976aw3uNXlX6-8SBOZ3D7v--I5IK6E-6LFlUlSmbM=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeeuiNvi7Wn0-5LAblIxplwQE76Rvpnf1Y0LeP0aE0tTt7nO2QLCje_xPbBO84AQCQqgmXNPJ2GhuL6x8a4oaB_l0bmO976aw3uNXlX6-8SBOZ3D7v--I5IK6E-6LFlUlSmbM=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWn7-1ixbTx7dQYp206qN6HDZFq6CIvJr1QsWB5wRW5cpfBM-QKXAnnHGLaJ2X3cBtKVOTikN5I4Mhfpmtn0ZpND0GRY8piUMv2PUM62QzQxLEubcCKmZsbD7p3YExjDYRJRkm=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWn7-1ixbTx7dQYp206qN6HDZFq6CIvJr1QsWB5wRW5cpfBM-QKXAnnHGLaJ2X3cBtKVOTikN5I4Mhfpmtn0ZpND0GRY8piUMv2PUM62QzQxLEubcCKmZsbD7p3YExjDYRJRkm=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8CununxcFYJFyq9DdVEslfQcdWhJMP811yuEkc7wJQpBzskBxVhETLB6bp-x545iVPOJvWjK_2uNBH1Umg71za_1z8DttREIEj6zNW_xZFKxUlDAEW2yUD8DkTP0JJfaQ7Fmz=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8CununxcFYJFyq9DdVEslfQcdWhJMP811yuEkc7wJQpBzskBxVhETLB6bp-x545iVPOJvWjK_2uNBH1Umg71za_1z8DttREIEj6zNW_xZFKxUlDAEW2yUD8DkTP0JJfaQ7Fmz=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC9yWoQMMCy8NCJslF7_OJhMKXmyYmMb_jNhcPnEAKcIGJ6kp7VwNWazXP5aAZZg2Hpzp0L9RG74ERITFRVLVX5vi4JsJMxkRiY2BTtqmTxBmLlEpA2Tu--FrVySVEfaq-r9kp=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcC9yWoQMMCy8NCJslF7_OJhMKXmyYmMb_jNhcPnEAKcIGJ6kp7VwNWazXP5aAZZg2Hpzp0L9RG74ERITFRVLVX5vi4JsJMxkRiY2BTtqmTxBmLlEpA2Tu--FrVySVEfaq-r9kp=s10000"
+          }
+        ],
+        "location_rating": 3.4,
+        "reviews_breakdown": [
+          {
+            "name": "Breakfast",
+            "description": "Breakfast",
+            "total_mentioned": 31,
+            "positive": 29,
+            "negative": 0,
+            "neutral": 2,
+            "category_token": "B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=B2S1iHica1yRnFiSmp5fVDl5pVNRamJ2WmJxCSOCCQDoBQ2U&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          },
+          {
+            "name": "Restaurant",
+            "description": "Restaurant",
+            "total_mentioned": 16,
+            "positive": 15,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=WeWj6Hica1yRnFiSmp5fVDl5VVBqcUliaVFiXgkjEhsACXMOwg&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          },
+          {
+            "name": "Kitchen",
+            "description": "Kitchen",
+            "total_mentioned": 7,
+            "positive": 5,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=0AYmPXica1yRnFiSmp5fVDl5uXdmSXJGah4DjAEAtGML9Q&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 9,
+            "positive": 7,
+            "negative": 1,
+            "neutral": 1,
+            "category_token": "_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=_gyaT3ica1yRnFiSmp5fVDl5uVtmSV5qcTEDjAEAtWsMIQ&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          },
+          {
+            "name": "Atmosphere",
+            "description": "Atmosphere",
+            "total_mentioned": 8,
+            "positive": 7,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          },
+          {
+            "name": "Dining",
+            "description": "Food and Beverage",
+            "total_mentioned": 5,
+            "positive": 5,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=DgnoGHica1yRnFiSmp5fVDl5o1t-fopCYl6KglNqWWpRYnoqwzKXzLzMvHQAKAQO5w&engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Air conditioning",
+          "Pet-friendly",
+          "Kitchen in some rooms",
+          "Accessible",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChgIycDAiLONpsjkARoLL2cvMXd2X3NodzIQAQ"
+      },
+      {
+        "type": "hotel",
+        "name": "Hotel Wren",
+        "link": "https://www.hotelwren29.com/",
+        "property_token": "ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.138213799999996,
+          "longitude": -116.0818603
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$445",
+          "extracted_display_price": 445,
+          "lowest": "$493",
+          "extracted_lowest": 493,
+          "before_taxes_fees": "$445",
+          "extracted_before_taxes_fees": 445,
+          "after_taxes_fees": "$493",
+          "extracted_after_taxes_fees": 493
+        },
+        "total_rate": {
+          "display_price": "$890",
+          "extracted_display_price": 890,
+          "lowest": "$985",
+          "extracted_lowest": 985,
+          "before_taxes_fees": "$890",
+          "extracted_before_taxes_fees": 890,
+          "after_taxes_fees": "$985",
+          "extracted_after_taxes_fees": 985
+        },
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & La Buena Tierra ( Motel 6)",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "6 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 57 min"
+              }
+            ]
+          },
+          {
+            "name": "Castañeda's Mexican Food",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "3-star hotel",
+        "extracted_hotel_class": 3,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLek82bzCKF7W-kU6CQJscxtRusilxpF2fMY2TYPoCnymsxiy-XTdjv-wupHr81HutBpI5h71XKR5IA7hFMa6tkbuQo6mbWKtHTDwgAOCe62H48puNFneiIoKbb_iLoRKfM4M2tzas_BpFs8=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLek82bzCKF7W-kU6CQJscxtRusilxpF2fMY2TYPoCnymsxiy-XTdjv-wupHr81HutBpI5h71XKR5IA7hFMa6tkbuQo6mbWKtHTDwgAOCe62H48puNFneiIoKbb_iLoRKfM4M2tzas_BpFs8=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLflkhK_VLBzelsnb3-WWtPFBAYUZalJU3p-xq9v8Vn9l_WUOMey-AnchA3kz_FfxWWyfPybv7lbDrPCjkrubsa7QN6URR23f63fkdcIDChIrhUSOVOmp2RRTX7207yweFqBZJ48RJsUzTU=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLflkhK_VLBzelsnb3-WWtPFBAYUZalJU3p-xq9v8Vn9l_WUOMey-AnchA3kz_FfxWWyfPybv7lbDrPCjkrubsa7QN6URR23f63fkdcIDChIrhUSOVOmp2RRTX7207yweFqBZJ48RJsUzTU=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0qdOrRq8lUe6z9fqzeZW3eaIV38_vAnti4ZzUpHv4Y9YX-vaYRoBkKrAo78Lq-gFcYY-a2cDn3z2gmYgsVuHsXnnPKaeQ-vaft7hlWbe0nvFCsSSsRvxiGm3zfaFj2JBXxeL3derzv3mUeYL8-Z9rBG8PCXRUgogtLWkVG_u--952XJG-wr2uW=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/2/0/211/718/852/r9iJuJA04kS7LNYeO4tGw_05_Lobby_S.jpg"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLetnMMCyOd5DxTw8tCdRBtSaJfzNobPiEjnq73INo4QT4k-j5DPO933wNrfpF_fElBSm7qs8PTTpJpSCZFPszubwpkYhGWtNyR5RFPZhoNCnjHDbhSrduezb_6HaueE_-MqJAWUOEB47bHU=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLetnMMCyOd5DxTw8tCdRBtSaJfzNobPiEjnq73INo4QT4k-j5DPO933wNrfpF_fElBSm7qs8PTTpJpSCZFPszubwpkYhGWtNyR5RFPZhoNCnjHDbhSrduezb_6HaueE_-MqJAWUOEB47bHU=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3kCXTM5m41bxgW9vYbRA9TeYn4l8Tc5lF5bjEk7k92mfAROrUI55_phHUnfT7aMN4yKCkYxfKu2aLTQFMVcJ6-BJxLPrdmpJ54MBq4OmkuQlJZL4uKxEXWfqVPw1TQCe6RlrXkFVbuRU=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3kCXTM5m41bxgW9vYbRA9TeYn4l8Tc5lF5bjEk7k92mfAROrUI55_phHUnfT7aMN4yKCkYxfKu2aLTQFMVcJ6-BJxLPrdmpJ54MBq4OmkuQlJZL4uKxEXWfqVPw1TQCe6RlrXkFVbuRU=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW0oavSYkALDfwjRgxIM0vZsHanuTs-aZknqWW0uAB_TLp9M7ZXA1SLFyAOeaNSku3ccN0VQbTyUNPWmooc8MyD5YpPxMl4FGbX_GJtZyeKU710RHFgn38FPgr7X5_lU_betfLzGjNQbwJ7e9IoFExgWoWLSRcUqF8Q2364n9IgwBTtei9okK3k=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/2/0/211/718/918/OT8sKUs1GUqYucarjDMLeg_13_Windsong_Shop_S.jpg"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqmRVVkLTprx82JPg6eA1W_AiTiy0BgYccw9qM4xrAhibfDX-XaImXx_Ix-_il6Cj6oj6qxzKWGdRcLttXbbkfaumKCDXhnHjLM6F2nU0H0_-oIady25zUfVlWI5zPPFM-8O6QsrPFxO8V=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqmRVVkLTprx82JPg6eA1W_AiTiy0BgYccw9qM4xrAhibfDX-XaImXx_Ix-_il6Cj6oj6qxzKWGdRcLttXbbkfaumKCDXhnHjLM6F2nU0H0_-oIady25zUfVlWI5zPPFM-8O6QsrPFxO8V=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AIM7gW3Z4FYxfyansWuvVgfK8dYGrbSsAduCtUTI_Mvs9r_1AY1u8wbH-OXfAUgxkJD3IcrZWeV-iBYcDxuKvZqXB3uug41i95pu2tI_Sn48c5qwpv5DuHBfTZWh8GDtBUVQ6h9VYxrM0vsBlJ_ZGm33bgvRk1uSi02zR8ubVnZvCLYsSSGexjhWDFxanQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://d2hyz2bfif3cr8.cloudfront.net/imageRepo/2/0/211/719/47/t3WoE7nZ0qMMx0FPG9W2w_24_Food_and_Beverage_Breakfast_S.jpg"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAF_vzSFVN4FBBR6jkZ03Ndks5tBLGVViO1lTU0leaW7TIGr71NCs-NDtQ5ie5ZQ76_mByVmkOVdgB0uaYYwWDrS868sDoyNXCCZx6Zfz5T8NY4iEMKmdkXJYr0QitqOdNAQECFRiEQ8p0=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAF_vzSFVN4FBBR6jkZ03Ndks5tBLGVViO1lTU0leaW7TIGr71NCs-NDtQ5ie5ZQ76_mByVmkOVdgB0uaYYwWDrS868sDoyNXCCZx6Zfz5T8NY4iEMKmdkXJYr0QitqOdNAQECFRiEQ8p0=s10000"
+          }
+        ],
+        "overall_rating": 5,
+        "reviews": 119,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 117
+          },
+          {
+            "stars": 4,
+            "count": 1
+          },
+          {
+            "stars": 3,
+            "count": 0
+          },
+          {
+            "stars": 2,
+            "count": 0
+          },
+          {
+            "stars": 1,
+            "count": 1
+          }
+        ],
+        "location_rating": 4,
+        "reviews_breakdown": [
+          {
+            "name": "Bar",
+            "description": "Bar or lounge",
+            "total_mentioned": 9,
+            "positive": 9,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "L4-to3ica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirDYiAXAMhSDEA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=L4-to3ica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirDYiAXAMhSDEA&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          },
+          {
+            "name": "Hot Tub",
+            "description": "Hot tub",
+            "total_mentioned": 6,
+            "positive": 6,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=r5xUOXica1yRnFiSmp5fVDl5uUd-iUJJaRIDmBFSmgQAsMkLdQ&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          },
+          {
+            "name": "Pool",
+            "description": "Pool",
+            "total_mentioned": 13,
+            "positive": 13,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=ysOZZnica1yRnFiSmp5fVDl5SUB-fg4jmAQAcoYJmA&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 17,
+            "positive": 16,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          },
+          {
+            "name": "Bathroom",
+            "description": "Bathroom and toiletries",
+            "total_mentioned": 5,
+            "positive": 5,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=CStECHica1yRnFiSmp5fVDl5u1NiSUZRfn6uQmJeikJJfmZOaklRZmoxwwqYBAC6uRKp&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          },
+          {
+            "name": "Atmosphere",
+            "description": "Atmosphere",
+            "total_mentioned": 8,
+            "positive": 8,
+            "negative": 0,
+            "neutral": 0,
+            "category_token": "i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=i_dZKHica1yRnFiSmp5fVDl5lWNJbn5xQUZqUSoDEhsACA8Onw&engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+          }
+        ],
+        "amenities": [
+          "Free breakfast",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Hot tub",
+          "Air conditioning",
+          "Pet-friendly",
+          "Restaurant",
+          "Kitchen",
+          "Accessible",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIlerTp8qJ74Y8Gg0vZy8xMXdfeTdkemMyEAE"
+      },
+      {
+        "type": "hotel",
+        "name": "RESET Hotel Joshua Tree National Park, Outdoor Collection by Marriott Bonvoy",
+        "link": "https://www.marriott.com/en-us/hotels/psphr-reset-hotel-joshua-tree-national-park-outdoor-collection-bonvoy/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+        "property_token": "ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1255977,
+          "longitude": -116.06020960000001
+        },
+        "check_in_time": "3:00 PM",
+        "check_out_time": "11:00 AM",
+        "rate_per_night": {
+          "display_price": "$326",
+          "extracted_display_price": 326,
+          "lowest": "$357",
+          "extracted_lowest": 357,
+          "before_taxes_fees": "$326",
+          "extracted_before_taxes_fees": 326,
+          "after_taxes_fees": "$357",
+          "extracted_after_taxes_fees": 357
+        },
+        "total_rate": {
+          "display_price": "$651",
+          "extracted_display_price": 651,
+          "lowest": "$714",
+          "extracted_lowest": 714,
+          "before_taxes_fees": "$651",
+          "extracted_before_taxes_fees": 651,
+          "after_taxes_fees": "$714",
+          "extracted_after_taxes_fees": 714
+        },
+        "nearby_places": [
+          {
+            "name": "Oasis Of Mara Nature Trail Trailhead",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "5 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "1 hr 2 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "2 hr 13 min"
+              }
+            ]
+          },
+          {
+            "name": "Benny's Family Restaurant",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "3 min"
+              }
+            ]
+          }
+        ],
+        "hotel_class": "4-star hotel",
+        "extracted_hotel_class": 4,
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLehu4RhFOoqEQdVCFK2llEAdO4iLMIvyWqV-y8GZG62e0SJtA-JeLqtAmA_p2posvU22NifeR71471YyuuTUgdpdGxuszKReV4ORat26C6oqgAqFeUpONDa_U7chm7Cgpyz9lW6g3Hbc0k=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLehu4RhFOoqEQdVCFK2llEAdO4iLMIvyWqV-y8GZG62e0SJtA-JeLqtAmA_p2posvU22NifeR71471YyuuTUgdpdGxuszKReV4ORat26C6oqgAqFeUpONDa_U7chm7Cgpyz9lW6g3Hbc0k=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdt92e1WVYsROi_-xA82ZNSn0WgAUmKnevr1Dpt8tXUSaYZxvkCXtIxvFIuYfIlmnb-JPK_k5s8zkeYsm4DJm8Cgiksivnkfgcla-EFgXn41cjoHjQmTxDQeF2_SZM5-4DqA_GpMI8e6hQt=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLdt92e1WVYsROi_-xA82ZNSn0WgAUmKnevr1Dpt8tXUSaYZxvkCXtIxvFIuYfIlmnb-JPK_k5s8zkeYsm4DJm8Cgiksivnkfgcla-EFgXn41cjoHjQmTxDQeF2_SZM5-4DqA_GpMI8e6hQt=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcs7Js7iG_E43eIvItxv6jcsBrgv45hlfRfMla7Qr_cM6f4KBvQaPSrG-MQ8QmzWO-KSUr_umZ04hzi4kkDhNsgBPcfxdaaTc6bvBM7CfFp3lhMZCy--ju8koCn7z320xPwm5joLhrOsZEK=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcs7Js7iG_E43eIvItxv6jcsBrgv45hlfRfMla7Qr_cM6f4KBvQaPSrG-MQ8QmzWO-KSUr_umZ04hzi4kkDhNsgBPcfxdaaTc6bvBM7CfFp3lhMZCy--ju8koCn7z320xPwm5joLhrOsZEK=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmCX8jxn69tcVSg_uDghO6moUA-hIaQdmQzE_l-DkRTtnkKc-jTfmaGy5nmfv8lw_tqqHl6vmfP3RBJ5BpLnzXDfvqg3ZXUvdcrmue0Y99EwOGZlIBxwxFyDHEDlnCoppDdJWrNugqTwQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLcmCX8jxn69tcVSg_uDghO6moUA-hIaQdmQzE_l-DkRTtnkKc-jTfmaGy5nmfv8lw_tqqHl6vmfP3RBJ5BpLnzXDfvqg3ZXUvdcrmue0Y99EwOGZlIBxwxFyDHEDlnCoppDdJWrNugqTwQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7geed_ZCecrgkAcswuSbuyhDgghNCEijWP4WAL38JEmMb7StUmlCyyyAIij82dGJQMBYIMuRpyvTXxyB3Cv9Cz3_r3YNFnzV3EhhF6DGq1aADYbEWJonxJjvbrwcjZ9l5Pq2Lw5WdhDhs=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7geed_ZCecrgkAcswuSbuyhDgghNCEijWP4WAL38JEmMb7StUmlCyyyAIij82dGJQMBYIMuRpyvTXxyB3Cv9Cz3_r3YNFnzV3EhhF6DGq1aADYbEWJonxJjvbrwcjZ9l5Pq2Lw5WdhDhs=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEIrwWa0VMl4Vt6bkNHeuyakNaDlGxrcds7TtxC0VUcZOEvi-BQQMnw0QmbofzUthjPLTEzHHOjpKeiPJLh8paJfqBidyFFcgqTIuvDqc2Yyb9yzwNRe1gkJHGzlkSMJs7akFPOi8211Ol=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEIrwWa0VMl4Vt6bkNHeuyakNaDlGxrcds7TtxC0VUcZOEvi-BQQMnw0QmbofzUthjPLTEzHHOjpKeiPJLh8paJfqBidyFFcgqTIuvDqc2Yyb9yzwNRe1gkJHGzlkSMJs7akFPOi8211Ol=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiVY7azdCipQLCGXX3Hq0cCl_kvsMvCBEU0rFPvJ1X67q_M2YCn95lQh0DiZRcd3c5ToRT9lHEw9P9JvUWfTTcsYoNZTJEpHQiS9cTAqHtjcWLjiGa3OVYpvv0rcywuP1USqtkef_t7Tn-=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeiVY7azdCipQLCGXX3Hq0cCl_kvsMvCBEU0rFPvJ1X67q_M2YCn95lQh0DiZRcd3c5ToRT9lHEw9P9JvUWfTTcsYoNZTJEpHQiS9cTAqHtjcWLjiGa3OVYpvv0rcywuP1USqtkef_t7Tn-=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzK9k46k5Uu2Kq-ZIdCpWWLHudu8tZhPEevgqc0VSGyupdhKcYUiWCyRexlgW3um1oTMA4TtFsNJ5g-8wGu3jFkJ1_QXDC1j0bqdeBNbhLIoO10027hsTcQjaadM01MIdC1UzF5XrR9qAP=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzK9k46k5Uu2Kq-ZIdCpWWLHudu8tZhPEevgqc0VSGyupdhKcYUiWCyRexlgW3um1oTMA4TtFsNJ5g-8wGu3jFkJ1_QXDC1j0bqdeBNbhLIoO10027hsTcQjaadM01MIdC1UzF5XrR9qAP=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX5Q5JrcZX7FapoyqbbIzm_YjGy4E3cTanpBFq3kskqWrK9EXI97siMWJEU5igCr4BMgUeKSu4r9Tumy2xS6pHYKZc-QLatWCnWYaATaJcYYjKQiIPpiNRV0mi-WOjpjq7ij8VJ15Hv9Uq=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX5Q5JrcZX7FapoyqbbIzm_YjGy4E3cTanpBFq3kskqWrK9EXI97siMWJEU5igCr4BMgUeKSu4r9Tumy2xS6pHYKZc-QLatWCnWYaATaJcYYjKQiIPpiNRV0mi-WOjpjq7ij8VJ15Hv9Uq=s10000"
+          }
+        ],
+        "overall_rating": 4.3,
+        "reviews": 304,
+        "ratings": [
+          {
+            "stars": 5,
+            "count": 221
+          },
+          {
+            "stars": 4,
+            "count": 19
+          },
+          {
+            "stars": 3,
+            "count": 21
+          },
+          {
+            "stars": 2,
+            "count": 16
+          },
+          {
+            "stars": 1,
+            "count": 27
+          }
+        ],
+        "location_rating": 4.1,
+        "reviews_breakdown": [
+          {
+            "name": "Pets",
+            "description": "Pets",
+            "total_mentioned": 11,
+            "positive": 6,
+            "negative": 4,
+            "neutral": 1,
+            "category_token": "qdzRqHica1yRnFiSmp5fVDl5SUBqSTEDmAQAcnIJmw",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qdzRqHica1yRnFiSmp5fVDl5SUBqSTEDmAQAcnIJmw&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          },
+          {
+            "name": "Nature",
+            "description": "Nature and outdoor activities",
+            "total_mentioned": 19,
+            "positive": 16,
+            "negative": 0,
+            "neutral": 3,
+            "category_token": "2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=2kxK7Hica1yRnFiSmp5fVDl5r19iSWlRqkJiXopCfmlJSn5-kUJicklmWWZJZmox4zKINAAIZRQx&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          },
+          {
+            "name": "Wellness",
+            "description": "Wellness",
+            "total_mentioned": 7,
+            "positive": 6,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=7tfjx3ica1yRnFiSmp5fVDl5RXhqTk5eanExA5wFAM_uDQU&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          },
+          {
+            "name": "Spa",
+            "description": "Spa",
+            "total_mentioned": 6,
+            "positive": 5,
+            "negative": 0,
+            "neutral": 1,
+            "category_token": "0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=0CBn_Hica1yRnFiSmp5fVDl5cXBBIgOIAABfLwip&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          },
+          {
+            "name": "Bar",
+            "description": "Bar or lounge",
+            "total_mentioned": 14,
+            "positive": 11,
+            "negative": 2,
+            "neutral": 1,
+            "category_token": "qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=qI-Rpnica1yRnFiSmp5fVDl5rVNikUJ-kUJOfmleeirjYiAXAMhXDEE&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          },
+          {
+            "name": "Fitness",
+            "description": "Fitness",
+            "total_mentioned": 33,
+            "positive": 26,
+            "negative": 3,
+            "neutral": 4,
+            "category_token": "PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg",
+            "serpapi_link": "https://serpapi.com/search.json?category_token=PXioD3ica1yRnFiSmp5fVDl5uVtmSV5qcTEjjAEAtXQMIg&engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+          }
+        ],
+        "amenities": [
+          "Breakfast ($)",
+          "Free Wi-Fi",
+          "Free parking",
+          "Outdoor pool",
+          "Hot tub",
+          "Air conditioning",
+          "Pet-friendly",
+          "Bar",
+          "Restaurant",
+          "Accessible",
+          "Kid-friendly",
+          "Smoke-free property"
+        ],
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkI5tCQx6aX6sQ8Gg0vZy8xMXd0cTRsbGpsEAE"
+      },
+      {
+        "type": "hotel",
+        "name": "The Joshua Tree Escape",
+        "property_token": "ChkIyqL0wtimvLQLGg0vZy8xMWxneTd3dHNyEAE",
+        "serpapi_property_details_link": "https://serpapi.com/search.json?adults=2&check_in_date=2027-01-29&check_out_date=2027-01-31&children=0&currency=USD&engine=google_hotels&gl=us&hl=en&property_token=ChkIyqL0wtimvLQLGg0vZy8xMWxneTd3dHNyEAE&q=Twentynine+Palms%2C+California",
+        "gps_coordinates": {
+          "latitude": 34.1322173,
+          "longitude": -116.3197086
+        },
+        "rate_per_night": {
+          "display_price": "$530",
+          "extracted_display_price": 530,
+          "lowest": "$530",
+          "extracted_lowest": 530,
+          "before_taxes_fees": "$530",
+          "extracted_before_taxes_fees": 530,
+          "after_taxes_fees": "$530",
+          "extracted_after_taxes_fees": 530
+        },
+        "total_rate": {
+          "display_price": "$1,060",
+          "extracted_display_price": 1060,
+          "lowest": "$1,060",
+          "extracted_lowest": 1060,
+          "before_taxes_fees": "$1,060",
+          "extracted_before_taxes_fees": 1060,
+          "after_taxes_fees": "$1,060",
+          "extracted_after_taxes_fees": 1060
+        },
+        "nearby_places": [
+          {
+            "name": "Stone Adventures",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "4 min"
+              }
+            ]
+          },
+          {
+            "name": "Hwy 62 & Park Blvd",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "10 min"
+              }
+            ]
+          },
+          {
+            "name": "Palm Springs International Airport",
+            "transportations": [
+              {
+                "type": "Taxi",
+                "duration": "46 min"
+              },
+              {
+                "type": "Public transport",
+                "duration": "1 hr 35 min"
+              }
+            ]
+          },
+          {
+            "name": "Castañeda's Mexican Food",
+            "transportations": [
+              {
+                "type": "Walking",
+                "duration": "8 min"
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRsLg4isjTLQOCnlIj3Xlv2HUnmg-9IDt6odYlecS5xtb2L1XKabxFxZMWuTnr0UU2O_V4M7CDPMlWD3nYrUjQdIeIaMytTzopfXjE1lpfgKXpvARiOtX31LnTuZ-Mrn1iKC0y=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRsLg4isjTLQOCnlIj3Xlv2HUnmg-9IDt6odYlecS5xtb2L1XKabxFxZMWuTnr0UU2O_V4M7CDPMlWD3nYrUjQdIeIaMytTzopfXjE1lpfgKXpvARiOtX31LnTuZ-Mrn1iKC0y=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7aa7hQx8ydn1HC8SZGf68cz-oX24Sp-D8Yn5RSG4VCUsFWaDB_jj-sy7lRHzPcGqT5FFLk6JOm1vqOiPbdz2h4tjCioRKUnxEU2xN36xQblTb8rqD5VpGH1VcVeIR8jAv9DDxBQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7aa7hQx8ydn1HC8SZGf68cz-oX24Sp-D8Yn5RSG4VCUsFWaDB_jj-sy7lRHzPcGqT5FFLk6JOm1vqOiPbdz2h4tjCioRKUnxEU2xN36xQblTb8rqD5VpGH1VcVeIR8jAv9DDxBQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLf93PngvRai2CCFHULYPzJn7tI0PXl7IzV6a88QqRxF6cV4G2D5gNkcgPB9va3nO0udB0rZg9BjOMK8J715vY6I4wwDrQ_bRxtYWRgxa9YKns2QPyidigLK5eU_xJAOnf3-lFRaHQ=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLf93PngvRai2CCFHULYPzJn7tI0PXl7IzV6a88QqRxF6cV4G2D5gNkcgPB9va3nO0udB0rZg9BjOMK8J715vY6I4wwDrQ_bRxtYWRgxa9YKns2QPyidigLK5eU_xJAOnf3-lFRaHQ=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDLxmJRKSv9agq1h1e4D8WCgzl-gEWg1geiHj-SZuDezcgoLJGxYkKjC1P_nc-XllOTP48e5DZ-Ske7hnFSimowbL38JwzF5LQtzniidE2BnKP1BncFh9zZD2IsdgcuXFJAXpl=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLeDLxmJRKSv9agq1h1e4D8WCgzl-gEWg1geiHj-SZuDezcgoLJGxYkKjC1P_nc-XllOTP48e5DZ-Ske7hnFSimowbL38JwzF5LQtzniidE2BnKP1BncFh9zZD2IsdgcuXFJAXpl=s10000"
+          },
+          {
+            "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F2fEpuT3Dp9wPN1etmjzGw&cb_client=search.estubs.grass&w=287&h=192&yaw=183.85161&pitch=0&thumbfov=100&scale=2",
+            "original_image": "https://lh5.googleusercontent.com/p/F2fEpuT3Dp9wPN1etmjzGw=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfonN-d8D-vf0zagMeAQBCj1ZV4yVkCBMUDchHOM-B6ttYikUIHGD_L4VuUFsdmQ15jVezXfFTJN_lw-oHqVuDfFoNxTlEZwgXuNhie-sjrX5O9ARvSFVNt9HdrxtaDXoS5KUPcRg=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLfonN-d8D-vf0zagMeAQBCj1ZV4yVkCBMUDchHOM-B6ttYikUIHGD_L4VuUFsdmQ15jVezXfFTJN_lw-oHqVuDfFoNxTlEZwgXuNhie-sjrX5O9ARvSFVNt9HdrxtaDXoS5KUPcRg=s10000"
+          },
+          {
+            "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLees4XVWohgVYzNttdOcACHJH6xYpIvPwxuD0MXFMwG2TRoGvIw89Wci3fVETFF3FDCug_l8bGNyr-36s3fgtvY4m5wUIEAk6SdEisEP8rcYR0X773ib_N55Op5DSqmxndJUt5N=s287-w287-h192-n-k-no-v1",
+            "original_image": "https://lh3.googleusercontent.com/grass-cs/AABkmLees4XVWohgVYzNttdOcACHJH6xYpIvPwxuD0MXFMwG2TRoGvIw89Wci3fVETFF3FDCug_l8bGNyr-36s3fgtvY4m5wUIEAk6SdEisEP8rcYR0X773ib_N55Op5DSqmxndJUt5N=s10000"
+          }
+        ],
+        "location_rating": 4.2,
+        "serpapi_google_hotels_reviews_link": "https://serpapi.com/search.json?engine=google_hotels_reviews&hl=en&property_token=ChkIyqL0wtimvLQLGg0vZy8xMWxneTd3dHNyEAE",
+        "serpapi_google_hotels_photos_link": "https://serpapi.com/search.json?engine=google_hotels_photos&property_token=ChkIyqL0wtimvLQLGg0vZy8xMWxneTd3dHNyEAE"
+      }
+    ]
+  }
+}

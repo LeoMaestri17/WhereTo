@@ -30,7 +30,7 @@ export function partsFromQuote(quote: TripQuote): MoneyPart[] {
     { key: 'travel', value: travel.perPersonTotal },
     { key: 'stay', value: stay.perPersonTotal },
     { key: 'car', value: car.perPersonTotal },
-    { key: 'fees', value: quote.fees.perPersonTotal },
+    { key: 'fees', value: quote.fees.perPersonTotal + quote.food.perPersonTotal },
   ];
 }
 

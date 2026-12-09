@@ -23,7 +23,7 @@
         "provider": "Zion National Park",
         "amount": 35,
         "unit": "per-vehicle",
-        "checkedOn": "2026-09-16",
+        "checkedOn": "2026-12-09",
         "note": "Valid seven days. Splits across everyone in the car.",
         "source": "operator",
         "url": "https://www.nps.gov/zion/planyourvisit/fees.htm"
@@ -33,10 +33,10 @@
         "provider": "National Park Service",
         "amount": 100,
         "unit": "per-person",
-        "checkedOn": "2026-09-16",
-        "note": "From 1 January 2026, every visitor aged 16 or over without US residency pays this on top of entry, at eleven parks. Zion is one. The $70 Zion annual pass does not waive it — that pass is for US citizens and residents. The $250 non-resident America the Beautiful pass does.",
+        "checkedOn": "2026-12-09",
+        "note": "Each non-US resident aged 16 or over, on top of the vehicle pass, unless admitted on an annual pass.",
         "source": "operator",
-        "url": "https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm"
+        "url": "https://www.nps.gov/zion/planyourvisit/fees.htm"
       },
       {
         "label": "Zion Canyon shuttle",
@@ -114,7 +114,8 @@
     "coords": [
       -112.9834,
       37.2061
-    ]
+    ],
+    "foodTier": "small"
   },
   {
     "slug": "san-francisco",
@@ -245,7 +246,8 @@
     "coords": [
       -122.4194,
       37.7792
-    ]
+    ],
+    "foodTier": "expensive"
   },
   {
     "slug": "joshua-tree",
@@ -271,7 +273,7 @@
         "provider": "Joshua Tree National Park",
         "amount": 30,
         "unit": "per-vehicle",
-        "checkedOn": "2026-09-16",
+        "checkedOn": "2026-12-09",
         "note": "Valid seven days, and it splits. Four people in one car pay $7.50 each.",
         "source": "operator",
         "url": "https://www.nps.gov/jotr/planyourvisit/fees.htm"
@@ -281,10 +283,10 @@
         "provider": "National Park Service",
         "amount": 0,
         "unit": "per-person",
-        "checkedOn": "2026-09-16",
+        "checkedOn": "2026-12-09",
         "note": "Joshua Tree is not one of the eleven parks that levies the $100 surcharge. A foreign passport pays the standard rate here — which is why it is the cheapest weekend on this list by a distance.",
         "source": "operator",
-        "url": "https://www.nps.gov/aboutus/commercial-tours-and-nonresident-fees.htm"
+        "url": "https://www.nps.gov/jotr/planyourvisit/fees.htm"
       }
     ],
     "transit": null,
@@ -352,7 +354,8 @@
     "coords": [
       -116.3152,
       34.135
-    ]
+    ],
+    "foodTier": "small"
   },
   {
     "slug": "san-diego",
@@ -483,7 +486,8 @@
     "coords": [
       -117.1602,
       32.7136
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "santa-barbara",
@@ -544,7 +548,8 @@
     "coords": [
       -119.7034,
       34.4233
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "ventura",
@@ -605,7 +610,8 @@
     "coords": [
       -119.2947,
       34.2808
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "pismo-beach",
@@ -666,7 +672,8 @@
     "coords": [
       -120.6414,
       35.1407
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "morro-bay",
@@ -711,7 +718,8 @@
     "coords": [
       -120.85,
       35.3659
-    ]
+    ],
+    "foodTier": "small"
   },
   {
     "slug": "monterey",
@@ -756,7 +764,8 @@
     "coords": [
       -121.8958,
       36.6002
-    ]
+    ],
+    "foodTier": "expensive"
   },
   {
     "slug": "carmel",
@@ -801,7 +810,8 @@
     "coords": [
       -121.9217,
       36.555
-    ]
+    ],
+    "foodTier": "expensive"
   },
   {
     "slug": "laguna-beach",
@@ -846,7 +856,8 @@
     "coords": [
       -117.7833,
       33.542
-    ]
+    ],
+    "foodTier": "expensive"
   },
   {
     "slug": "palm-springs",
@@ -891,7 +902,8 @@
     "coords": [
       -116.5456,
       33.8231
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "big-bear-lake",
@@ -936,7 +948,8 @@
     "coords": [
       -116.9115,
       34.2437
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "idyllwild",
@@ -981,7 +994,8 @@
     "coords": [
       -116.7146,
       33.7456
-    ]
+    ],
+    "foodTier": "small"
   },
   {
     "slug": "mammoth-lakes",
@@ -1026,7 +1040,8 @@
     "coords": [
       -118.9666,
       37.6401
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "lake-tahoe",
@@ -1071,7 +1086,8 @@
     "coords": [
       -119.9772,
       38.9399
-    ]
+    ],
+    "foodTier": "expensive"
   },
   {
     "slug": "solvang",
@@ -1116,7 +1132,8 @@
     "coords": [
       -120.1418,
       34.596
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "ojai",
@@ -1161,7 +1178,8 @@
     "coords": [
       -119.2435,
       34.4479
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "temecula",
@@ -1206,7 +1224,8 @@
     "coords": [
       -117.1488,
       33.4934
-    ]
+    ],
+    "foodTier": "default"
   },
   {
     "slug": "las-vegas",
@@ -1267,6 +1286,7 @@
     "coords": [
       -115.1406,
       36.1692
-    ]
+    ],
+    "foodTier": "default"
   }
 ]

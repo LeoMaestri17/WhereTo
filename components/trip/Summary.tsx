@@ -6,11 +6,12 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Check, Copy, ExternalLink } from 'lucide-react';
 import { AnimatedMoney } from '@/components/ui/AnimatedMoney';
 import { CostIcon, type IconName } from '@/components/ui/icons';
-import { Card, MEASURE, SourceTag, Total } from '@/components/ui/primitives';
+import { Card, MEASURE, Provenance, SourceTag, Total } from '@/components/ui/primitives';
+import { TotalNotes } from '@/components/trip/BuildCanvas';
 import { TripFacts } from '@/components/trip/facts';
 import { useBrief } from '@/components/trip/ControlStrip';
 import { DESTINATIONS_BY_SLUG, WINDOWS } from '@/lib/trip/catalogue';
-import { money, perPerson, quoteTrip, type TripRow } from '@/lib/trip/quote';
+import { money, perPerson, provenance, quoteTrip, type TripRow } from '@/lib/trip/quote';
 import { decodeTrip, encodeTrip } from '@/lib/trip/share';
 import { SITE } from '@/lib/site';
 import type { CostCategory } from '@/lib/trip/categories';
@@ -136,7 +137,7 @@ export function Summary({ slug }: { slug: string }) {
               <LockedRow row={travel} icon={travelIcon} dest={dest} />
               <LockedRow row={stay} icon={ROW_ICON.stay} dest={dest} />
               <LockedRow row={car} icon={ROW_ICON.car} dest={dest} />
-              {quote.fees.lines.map((line) => (
+              {[quote.food.line, ...quote.fees.lines].map((line) => (
                 <FeeRow
                   key={line.label}
                   line={line}
@@ -153,6 +154,7 @@ export function Summary({ slug }: { slug: string }) {
                 {money(quote.partyTotal ?? 0)} for {brief.partySize} of you, in {quote.rooms}{' '}
                 {quote.rooms === 1 ? 'room' : 'rooms'}
               </p>
+              <TotalNotes quote={quote} />
 
               <div className="mt-6 flex flex-col gap-3 border-t border-hairline pt-5 sm:flex-row sm:items-center sm:justify-between">
 
@@ -230,6 +232,7 @@ function LockedRow({
         ) : (
           <p className="type-body mt-1.5 text-muted">Nothing to book for {dest.name}.</p>
         )}
+        <Provenance items={row.provenance} className="mt-1" />
       </div>
 
       <div className="flex shrink-0 flex-col items-end gap-1.5">
@@ -261,12 +264,14 @@ function FeeRow({ line, amount }: { line: CostLine; amount: number }) {
         
         <SourceTag
           source={line.source}
-          detail={`${line.provider}, checked ${line.checkedOn}`}
+          detail={line.url ? `${line.provider}, checked ${line.checkedOn}` : 'Our estimate'}
           className="mt-1.5"
         />
+        <Provenance items={[provenance(line)]} className="mt-1" />
       </div>
       <div className="flex shrink-0 flex-col items-end gap-1.5">
         <span className="type-figure text-[1.0625rem]">{money(amount)}</span>
+        {line.url ? (
         <a
           href={line.url}
           target="_blank"
@@ -276,6 +281,7 @@ function FeeRow({ line, amount }: { line: CostLine; amount: number }) {
           {hostOf(line.url)}
           <ExternalLink size={12} strokeWidth={2.6} />
         </a>
+        ) : null}
       </div>
     </div>
   );
