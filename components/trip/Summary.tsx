@@ -193,14 +193,10 @@ export function Summary({ slug }: { slug: string }) {
 
 /* ------------------------------------------------------------------ rows */
 
-function bookingFor(row: TripRow): { href: string; label: string } | null {
-  if (row.bookingLink) return { href: row.bookingLink, label: 'Book' };
-  const line = row.lines[0];
-  if (!line) return null;
-  /* "Book" is a promise. Only a line that came back from a booking provider with its own link
-     can keep it — a state fuel average and a hire-company home page cannot, so they say what
-     they actually are. */
-  return { href: line.url, label: row.source === 'api' ? 'Book' : 'Check prices' };
+/* The row decides its own link (see RowLink in quote.ts), so the label always names where it
+   goes: "Book on ihg.com", "Google Flights, Fri 22 Jan to Sun 24 Jan", never "Check prices". */
+function bookingFor(row: TripRow): { href: string; label: string; hint?: string } | null {
+  return row.link ?? null;
 }
 
 function hostOf(url: string): string {
@@ -249,6 +245,7 @@ function LockedRow({
           <p className="type-body mt-1.5 text-muted">Nothing to book for {dest.name}.</p>
         )}
         <Provenance items={row.provenance} className="mt-1" />
+        {booking?.hint && !free ? <p className="mt-1 text-[0.75rem] text-muted">{booking.hint}</p> : null}
       </div>
 
       <div className="flex shrink-0 flex-col items-end gap-1.5">
@@ -260,7 +257,7 @@ function LockedRow({
             href={booking.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="wt-ease inline-flex items-center gap-1 text-[0.8125rem] font-semibold text-peri-d hover:underline"
+            className="wt-ease inline-flex max-w-[11rem] items-center gap-1 text-right text-[0.8125rem] font-semibold text-peri-d hover:underline"
           >
             {booking.label}
             <ExternalLink size={12} strokeWidth={2.6} />
@@ -294,7 +291,7 @@ function FeeRow({ line, amount }: { line: CostLine; amount: number }) {
           rel="noopener noreferrer"
           className="wt-ease inline-flex items-center gap-1 text-[0.8125rem] font-semibold text-peri-d hover:underline"
         >
-          {hostOf(line.url)}
+          {line.url.includes('nps.gov') ? 'nps.gov fees' : hostOf(line.url)}
           <ExternalLink size={12} strokeWidth={2.6} />
         </a>
         ) : null}

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check, ChevronDown, ChevronLeft, TriangleAlert } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, ChevronDown, ChevronLeft, ExternalLink, Star, TriangleAlert } from 'lucide-react';
 import { AnimatedMoney } from '@/components/ui/AnimatedMoney';
 import { CostIcon, type IconName } from '@/components/ui/icons';
 import { MoneyBar, partsFromQuote } from '@/components/trip/MoneyBar';
@@ -253,11 +253,14 @@ export function BuildCanvas({ slug }: { slug: string }) {
               setPreview(null);
             }}
             onPreview={(option) => setPreview(option ? choiceFor(focus, option) : null)}
+            /* The picker stays open after a choice, so the running total above it visibly
+               moves. Done closes it. */
             onPick={(option) => {
               setChoices(choiceFor(focus, option));
-              setFocus(null);
               setPreview(null);
             }}
+            placeName={dest.hotelQuery.split(',')[0]}
+            windowLabel={window.label}
           />
           </>
         )}
@@ -452,6 +455,8 @@ function FocusedRow({
   onBack,
   onPreview,
   onPick,
+  placeName,
+  windowLabel,
 }: {
   kind: TripRow['kind'];
   icon: IconName;
@@ -459,13 +464,16 @@ function FocusedRow({
   onBack: () => void;
   onPreview: (option: RowOption | null) => void;
   onPick: (option: RowOption) => void;
+  placeName: string;
+  windowLabel: string;
 }) {
+  const stays = kind === 'stay' && options.some((o) => o.stay);
   return (
     <div className="mx-auto w-full max-w-3xl">
       <div className="flex items-center gap-3">
         <Button variant="outline" size="sm" onClick={onBack}>
           <ChevronLeft size={15} strokeWidth={2.6} />
-          Back
+          Done
         </Button>
         <span className="flex items-center gap-2.5">
           <CostIcon name={icon} category={CATEGORY_FOR[kind]} size={30} />
@@ -473,18 +481,25 @@ function FocusedRow({
         </span>
       </div>
 
-      {options.length === 1 ? (
-        <div className="mt-4 flex flex-wrap items-center gap-3">
-          <p className="text-[0.9375rem] font-bold">One option priced</p>
-          {kind === 'stay' ? (
-            <code className="rounded-[8px] border border-hairline bg-paper px-2.5 py-1 text-[0.8125rem] font-semibold">
-              npm run warm
-            </code>
-          ) : null}
-        </div>
+      {stays ? (
+        <StayPicker
+          options={options}
+          onPreview={onPreview}
+          onPick={onPick}
+          placeName={placeName}
+          windowLabel={windowLabel}
+        />
       ) : null}
 
-      <div
+      {!stays && options.length === 1 ? (
+        <p className="type-body mt-4 text-muted">
+          {kind === 'stay'
+            ? `Google Hotels has not priced a room in ${placeName} for ${windowLabel}, so this is the figure collected by hand.`
+            : 'This is the only way of doing it that has been priced.'}
+        </p>
+      ) : null}
+
+      {stays ? null : <div
         className="mt-4 grid items-stretch gap-4 sm:grid-cols-2"
         onMouseLeave={() => onPreview(null)}
       >
@@ -530,6 +545,142 @@ function FocusedRow({
             </span>
           </button>
         ))}
+      </div>}
+    </div>
+  );
+}
+
+/**
+ * Hotels side by side, on the four things they are actually chosen on: what the group pays,
+ * what a room costs a night, how it is rated and by how many people. The price for the group
+ * leads because that is the number that gets split; the per-head figure is what changes the
+ * total, so it sits beside the choice mark. Tapping a card selects it and the running total
+ * moves; the booking link sits outside the tap target so it cannot be hit by accident.
+ */
+function StayPicker({
+  options,
+  onPreview,
+  onPick,
+  placeName,
+  windowLabel,
+}: {
+  options: RowOption[];
+  onPreview: (option: RowOption | null) => void;
+  onPick: (option: RowOption) => void;
+  placeName: string;
+  windowLabel: string;
+}) {
+  /* Stored default-first, because that is how the warm run writes them; shown cheapest-first,
+     because that is how a group compares them. The ids still point at the stored order. */
+  const sorted = [...options].sort((a, b) => (a.stay?.groupTotal ?? 0) - (b.stay?.groupTotal ?? 0));
+  const first = sorted[0]?.stay;
+  return (
+    <div className="mt-4">
+      <p className="type-body text-muted">
+        {options.length === 1
+          ? `Google Hotels priced one room in ${placeName} for ${windowLabel}. It is the only real option here, so there is nothing to compare it with.`
+          : `${options.length} places in ${placeName}, priced by Google Hotels for ${windowLabel}${
+              first ? `: ${first.rooms} ${first.rooms === 1 ? 'room' : 'rooms'}, ${first.nights} nights` : ''
+            }. Cheapest first.`}
+      </p>
+
+      <div
+        role="radiogroup"
+        aria-label="Where you sleep"
+        className="mt-3 grid gap-3 sm:grid-cols-2"
+        onMouseLeave={() => onPreview(null)}
+      >
+        {sorted.map((option) => {
+          const s = option.stay!;
+          return (
+            <div
+              key={option.id}
+              className={`wt-ease relative flex flex-col rounded-[14px] border-2 bg-paper ${
+                option.selected
+                  ? 'border-peri-d shadow-[var(--shadow-card)]'
+                  : 'border-hairline hover:border-peri-d hover:shadow-[var(--shadow-lift)]'
+              }`}
+            >
+              <button
+                type="button"
+                role="radio"
+                aria-checked={option.selected}
+                aria-label={`${option.title}, ${money(option.stay!.groupTotal)} for the group, ${money(option.perPersonTotal)} each`}
+                onMouseEnter={() => onPreview(option)}
+                onFocus={() => onPreview(option)}
+                onClick={() => onPick(option)}
+                className="flex flex-1 flex-col gap-3 p-4 text-left active:translate-y-px"
+              >
+                <span className="flex items-start justify-between gap-3">
+                  <span className="min-w-0">
+                    {s.isDefault ? (
+                      <span className="mb-1.5 inline-block rounded-full bg-sage px-2 py-0.5 text-[0.6875rem] font-bold">
+                        Cheapest rated 3.8 or higher
+                      </span>
+                    ) : null}
+                    <span className="block text-[0.9375rem] font-bold leading-snug">{option.title}</span>
+                  </span>
+                  <span
+                    className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border-2 ${
+                      option.selected ? 'border-peri-d bg-peri-d text-paper' : 'border-hairline-strong'
+                    }`}
+                    aria-hidden
+                  >
+                    {option.selected ? <Check size={12} strokeWidth={3.5} /> : null}
+                  </span>
+                </span>
+
+                <span className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.8125rem] text-muted">
+                  {s.rating ? (
+                    <span className="inline-flex items-center gap-1 font-semibold text-ink">
+                      <Star size={13} strokeWidth={2.4} className="fill-current" aria-hidden />
+                      {s.rating.toFixed(1)}
+                      <span className="font-normal text-muted">
+                        {s.reviews ? `(${s.reviews.toLocaleString('en-US')} reviews)` : ''}
+                      </span>
+                    </span>
+                  ) : (
+                    <span>Not rated on Google</span>
+                  )}
+                  <span className="capitalize">{s.type}</span>
+                </span>
+
+                <span className="mt-auto grid grid-cols-2 gap-3 border-t border-hairline pt-3">
+                  <span>
+                    <span className="block text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">
+                      For the group
+                    </span>
+                    <span className="type-figure block text-[1.25rem]">{money(s.groupTotal)}</span>
+                    <span className="block text-[0.75rem] text-muted">
+                      {money(s.nightlyPerRoom)} a room a night
+                    </span>
+                  </span>
+                  <span className="text-right">
+                    <span className="block text-[0.6875rem] font-semibold uppercase tracking-wide text-muted">
+                      Each
+                    </span>
+                    <span className="type-figure block text-[1.25rem]">{money(option.perPersonTotal)}</span>
+                    <span className="block text-[0.75rem] text-muted">
+                      {s.taxesIncluded ? 'Taxes and fees in' : 'Before tax'}
+                    </span>
+                  </span>
+                </span>
+              </button>
+
+              {option.bookingLink ? (
+                <a
+                  href={option.bookingLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="wt-ease flex items-center justify-between gap-2 border-t border-hairline px-4 py-2.5 text-[0.8125rem] font-semibold text-peri-d hover:underline"
+                >
+                  {hostOf(option.bookingLink)}
+                  <ExternalLink size={12} strokeWidth={2.6} />
+                </a>
+              ) : null}
+            </div>
+          );
+        })}
       </div>
     </div>
   );

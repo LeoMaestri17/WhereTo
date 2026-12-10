@@ -1,5 +1,5 @@
 import { freshness, getQuote, windowsFor, type QuoteEntry } from '@/lib/cache/quotes';
-import { carQuoteFor, carRules, carSizeFor, fuelRate, WINDOWS, type TripWindow } from './catalogue';
+import { carQuoteFor, carRules, carSizeFor, fuelRate, ORIGIN, WINDOWS, type TripWindow } from './catalogue';
 import type { PriceSource, CostLine, Destination, Driver, FoodTier, PartySize, TransitRoute } from './types';
 
 /**
@@ -128,9 +128,50 @@ export interface TripRow {
   /** Where each figure in the row came from, one entry per distinct source, in words. */
   provenance: string[];
   bookingLink?: string;
+  /** The one place to go and check this row, as specific as the provider's links allow. */
+  link?: RowLink | null;
   /** Door to door, one way. Only the travel row has one. */
   hoursEachWay?: number;
   hoursNote?: string;
+}
+
+/**
+ * Where a row's figure can be checked. Never a generic "check prices" home page: the hotel's own
+ * page, a flight search already set to the route and dates, the hire branch, the fees page. Where
+ * a provider's links cannot carry the dates (Enterprise's cannot), the hint says what to enter.
+ */
+export interface RowLink {
+  href: string;
+  label: string;
+  hint?: string;
+}
+
+/** A Google Hotels search for a place or a property. */
+function googleHotelsUrl(query: string): string {
+  return `https://www.google.com/travel/hotels/${encodeURIComponent(query)}`;
+}
+
+/** A Google Flights search with the route and both dates already filled in. */
+export function googleFlightsUrl(from: string, to: string, outbound: string, inbound: string): string {
+  return `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights from ${from} to ${to} on ${outbound} through ${inbound}`)}&curr=USD`;
+}
+
+/** "Fri 22 Jan". */
+function shortDay(iso: string): string {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-GB', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'UTC',
+  });
+}
+
+function hostLabel(url: string): string {
+  try {
+    return new URL(url).host.replace(/^www./, '');
+  } catch {
+    return 'the provider';
+  }
 }
 
 function money(value: number): string {
@@ -192,6 +233,13 @@ export function stayRow(
       checkedLabel: freshness(cached.fetchedAt, now).label,
       provenance: [provenance(line)],
       bookingLink: chosen.link,
+      link: chosen.link
+        ? {
+            href: chosen.link,
+            label: `Book on ${hostLabel(chosen.link)}`,
+            hint: `Opens without dates: enter ${shortDay(window.outbound)} to ${shortDay(window.return)}, ${rooms} ${rooms === 1 ? 'room' : 'rooms'}, 2 adults each`,
+          }
+        : { href: googleHotelsUrl(`${chosen.name} ${dest.hotelQuery}`), label: 'Find it on Google Hotels' },
     };
   }
 
@@ -204,7 +252,7 @@ export function stayRow(
     amount: dest.seededStayTotals[Math.min(partySize, dest.seededStayTotals.length) - 1],
     unit: 'per-party',
     source: 'authored',
-    url: `https://www.google.com/travel/hotels/${encodeURIComponent(dest.hotelQuery)}`,
+    url: googleHotelsUrl(dest.hotelQuery),
     checkedOn: '2026-09-16',
   };
   return {
@@ -219,6 +267,7 @@ export function stayRow(
     available: true,
     source: 'authored',
     checkedLabel: null,
+    link: { href: line.url, label: 'Search Google Hotels' },
     provenance: [provenance(line)],
   };
 }
@@ -270,6 +319,7 @@ function driveOption(dest: Destination, window: TripWindow, partySize: PartySize
       source: line.source,
       checkedLabel: null,
       provenance: [provenance(line)],
+      link: { href: line.url, label: 'AAA California average' },
       hoursEachWay: dest.drive.hoursEachWay,
       hoursNote: dest.drive.hoursNote,
     },
@@ -302,7 +352,7 @@ function transitOption(
           amount: cheapest.perPersonUsd,
           unit: 'per-person',
           source: exact ? 'api' : 'authored',
-          url: cheapest.bookingLink ?? dest.transit.fare.url,
+          url: googleFlightsUrl(cached.originAirport, cached.destinationAirport, window.outbound, window.return),
           checkedOn: cached.fetchedAt,
           note: exact ? cached.searchedFor : `The fare for ${labelFor(cached.window)}, not these dates`,
         }
@@ -325,7 +375,12 @@ function transitOption(
       source: weakestSource(lines),
       checkedLabel: cached ? freshness(cached.fetchedAt, now).label : null,
       provenance: unique(lines.map(provenance)),
-      bookingLink: cheapest?.bookingLink,
+      link: dest.airport
+        ? {
+            href: googleFlightsUrl(ORIGIN.airport, dest.airport, window.outbound, window.return),
+            label: `Google Flights, ${shortDay(window.outbound)} to ${shortDay(window.return)}`,
+          }
+        : { href: dest.transit.fare.url, label: hostLabel(dest.transit.fare.url) },
       hoursEachWay: dest.transit.hoursEachWay,
       hoursNote: dest.transit.hoursNote,
     },
@@ -398,6 +453,11 @@ export function carRow(
     blockedReason: canHire ? undefined : blockedReason,
     source: canHire ? weakestSource(lines) : 'operator',
     checkedLabel: null,
+    link: {
+      href: car.window.url,
+      label: 'Enterprise, LAX',
+      hint: `Opens without dates: pick up ${shortDay(window.outbound)} 10:00, return ${shortDay(window.return)} 18:00`,
+    },
     provenance: canHire ? unique(lines.map(provenance)) : [],
   };
 }
@@ -441,6 +501,23 @@ export interface RowOption {
   source: PriceSource;
   selected: boolean;
   bookingLink?: string;
+  /** The facts a hotel is compared on. Only stay options carry them. */
+  stay?: StayFacts;
+}
+
+export interface StayFacts {
+  /** What the whole group pays for every room it needs, for every night. */
+  groupTotal: number;
+  /** One room, one night, as Google gave it. */
+  nightlyPerRoom: number;
+  rooms: number;
+  nights: number;
+  rating: number | null;
+  reviews: number | null;
+  taxesIncluded: boolean;
+  /** The one the rule picks: cheapest rated 3.8 or better, else the best rated. */
+  isDefault: boolean;
+  type: string;
 }
 
 /**
@@ -514,8 +591,20 @@ export function optionsFor(
       ];
     }
 
+    const defaultIndex = defaultStayIndex(priced);
     return priced.slice(0, 5).map((property, i) => ({
       id: String(i),
+      stay: {
+        groupTotal: (property.totalRateUsd as number) * rooms,
+        nightlyPerRoom: property.ratePerNightUsd ?? (property.totalRateUsd as number) / window.nights,
+        rooms,
+        nights: window.nights,
+        rating: property.rating ?? null,
+        reviews: property.reviews ?? null,
+        taxesIncluded: property.taxesIncluded !== false,
+        isDefault: i === defaultIndex,
+        type: property.type,
+      },
       title: property.name,
       tradeoff: [
         property.type,
