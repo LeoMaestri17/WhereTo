@@ -32,8 +32,17 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/trip/${slug}/summary` },
-    openGraph: { title, description, url: `/trip/${slug}/summary`, siteName: SITE.name, type: 'website' },
-    twitter: { card: 'summary_large_image', title, description },
+    /* The trip's share image, named outright: a child segment that sets its own openGraph
+       replaces the parent's, image included, and this is the page people send. */
+    openGraph: {
+      title,
+      description,
+      url: `/trip/${slug}/summary`,
+      siteName: SITE.name,
+      type: 'website',
+      images: [{ url: `/trip/${slug}/opengraph-image`, width: 1200, height: 630 }],
+    },
+    twitter: { card: 'summary_large_image', title, description, images: [`/trip/${slug}/opengraph-image`] },
   };
 }
 
