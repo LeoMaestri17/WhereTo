@@ -23,6 +23,7 @@ const figtree = Figtree({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
   title: SITE.name,
   description: SITE.description,
   applicationName: SITE.name,
