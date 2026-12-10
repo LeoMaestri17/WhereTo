@@ -249,7 +249,7 @@ export function stayRow(
   const line: CostLine = {
     label: `${window.nights} nights, ${partySize} ${partySize === 1 ? 'person' : 'people'}`,
     provider: 'Collected by hand, not yet quoted',
-    amount: dest.seededStayTotals[Math.min(partySize, dest.seededStayTotals.length) - 1],
+    amount: seededStayTotal(dest, partySize),
     unit: 'per-party',
     source: 'authored',
     url: googleHotelsUrl(dest.hotelQuery),
@@ -270,6 +270,18 @@ export function stayRow(
     link: { href: line.url, label: 'Search Google Hotels' },
     provenance: [provenance(line)],
   };
+}
+
+/**
+ * The hand-collected total for a group this size. The figures were collected for one to five;
+ * a sixth person used to be priced as though they were the fifth, which made them free. Past the
+ * last collected size, each extra person adds the per-head share of the largest group.
+ */
+export function seededStayTotal(dest: Destination, partySize: PartySize): number {
+  const totals = dest.seededStayTotals;
+  if (partySize <= totals.length) return totals[partySize - 1];
+  const last = totals[totals.length - 1];
+  return Math.round((last / totals.length) * partySize);
 }
 
 /** Which stay the warm run marked as the default, or the first if it marked none. */
