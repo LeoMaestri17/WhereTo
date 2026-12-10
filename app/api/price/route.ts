@@ -41,7 +41,9 @@ export async function GET(request: Request) {
   const fallback = nearestPrePriced(windowId).id;
   const refuse = (reason: keyof typeof MESSAGE, detail: string) => {
     console.log(`[live-price] refused ${reason} ${dest.slug} ${windowId}: ${detail}`);
-    return Response.json({ status: reason, message: MESSAGE[reason], fallback });
+    /* The detail never carries the key, only which brake bit, so a paused site can be diagnosed
+       from the response alone. */
+    return Response.json({ status: reason, message: MESSAGE[reason], fallback, detail });
   };
 
   if (params.get('simulate') === 'floor') return refuse('paused', 'simulated floor');

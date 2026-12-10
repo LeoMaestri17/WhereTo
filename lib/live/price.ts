@@ -94,6 +94,7 @@ export async function searchesLeft(): Promise<number | null> {
 
 /** One search, preceded by its own floor check, as the rule asks: before every live search. */
 async function search(params: Record<string, string | number>): Promise<{ data: Record<string, unknown>; left: number }> {
+  if (!process.env.SERPAPI_API_KEY) throw new LiveRefused('paused', 'No SerpApi key on this server.');
   const left = await searchesLeft();
   if (left === null) throw new LiveRefused('paused', 'SerpApi did not say how many searches remain.');
   if (left - 1 < FLOOR) throw new LiveRefused('paused', `Only ${left} searches left; the floor is ${FLOOR}.`);
